@@ -1,0 +1,4 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+$dokka.location:com.haishinkit.reports////PointingToDeclaration/reports/com.haishinkit.reports.html
+com.haishinkit.reports
