@@ -119,6 +119,11 @@
     );
     if (object is TextScreenObject &amp;&amp; factor != 1) {
       object.fontSize *= factor;
+    } else if (object.type == &#39;text&#39; &amp;&amp; factor != 1) {
+      final fontSize = double.tryParse(object.elements[&#39;fontSize&#39;] ?? &#39;&#39;);
+      if (fontSize != null &amp;&amp; fontSize.isFinite &amp;&amp; fontSize &gt; 0) {
+        object.elements = {...object.elements, &#39;fontSize&#39;: &#39;${fontSize * factor}&#39;};
+      }
     }
     if (factor != 1) {
       object.size = ScreenObjectSize(
@@ -157,7 +162,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

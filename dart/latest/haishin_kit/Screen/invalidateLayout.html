@@ -78,6 +78,7 @@ that parent containers are also updated.</p>
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">@override
 void invalidateLayout() {
+  if (_restoring) return;
   if (!isUpdatingLayout) layout(_renderer);
   super.invalidateLayout();
 }</code></pre>
@@ -108,7 +109,7 @@ void invalidateLayout() {
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

@@ -77,7 +77,7 @@
     await MediaMixerPlatformInterface.instance.attachVideo({
       &quot;memory&quot;: _memory,
       &quot;track&quot;: track,
-      &quot;value&quot;: video != null ? convert.json.encode(video.toJson()) : null
+      &quot;value&quot;: video != null ? convert.json.encode(video.toJson()) : null,
     });
   } on PlatformException catch (e) {
     throw _mapPlatformException(e);
@@ -110,7 +110,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

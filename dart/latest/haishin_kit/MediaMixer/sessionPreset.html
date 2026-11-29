@@ -100,8 +100,10 @@
   <pre class="language-dart"><code class="language-dart">set sessionPreset(AVCaptureSessionPreset sessionPreset) {
   assert(_memory != null);
   _sessionPreset = sessionPreset;
-  MediaMixerPlatformInterface.instance.setSessionPreset(
-      {&quot;memory&quot;: _memory, &quot;value&quot;: sessionPreset.presetName});
+  MediaMixerPlatformInterface.instance.setSessionPreset({
+    &quot;memory&quot;: _memory,
+    &quot;value&quot;: sessionPreset.presetName,
+  });
 }</code></pre>
 </section>
 
@@ -131,7 +133,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

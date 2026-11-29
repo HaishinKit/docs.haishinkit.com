@@ -66,6 +66,7 @@
   <pre class="language-dart"><code class="language-dart">factory VideoCodecSettings.fromMap(Map&lt;String, dynamic&gt; map) {
   return VideoCodecSettings(
     width: map[&#39;width&#39;] as int,
+    codec: VideoCodec.values.byName(map[&#39;codec&#39;] as String? ?? &#39;h264&#39;),
     height: map[&#39;height&#39;] as int,
     bitrate: map[&#39;bitrate&#39;] as int,
     frameInterval: map[&#39;frameInterval&#39;] as int,
@@ -99,7 +100,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

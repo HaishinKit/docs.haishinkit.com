@@ -81,6 +81,18 @@ Call <a href="../haishin_kit/StreamSession/close.html">close</a> to disconnect a
 
 </dd>
 
+        <dt id="dynamicRangeMode" class="property">
+  <span class="name"><a href="../haishin_kit/StreamSession/dynamicRangeMode.html">dynamicRangeMode</a></span>
+  <span class="signature">&#8594; <a href="../haishin_kit/DynamicRangeMode.html">DynamicRangeMode</a></span>
+  
+
+</dt>
+<dd>
+  The range selected before native session creation.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
         <dt id="hashCode" class="property inherited">
   <span class="name"><a href="https://api.flutter.dev/flutter/dart-core/Object/hashCode.html">hashCode</a></span>
   <span class="signature">&#8594; <a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span>
@@ -136,7 +148,7 @@ Call <a href="../haishin_kit/StreamSession/close.html">close</a> to disconnect a
 
 </dt>
 <dd>
-  The current video encoding settings.
+  Locally cached video encoding settings.
   <div class="features"><span class="feature">getter/setter pair</span></div>
 
 </dd>
@@ -215,6 +227,45 @@ Call <a href="../haishin_kit/StreamSession/close.html">close</a> to disconnect a
 
 </dd>
 
+        <dt id="setVideoCodec" class="callable">
+  <span class="name"><a href="../haishin_kit/StreamSession/setVideoCodec.html">setVideoCodec</a></span><span class="signature">(<wbr><span class="parameter" id="setVideoCodec-param-codec"><span class="type-annotation"><a href="../haishin_kit/VideoCodec.html">VideoCodec</a></span> <span class="parameter-name">codec</span></span>)
+    <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter">void</span>&gt;</span></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Selects an OS video encoder without changing native bitrate or dimensions.
+  
+
+</dd>
+
+        <dt id="setVideoSettings" class="callable">
+  <span class="name"><a href="../haishin_kit/StreamSession/setVideoSettings.html">setVideoSettings</a></span><span class="signature">(<wbr><span class="parameter" id="setVideoSettings-param-settings"><span class="type-annotation"><a href="../haishin_kit/VideoCodecSettings-class.html">VideoCodecSettings</a></span> <span class="parameter-name">settings</span></span>)
+    <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter">void</span>&gt;</span></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Applies <code>settings</code> and waits for the native encoder configuration.
+  
+
+</dd>
+
+        <dt id="setVideoSize" class="callable">
+  <span class="name"><a href="../haishin_kit/StreamSession/setVideoSize.html">setVideoSize</a></span><span class="signature">(<wbr>{<span class="parameter" id="setVideoSize-param-width"><span>required</span> <span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">width</span>, </span><span class="parameter" id="setVideoSize-param-height"><span>required</span> <span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">height</span></span>})
+    <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter">void</span>&gt;</span></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Changes only the encoded dimensions, preserving native bitrate and profile.
+  
+
+</dd>
+
         <dt id="toString" class="callable inherited">
   <span class="name"><a href="https://api.flutter.dev/flutter/dart-core/Object/toString.html">toString</a></span><span class="signature">(<wbr>)
     <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>
@@ -283,7 +334,7 @@ Call <a href="../haishin_kit/StreamSession/close.html">close</a> to disconnect a
     <h2>Static Methods</h2>
     <dl class="callables">
         <dt id="create" class="callable">
-  <span class="name"><a href="../haishin_kit/StreamSession/create.html">create</a></span><span class="signature">(<wbr><span class="parameter" id="create-param-url"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span> <span class="parameter-name">url</span>, </span><span class="parameter" id="create-param-mode"><span class="type-annotation"><a href="../haishin_kit/StreamSessionMode.html">StreamSessionMode</a></span> <span class="parameter-name">mode</span></span>)
+  <span class="name"><a href="../haishin_kit/StreamSession/create.html">create</a></span><span class="signature">(<wbr><span class="parameter" id="create-param-url"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span> <span class="parameter-name">url</span>, </span><span class="parameter" id="create-param-mode"><span class="type-annotation"><a href="../haishin_kit/StreamSessionMode.html">StreamSessionMode</a></span> <span class="parameter-name">mode</span>, {</span><span class="parameter" id="create-param-dynamicRangeMode"><span class="type-annotation"><a href="../haishin_kit/DynamicRangeMode.html">DynamicRangeMode</a></span> <span class="parameter-name">dynamicRangeMode</span> = <span class="default-value">DynamicRangeMode.sdr</span></span>})
     <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="../haishin_kit/StreamSession-class.html">StreamSession</a></span>&gt;</span></span>
   </span>
   
@@ -322,7 +373,7 @@ Call <a href="../haishin_kit/StreamSession/close.html">close</a> to disconnect a
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

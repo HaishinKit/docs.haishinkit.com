@@ -55,6 +55,7 @@
     <section class="multi-line-signature">
       const
       <span class="name ">VideoCodecSettings</span>(<wbr>{<ol class="parameter-list"> <li><span class="parameter" id="param-width"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">width</span> = <span class="default-value">480</span>, </span></li>
+<li><span class="parameter" id="param-codec"><span class="type-annotation"><a href="../../haishin_kit/VideoCodec.html">VideoCodec</a></span> <span class="parameter-name">codec</span> = <span class="default-value">VideoCodec.h264</span>, </span></li>
 <li><span class="parameter" id="param-height"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">height</span> = <span class="default-value">272</span>, </span></li>
 <li><span class="parameter" id="param-bitrate"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">bitrate</span> = <span class="default-value">160 * 1000</span>, </span></li>
 <li><span class="parameter" id="param-frameInterval"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">frameInterval</span> = <span class="default-value">2</span>, </span></li>
@@ -69,6 +70,7 @@
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">const VideoCodecSettings({
   this.width = 480,
+  this.codec = VideoCodec.h264,
   this.height = 272,
   this.bitrate = 160 * 1000,
   this.frameInterval = 2,
@@ -101,7 +103,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

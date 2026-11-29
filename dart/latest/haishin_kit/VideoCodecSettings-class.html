@@ -64,7 +64,7 @@
     <h2>Constructors</h2>
     <dl class="constructor-summary-list">
         <dt id="VideoCodecSettings.new" class="callable">
-          <span class="name"><a href="../haishin_kit/VideoCodecSettings/VideoCodecSettings.html">VideoCodecSettings</a></span><span class="signature">({<span class="parameter" id="param-width"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">width</span> = <span class="default-value">480</span>, </span><span class="parameter" id="param-height"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">height</span> = <span class="default-value">272</span>, </span><span class="parameter" id="param-bitrate"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">bitrate</span> = <span class="default-value">160 * 1000</span>, </span><span class="parameter" id="param-frameInterval"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">frameInterval</span> = <span class="default-value">2</span>, </span><span class="parameter" id="param-profileLevel"><span class="type-annotation"><a href="../haishin_kit/ProfileLevel.html">ProfileLevel</a></span> <span class="parameter-name">profileLevel</span> = <span class="default-value">ProfileLevel.h264Baseline31</span></span>})</span>
+          <span class="name"><a href="../haishin_kit/VideoCodecSettings/VideoCodecSettings.html">VideoCodecSettings</a></span><span class="signature">({<span class="parameter" id="param-width"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">width</span> = <span class="default-value">480</span>, </span><span class="parameter" id="param-codec"><span class="type-annotation"><a href="../haishin_kit/VideoCodec.html">VideoCodec</a></span> <span class="parameter-name">codec</span> = <span class="default-value">VideoCodec.h264</span>, </span><span class="parameter" id="param-height"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">height</span> = <span class="default-value">272</span>, </span><span class="parameter" id="param-bitrate"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">bitrate</span> = <span class="default-value">160 * 1000</span>, </span><span class="parameter" id="param-frameInterval"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a></span> <span class="parameter-name">frameInterval</span> = <span class="default-value">2</span>, </span><span class="parameter" id="param-profileLevel"><span class="type-annotation"><a href="../haishin_kit/ProfileLevel.html">ProfileLevel</a></span> <span class="parameter-name">profileLevel</span> = <span class="default-value">ProfileLevel.h264Baseline31</span></span>})</span>
         </dt>
         <dd>
           
@@ -93,6 +93,18 @@
 </dt>
 <dd>
   The target video bitrate in bits per second.
+  <div class="features"><span class="feature">final</span></div>
+
+</dd>
+
+        <dt id="codec" class="property">
+  <span class="name"><a href="../haishin_kit/VideoCodecSettings/codec.html">codec</a></span>
+  <span class="signature">&#8594; <a href="../haishin_kit/VideoCodec.html">VideoCodec</a></span>
+  
+
+</dt>
+<dd>
+  The requested native codec. No additional codecs are bundled.
   <div class="features"><span class="feature">final</span></div>
 
 </dd>
@@ -179,7 +191,7 @@
     <h2>Methods</h2>
     <dl class="callables">
         <dt id="copyWith" class="callable">
-  <span class="name"><a href="../haishin_kit/VideoCodecSettings/copyWith.html">copyWith</a></span><span class="signature">(<wbr>{<span class="parameter" id="copyWith-param-width"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">width</span>, </span><span class="parameter" id="copyWith-param-height"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">height</span>, </span><span class="parameter" id="copyWith-param-bitrate"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">bitrate</span>, </span><span class="parameter" id="copyWith-param-frameInterval"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">frameInterval</span>, </span><span class="parameter" id="copyWith-param-profileLevel"><span class="type-annotation"><a href="../haishin_kit/ProfileLevel.html">ProfileLevel</a>?</span> <span class="parameter-name">profileLevel</span></span>})
+  <span class="name"><a href="../haishin_kit/VideoCodecSettings/copyWith.html">copyWith</a></span><span class="signature">(<wbr>{<span class="parameter" id="copyWith-param-width"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">width</span>, </span><span class="parameter" id="copyWith-param-codec"><span class="type-annotation"><a href="../haishin_kit/VideoCodec.html">VideoCodec</a>?</span> <span class="parameter-name">codec</span>, </span><span class="parameter" id="copyWith-param-height"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">height</span>, </span><span class="parameter" id="copyWith-param-bitrate"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">bitrate</span>, </span><span class="parameter" id="copyWith-param-frameInterval"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/int-class.html">int</a>?</span> <span class="parameter-name">frameInterval</span>, </span><span class="parameter" id="copyWith-param-profileLevel"><span class="type-annotation"><a href="../haishin_kit/ProfileLevel.html">ProfileLevel</a>?</span> <span class="parameter-name">profileLevel</span></span>})
     <span class="returntype parameter">&#8594; <a href="../haishin_kit/VideoCodecSettings-class.html">VideoCodecSettings</a></span>
   </span>
   
@@ -293,7 +305,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

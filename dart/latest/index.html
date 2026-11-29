@@ -59,13 +59,16 @@ RTMPS, SRT, WHIP, and WHEP.</p>
 <li>Camera and microphone capture through a common <code>MediaMixer</code> interface.</li>
 <li>RTMP/RTMPS and SRT publishing/playback, WHIP publishing, and WHEP playback.</li>
 <li>Text, image, and video compositions, snapshots, and ScreenObject editing APIs.</li>
+<li>Local video asset composition and portable scene files with embedded media.</li>
 <li>Native video textures for Flutter previews and playback.</li>
+<li>OS video encoder selection, including AV1/VP8/VP9 for Android RTMP.</li>
+<li>HLG capture and native HDR previews on supported iOS and Android devices.</li>
 <li>A common <code>StreamSession</code> lifecycle across supported platforms.</li>
 </ul>
 <h2 id="-installation">📦 Installation</h2>
 <p>Add the published package to your app's <code>pubspec.yaml</code>:</p>
 <pre class="language-yaml"><code class="language-yaml">dependencies:
-  haishin_kit: ^0.19.1
+  haishin_kit: ^0.20.0
 </code></pre>
 <pre class="language-sh"><code class="language-sh">flutter pub get
 </code></pre>
@@ -103,9 +106,11 @@ for permissions, Android build properties, Apple setup, and session lifecycle.</
 <h2 id="-documentation">📚 Documentation</h2>
 <p>Use the generated <a href="https://docs.haishinkit.com/dart/latest/">dartdoc reference</a>
 for capture, composition, stream sessions, and protocol integration.</p>
-<p>The install example targets <strong>0.19.1</strong>. The <code>main</code> branch contains the
-refreshed example and may include changes ahead of the published package or API
-reference; use a matching release tag when working with a published version.</p>
+<p>The <a href="lib/haishin_kit.dart">library documentation source</a> includes a versioned
+Swift/Kotlin feature comparison and tracks which native features Flutter exposes.</p>
+<p>The install example targets <strong>0.20.0</strong>. The <code>main</code> branch may include changes
+ahead of the published package or API reference; use a matching release tag when
+working with a published version.</p>
 <h2 id="-examples">🐾 Examples</h2>
 <p>The <a href="example/README.md">Flutter sample</a> demonstrates camera publishing, playback,
 text/image overlays, optional picture-in-picture camera capture, and touch editing.
@@ -176,7 +181,7 @@ see the native projects for third-party notices.</p>
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

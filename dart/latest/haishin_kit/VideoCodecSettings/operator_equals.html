@@ -106,6 +106,7 @@ bool operator ==(Object other) =&gt;
     identical(this, other) ||
     (other is VideoCodecSettings &amp;&amp;
         runtimeType == other.runtimeType &amp;&amp;
+        codec == other.codec &amp;&amp;
         width == other.width &amp;&amp;
         height == other.height &amp;&amp;
         bitrate == other.bitrate &amp;&amp;
@@ -138,7 +139,7 @@ bool operator ==(Object other) =&gt;
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

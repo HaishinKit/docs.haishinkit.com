@@ -110,7 +110,7 @@ place text, images, or video tracks in the composition.</p>
 
 </dt>
 <dd class="inherited">
-  The corner radius in composition pixels. Supported on Android.
+  The corner radius in composition pixels on Android, iOS, and macOS.
   <div class="features"><span class="feature">getter/setter pair</span><span class="feature">inherited</span></div>
 
 </dd>
@@ -305,6 +305,20 @@ place text, images, or video tracks in the composition.</p>
 
 </dd>
 
+        <dt id="cacheAsset" class="callable">
+  <span class="name"><a href="../haishin_kit/Screen/cacheAsset.html">cacheAsset</a></span><span class="signature">(<wbr><span class="parameter" id="cacheAsset-param-bytes"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span> <span class="parameter-name">bytes</span>, {</span><span class="parameter" id="cacheAsset-param-extension"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span> <span class="parameter-name">extension</span> = <span class="default-value">&#39;mp4&#39;</span></span>})
+    <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>&gt;</span></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Copies local video bytes into screen-owned storage and returns a file URI.
+Storage is removed when this screen is disposed. Maximum size: 32 MiB.
+  
+
+</dd>
+
         <dt id="dispose" class="callable">
   <span class="name"><a href="../haishin_kit/Screen/dispose.html">dispose</a></span><span class="signature">(<wbr>)
     <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter">void</span>&gt;</span></span>
@@ -318,6 +332,22 @@ place text, images, or video tracks in the composition.</p>
 
 </dd>
 
+        <dt id="exportScene" class="callable">
+  <span class="name"><a href="../haishin_kit/Screen/exportScene.html">exportScene</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span>&gt;</span></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Exports the actual native composition, including the default camera node,
+as a portable <code>.scene</code> ZIP with embedded local media. Capture must be
+running on Android. Archives/media are limited to 32 MiB in this bridge.
+Connection credentials, capture devices and codec settings are not saved.
+  
+
+</dd>
+
         <dt id="getBounds" class="callable">
   <span class="name"><a href="../haishin_kit/Screen/getBounds.html">getBounds</a></span><span class="signature">(<wbr>)
     <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/Map-class.html">Map</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span>, <span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-ui/Rect-class.html">Rect</a></span>&gt;</span></span>&gt;</span></span>
@@ -327,6 +357,19 @@ place text, images, or video tracks in the composition.</p>
 </dt>
 <dd>
   Reads the latest native layout rectangles in composition pixels.
+  
+
+</dd>
+
+        <dt id="importScene" class="callable">
+  <span class="name"><a href="../haishin_kit/Screen/importScene.html">importScene</a></span><span class="signature">(<wbr><span class="parameter" id="importScene-param-bytes"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-typed_data/Uint8List-class.html">Uint8List</a></span> <span class="parameter-name">bytes</span></span>)
+    <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter">void</span>&gt;</span></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Replaces the composition after native validation and media preparation.
   
 
 </dd>
@@ -380,6 +423,19 @@ place text, images, or video tracks in the composition.</p>
 <dd>
   Removes the specified screen object as a child of the current screen object container.
   <div class="features"><span class="feature">override</span></div>
+
+</dd>
+
+        <dt id="resize" class="callable">
+  <span class="name"><a href="../haishin_kit/Screen/resize.html">resize</a></span><span class="signature">(<wbr><span class="parameter" id="resize-param-value"><span class="type-annotation"><a href="../haishin_kit/ScreenObjectSize-class.html">ScreenObjectSize</a></span> <span class="parameter-name">value</span></span>)
+    <span class="returntype parameter">&#8594; <a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter">void</span>&gt;</span></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Sends the composition size immediately and awaits native acknowledgement.
+  
 
 </dd>
 
@@ -490,7 +546,7 @@ place text, images, or video tracks in the composition.</p>
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

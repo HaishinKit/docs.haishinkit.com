@@ -107,12 +107,7 @@ recalculated during the next layout pass.</p>
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">@override
 set size(ScreenObjectSize value) {
-  assert(_memory != null);
-  ScreenPlatformInterface.instance.setSize({
-    &quot;memory&quot;: _memory,
-    &quot;value&quot;: convert.json.encode(value.toJson()),
-  });
-  super.size = value;
+  resize(value);
 }</code></pre>
 </section>
 
@@ -142,7 +137,7 @@ set size(ScreenObjectSize value) {
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

@@ -73,7 +73,7 @@
   <pre class="language-dart"><code class="language-dart">ScreenObject? hitTest(Offset point) {
   if (!screen.isVisible || !(Offset.zero &amp; size).contains(point)) return null;
   for (final object in screen.children.reversed) {
-    if (object.isVisible &amp;&amp; (boundsOf(object)?.contains(point) ?? false)) {
+    if ((canEdit?.call(object) ?? true) &amp;&amp; object.isVisible &amp;&amp; (boundsOf(object)?.contains(point) ?? false)) {
       return object;
     }
   }
@@ -106,7 +106,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

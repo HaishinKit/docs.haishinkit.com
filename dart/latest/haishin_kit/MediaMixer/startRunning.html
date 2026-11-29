@@ -71,8 +71,9 @@
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">Future&lt;void&gt; startRunning() async {
   assert(_memory != null);
-  await MediaMixerPlatformInterface.instance
-      .startRunning({&quot;memory&quot;: _memory});
+  await MediaMixerPlatformInterface.instance.startRunning({
+    &quot;memory&quot;: _memory,
+  });
 }</code></pre>
 </section>
 
@@ -101,7 +102,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

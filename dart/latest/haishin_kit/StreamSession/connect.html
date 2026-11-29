@@ -72,8 +72,9 @@
   <pre class="language-dart"><code class="language-dart">Future&lt;void&gt; connect() async {
   assert(_memory != null);
   try {
-    return await StreamSessionPlatformInterface.instance
-        .connect({&quot;memory&quot;: _memory});
+    return await StreamSessionPlatformInterface.instance.connect({
+      &quot;memory&quot;: _memory,
+    });
   } on PlatformException catch (e) {
     throw _mapPlatformException(e);
   }
@@ -105,7 +106,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

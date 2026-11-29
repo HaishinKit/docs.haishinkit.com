@@ -64,7 +64,7 @@
     
 <section class="desc markdown">
   <p>Creates a native mixer and its composition screen.</p>
-<p><code>options</code> configures capture session behavior on supported Apple platforms.</p>
+<p><code>options</code> selects the composition range and Apple capture session behavior.</p>
 </section>
 
 
@@ -75,8 +75,9 @@
   MediaMixerOptions options = const MediaMixerOptions(),
 }) async {
   final object = MediaMixer._();
-  object._memory =
-  await HaishinKitPlatformInterface.instance.newMediaMixer(options);
+  object._memory = await HaishinKitPlatformInterface.instance.newMediaMixer(
+    options,
+  );
   object._screen = await Screen.create(object);
   return object;
 }</code></pre>
@@ -107,7 +108,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

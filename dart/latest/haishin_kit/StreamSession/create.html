@@ -55,9 +55,10 @@
     <section class="multi-line-signature">
       
 <span class="returntype"><a href="https://api.flutter.dev/flutter/dart-async/Future-class.html">Future</a><span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../haishin_kit/StreamSession-class.html">StreamSession</a></span>&gt;</span></span>
-<span class="name ">create</span>(<wbr><ol class="parameter-list single-line"> <li><span class="parameter" id="create-param-url"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span> <span class="parameter-name">url</span>, </span></li>
-<li><span class="parameter" id="create-param-mode"><span class="type-annotation"><a href="../../haishin_kit/StreamSessionMode.html">StreamSessionMode</a></span> <span class="parameter-name">mode</span></span></li>
-</ol>)
+<span class="name ">create</span>(<wbr><ol class="parameter-list"> <li><span class="parameter" id="create-param-url"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/String-class.html">String</a></span> <span class="parameter-name">url</span>, </span></li>
+<li><span class="parameter" id="create-param-mode"><span class="type-annotation"><a href="../../haishin_kit/StreamSessionMode.html">StreamSessionMode</a></span> <span class="parameter-name">mode</span>, {</span></li>
+<li><span class="parameter" id="create-param-dynamicRangeMode"><span class="type-annotation"><a href="../../haishin_kit/DynamicRangeMode.html">DynamicRangeMode</a></span> <span class="parameter-name">dynamicRangeMode</span> = <span class="default-value">DynamicRangeMode.sdr</span>, </span></li>
+</ol>})
 
       
 
@@ -76,12 +77,17 @@ Call <a href="../../haishin_kit/StreamSession/connect.html">connect</a> when rea
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">static Future&lt;StreamSession&gt; create(
-    String url, StreamSessionMode mode) async {
+  String url,
+  StreamSessionMode mode, {
+  DynamicRangeMode dynamicRangeMode = DynamicRangeMode.sdr,
+}) async {
   var object = StreamSession._();
-  object._memory =
-      await HaishinKitPlatformInterface.instance.newSession(url, mode);
-  object._channel =
-      EventChannel(&quot;com.haishinkit.eventchannel&#47;${object._memory}&quot;);
+  object._memory = await HaishinKitPlatformInterface.instance
+      .newSessionWithOptions(url, mode, dynamicRangeMode);
+  object._dynamicRangeMode = dynamicRangeMode;
+  object._channel = EventChannel(
+    &quot;com.haishinkit.eventchannel&#47;${object._memory}&quot;,
+  );
   return object;
 }</code></pre>
 </section>
@@ -111,7 +117,7 @@ Call <a href="../../haishin_kit/StreamSession/connect.html">connect</a> when rea
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

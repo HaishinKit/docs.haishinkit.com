@@ -60,7 +60,8 @@
     </ol>
   </div>
 <span class="returntype">TResult?</span>
-<span class="name ">whenOrNull</span>&lt;<wbr><span class="type-parameter">TResult extends Object?</span>&gt;(<wbr><ol class="parameter-list single-line"> <li><span class="parameter" id="whenOrNull-param-$default"><span class="type-annotation">TResult?</span> <span class="parameter-name">$default</span>(<ol class="parameter-list single-line"> <li><span class="parameter" id="param-captureSessionMode"><span class="type-annotation"><a href="../../haishin_kit/CaptureSessionMode.html">CaptureSessionMode</a></span> <span class="parameter-name">captureSessionMode</span>, </span></li>
+<span class="name ">whenOrNull</span>&lt;<wbr><span class="type-parameter">TResult extends Object?</span>&gt;(<wbr><ol class="parameter-list single-line"> <li><span class="parameter" id="whenOrNull-param-$default"><span class="type-annotation">TResult?</span> <span class="parameter-name">$default</span>(<ol class="parameter-list single-line"> <li><span class="parameter" id="param-dynamicRangeMode"><span class="type-annotation"><a href="../../haishin_kit/DynamicRangeMode.html">DynamicRangeMode</a></span> <span class="parameter-name">dynamicRangeMode</span>, </span></li>
+<li><span class="parameter" id="param-captureSessionMode"><span class="type-annotation"><a href="../../haishin_kit/CaptureSessionMode.html">CaptureSessionMode</a></span> <span class="parameter-name">captureSessionMode</span>, </span></li>
 <li><span class="parameter" id="param-multiTrackAudioMixingEnabled"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/bool-class.html">bool</a></span> <span class="parameter-name">multiTrackAudioMixingEnabled</span></span></li>
 </ol>)?</span></li>
 </ol>)
@@ -85,10 +86,10 @@
     
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
-  <pre class="language-dart"><code class="language-dart">@optionalTypeArgs TResult? whenOrNull&lt;TResult extends Object?&gt;(TResult? Function( CaptureSessionMode captureSessionMode,  bool multiTrackAudioMixingEnabled)?  $default,) {final _that = this;
+  <pre class="language-dart"><code class="language-dart">@optionalTypeArgs TResult? whenOrNull&lt;TResult extends Object?&gt;(TResult? Function( DynamicRangeMode dynamicRangeMode,  CaptureSessionMode captureSessionMode,  bool multiTrackAudioMixingEnabled)?  $default,) {final _that = this;
 switch (_that) {
 case _MediaMixerOptions() when $default != null:
-return $default(_that.captureSessionMode,_that.multiTrackAudioMixingEnabled);case _:
+return $default(_that.dynamicRangeMode,_that.captureSessionMode,_that.multiTrackAudioMixingEnabled);case _:
   return null;
 
 }
@@ -120,7 +121,7 @@ return $default(_that.captureSessionMode,_that.multiTrackAudioMixingEnabled);cas
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

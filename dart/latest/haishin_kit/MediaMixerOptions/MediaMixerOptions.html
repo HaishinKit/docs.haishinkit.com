@@ -54,7 +54,8 @@
 
     <section class="multi-line-signature">
       const
-      <span class="name ">MediaMixerOptions</span>(<wbr>{<ol class="parameter-list"> <li><span class="parameter" id="param-captureSessionMode"><span>@<a href="https://pub.dev/documentation/freezed_annotation/3.1.0/freezed_annotation/Default/Default.html">Default</a>(CaptureSessionMode.single)</span> <span class="type-annotation"><a href="../../haishin_kit/CaptureSessionMode.html">CaptureSessionMode</a></span> <span class="parameter-name">captureSessionMode</span>, </span></li>
+      <span class="name ">MediaMixerOptions</span>(<wbr>{<ol class="parameter-list"> <li><span class="parameter" id="param-dynamicRangeMode"><span>@<a href="https://pub.dev/documentation/freezed_annotation/3.1.0/freezed_annotation/Default/Default.html">Default</a>(DynamicRangeMode.sdr)</span> <span class="type-annotation"><a href="../../haishin_kit/DynamicRangeMode.html">DynamicRangeMode</a></span> <span class="parameter-name">dynamicRangeMode</span>, </span></li>
+<li><span class="parameter" id="param-captureSessionMode"><span>@<a href="https://pub.dev/documentation/freezed_annotation/3.1.0/freezed_annotation/Default/Default.html">Default</a>(CaptureSessionMode.single)</span> <span class="type-annotation"><a href="../../haishin_kit/CaptureSessionMode.html">CaptureSessionMode</a></span> <span class="parameter-name">captureSessionMode</span>, </span></li>
 <li><span class="parameter" id="param-multiTrackAudioMixingEnabled"><span>@<a href="https://pub.dev/documentation/freezed_annotation/3.1.0/freezed_annotation/Default/Default.html">Default</a>(false)</span> <span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-core/bool-class.html">bool</a></span> <span class="parameter-name">multiTrackAudioMixingEnabled</span>, </span></li>
 </ol>})
     </section>
@@ -65,13 +66,14 @@
 <section class="summary source-code" id="source">
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">const factory MediaMixerOptions({
+  &#47;&#47;&#47; Immutable capture&#47;composition range; recreate the mixer to change it.
+  @Default(DynamicRangeMode.sdr) DynamicRangeMode dynamicRangeMode,
+
   &#47;&#47;&#47; The capture session mode. Defaults to [CaptureSessionMode.single].
-  @Default(CaptureSessionMode.single)
-  CaptureSessionMode captureSessionMode,
+  @Default(CaptureSessionMode.single) CaptureSessionMode captureSessionMode,
 
   &#47;&#47;&#47; Whether to mix multiple audio tracks. Defaults to `false`.
-  @Default(false)
-  bool multiTrackAudioMixingEnabled,
+  @Default(false) bool multiTrackAudioMixingEnabled,
 }) = _MediaMixerOptions;</code></pre>
 </section>
 
@@ -100,7 +102,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

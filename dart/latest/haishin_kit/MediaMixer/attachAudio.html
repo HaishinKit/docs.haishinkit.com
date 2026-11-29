@@ -75,8 +75,11 @@
   <pre class="language-dart"><code class="language-dart">Future&lt;void&gt; attachAudio(int track, AudioSource? audio) async {
   assert(_memory != null);
   try {
-    await MediaMixerPlatformInterface.instance.attachAudio(
-        {&quot;memory&quot;: _memory, &quot;source&quot;: audio?.toMap(), &quot;track&quot;: track});
+    await MediaMixerPlatformInterface.instance.attachAudio({
+      &quot;memory&quot;: _memory,
+      &quot;source&quot;: audio?.toMap(),
+      &quot;track&quot;: track,
+    });
   } on PlatformException catch (e) {
     throw _mapPlatformException(e);
   }
@@ -108,7 +111,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

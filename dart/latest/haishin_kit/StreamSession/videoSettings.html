@@ -67,7 +67,7 @@
     </section>
     
 <section class="desc markdown">
-  <p>The current video encoding settings.</p>
+  <p>Locally cached video encoding settings.</p>
 </section>
 
     
@@ -99,9 +99,7 @@
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">set videoSettings(VideoCodecSettings videoSettings) {
   assert(_memory != null);
-  _videoSettings = videoSettings;
-  StreamSessionPlatformInterface.instance.setVideoSettings(
-      {&quot;memory&quot;: _memory, &quot;settings&quot;: videoSettings.toMap()});
+  setVideoSettings(videoSettings);
 }</code></pre>
 </section>
 
@@ -131,7 +129,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

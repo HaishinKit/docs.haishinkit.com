@@ -103,7 +103,8 @@ the <a href="../../haishin_kit/MediaMixerOptions/hashCode.html">hashCode</a> met
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">@override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&amp;&amp;other is MediaMixerOptions&amp;&amp;(identical(other.captureSessionMode, captureSessionMode) || other.captureSessionMode == captureSessionMode)&amp;&amp;(identical(other.multiTrackAudioMixingEnabled, multiTrackAudioMixingEnabled) || other.multiTrackAudioMixingEnabled == multiTrackAudioMixingEnabled));
+  final _this = this as MediaMixerOptions;
+  return identical(this, other) || (other.runtimeType == runtimeType&amp;&amp;other is MediaMixerOptions&amp;&amp;(identical(other.dynamicRangeMode, _this.dynamicRangeMode) || other.dynamicRangeMode == _this.dynamicRangeMode)&amp;&amp;(identical(other.captureSessionMode, _this.captureSessionMode) || other.captureSessionMode == _this.captureSessionMode)&amp;&amp;(identical(other.multiTrackAudioMixingEnabled, _this.multiTrackAudioMixingEnabled) || other.multiTrackAudioMixingEnabled == _this.multiTrackAudioMixingEnabled));
 }</code></pre>
 </section>
 
@@ -132,7 +133,7 @@ bool operator ==(Object other) {
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>

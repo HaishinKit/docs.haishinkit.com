@@ -100,8 +100,10 @@
   <pre class="language-dart"><code class="language-dart">set frameRate(int frameRate) {
   assert(_memory != null);
   _frameRate = frameRate;
-  MediaMixerPlatformInterface.instance
-      .setFrameRate({&quot;memory&quot;: _memory, &quot;value&quot;: frameRate});
+  MediaMixerPlatformInterface.instance.setFrameRate({
+    &quot;memory&quot;: _memory,
+    &quot;value&quot;: frameRate,
+  });
 }</code></pre>
 </section>
 
@@ -131,7 +133,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.19.1
+      0.20.0
   </span>
   
 </footer>
