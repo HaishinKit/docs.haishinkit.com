@@ -21,3 +21,15 @@
     ├── latest
     └── $version
 ```
+
+## MCPHaishinKit development documentation
+
+- [MCPHaishinKit](https://docs.haishinkit.com/mcp/development/documentation/mcphaishinkit/) is an optional Swift package, published here as a development snapshot, not a tagged release.
+- `mcp/development/provenance.json` records the source revision and successful CI artifact.
+- Regenerate from a passing `package-validation` CI artifact with Xcode 27.2:
+
+```sh
+docc process-archive transform-for-static-hosting MCPHaishinKit.doccarchive --output-path mcp/development --hosting-base-path /mcp/development
+```
+
+Keep the hosting base path aligned with the output directory. Review source revision and CI success before replacing this snapshot. Do not use `latest` until a versioned release exists.
