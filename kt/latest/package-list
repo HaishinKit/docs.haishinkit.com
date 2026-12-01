@@ -11,6 +11,7 @@ com.haishinkit.graphics.effect
 com.haishinkit.graphics.glsl
 com.haishinkit.lang
 com.haishinkit.media
+com.haishinkit.media.audio
 com.haishinkit.media.source
 com.haishinkit.metrics
 com.haishinkit.net
@@ -23,6 +24,8 @@ module:lottie
 com.haishinkit.lottie
 module:mcp
 com.haishinkit.mcp
+module:rnnoise
+com.haishinkit.rnnoise
 module:rtc
 com.haishinkit.rtc
 module:rtmp

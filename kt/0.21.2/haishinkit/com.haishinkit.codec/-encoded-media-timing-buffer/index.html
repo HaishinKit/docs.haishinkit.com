@@ -1,0 +1,318 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>EncodedMediaTimingBuffer</title>
+<link href="../../../images/logo-icon.svg" rel="icon" type="image/svg"><script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js", "js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+      if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      } else {
+        const savedDarkMode = JSON.parse(storage)
+        if (savedDarkMode === true) {
+          document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+      }
+    </script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/safe-local-storage_blocking.js"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../../ui-kit/ui-kit.min.js" defer></script></head>
+<body>
+<div class="root">
+    <header class="navigation theme-dark" id="navigation-wrapper" role="banner">
+<a class="library-name--link" href="../../../index.html" tabindex="1">
+                    HaishinKit
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <ul class="filter-section filter-section_loading" id="filter-section" aria-label="Target filter">
+                <button class="platform-tag platform-selector jvm-like" data-active="" aria-pressed="true" data-filter=":haishinkit/release">release</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox" aria-label="Target filter">
+                    <div class="dropdown--header"><span>Target filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close target filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":haishinkit/release" data-filter=":haishinkit/release">
+                                <span class="checkbox--icon"></span>
+                                release
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </ul>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </header>
+    <div id="container">
+        <nav id="leftColumn" class="sidebar" data-item-type="SECTION" data-item-config="{&quot;defaultSize&quot;: 280, &quot;minSize&quot;: 200, &quot;maxSize&quot;: 400}">
+            <a class="toc--skip-link" href="#main">Skip to content</a>
+            <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox" aria-label="Table of contents">
+                    <div class="dropdown--header">
+                            <span>
+                                    HaishinKit
+                            </span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                    <div class="sidebar--inner" id="sideMenu"></div>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </nav>
+        <div id="resizer" class="resizer" data-item-type="BAR"></div>
+        <div id="main" data-item-type="SECTION" role="main">
+<div class="main-content" data-page-type="classlike" id="content" pageids="haishinkit::com.haishinkit.codec/EncodedMediaTimingBuffer///PointingToDeclaration//2069375596">
+  <div class="breadcrumbs"><a href="../../index.html">haishinkit</a><span class="delimiter">/</span><a href="../index.html">com.haishinkit.codec</a><span class="delimiter">/</span><span class="current">EncodedMediaTimingBuffer</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Encoded</span><wbr><span>Media</span><wbr><span>Timing</span><wbr><span><span>Buffer</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/RestrictTo.html"><span class="token annotation builtin">RestrictTo</span></a><span class="token punctuation">(</span><span>value<span class="token operator"> = </span><span class="token punctuation">[</span><span><a href="https://developer.android.com/reference/kotlin/androidx/annotation/RestrictTo.Scope.html#LIBRARY_GROUP">RestrictTo.Scope.LIBRARY_GROUP</a></span><wbr><span class="token punctuation">]</span></span><wbr><span class="token punctuation">)</span></div></div><span class="token keyword">class </span><a href="index.html">EncodedMediaTimingBuffer</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">maxBFrames<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">expectAudio<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token punctuation">, </span></span><span class="parameter ">nanoTime<span class="token operator">: </span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator"> = </span>System::nanoTime</span></span><span class="token punctuation">)</span></div><p class="paragraph">Bounded startup/lookahead and audio/video interleaving for reordered video encoders.</p><p class="paragraph">MediaCodec supplies PTS but no DTS. This helper preserves coded video order and assigns DTS from observed presentation instants. Both tracks retain their initial phase in one monotonic microsecond clock. Output is interleaved by DTS and never invents cadence from configured FPS. Ordinary timestamp jitter can move a synthesized DTS earlier to that picture's shifted PTS, provided DTS still increases. Source PTS and the common audio/video headroom are preserved.</p><p class="paragraph">The owning transport must serialize calls and delivery of returned samples, for example by synchronizing on this instance. Inputs are copied before return, so native slots can be released. The transport owns timeout scheduling, failure reporting and retirement. Stop discards lookahead; this object cannot be reused after <a href="clear.html">clear</a>. A fresh object is required for every publication.</p><h4 class="tableheader">Parameters</h4><div class="table"><div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>max</span><wbr><span><span>BFrames</span></span></u></div></span></div><div><div class="title"><p class="paragraph">Encoder's positive maximum B-frame count, from 1 through 16. Invalid limits put the object in a failed state; they do not allocate unbounded storage.</p></div></div></div></div><div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>expect</span><wbr><span><span>Audio</span></span></u></div></span></div><div><div class="title"><p class="paragraph">Whether one encoded audio track must participate in startup and interleaving. Sources must use the same monotonic microsecond clock, as MediaMixer does.</p></div></div></div></div><div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span>nano</span><wbr><span><span>Time</span></span></u></div></span></div><div><div class="title"><p class="paragraph">Monotonic nanosecond clock used to bound startup; defaults to <a href="https://developer.android.com/reference/kotlin/java/lang/System.html#nanoTime()">System.nanoTime</a>.</p></div></div></div></div></div></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="CONSTRUCTOR">
+        <h2 class="tableheader">Constructors</h2>
+        <div class="table"><a data-name="882480841%2FConstructors%2F2069375596" anchor-label="EncodedMediaTimingBuffer" id="882480841%2FConstructors%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-togglable="CONSTRUCTOR" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-encoded-media-timing-buffer.html"><span>Encoded</span><wbr><span>Media</span><wbr><span>Timing</span><wbr><span><span>Buffer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="882480841%2FConstructors%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">constructor</span><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">maxBFrames<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">expectAudio<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a><span class="token punctuation">, </span></span><span class="parameter ">nanoTime<span class="token operator">: </span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator"> = </span>System::nanoTime</span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="TYPE">
+        <h2 class="tableheader">Types</h2>
+        <div class="table"><a data-name="-1010831675%2FClasslikes%2F2069375596" anchor-label="Companion" id="-1010831675%2FClasslikes%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-companion/index.html"><span><span>Companion</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1010831675%2FClasslikes%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">object </span><a href="-companion/index.html">Companion</a></div><div class="brief "><p class="paragraph">Timing limits shared by the owning transport modules.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="tableheader">Properties</h2>
+        <div class="table"><a data-name="-1610852492%2FProperties%2F2069375596" anchor-label="failure" id="-1610852492%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="failure.html"><span><span>failure</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1610852492%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="failure.html">failure</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Safe diagnostic reason for failure, or null. Failed objects accept no further media.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-381657608%2FProperties%2F2069375596" anchor-label="originUs" id="-381657608%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="origin-us.html"><span>origin</span><wbr><span><span>Us</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-381657608%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="origin-us.html">originUs</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Common input-clock origin in microseconds, or null before startup has been calibrated.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1145048855%2FProperties%2F2069375596" anchor-label="presentationDelayUs" id="1145048855%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="presentation-delay-us.html"><span>presentation</span><wbr><span>Delay</span><wbr><span><span>Us</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1145048855%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="presentation-delay-us.html">presentationDelayUs</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Shared presentation headroom in microseconds, or null while startup is pending.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="603186741%2FProperties%2F2069375596" anchor-label="retired" id="603186741%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="retired.html"><span><span>retired</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="603186741%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="retired.html">retired</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Whether the publication has retired this buffer. Retired callbacks produce no output.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="tableheader">Functions</h2>
+        <div class="table"><a data-name="1652198102%2FFunctions%2F2069375596" anchor-label="appendAudio" id="1652198102%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="append-audio.html"><span>append</span><wbr><span><span>Audio</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1652198102%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="append-audio.html"><span class="token function">appendAudio</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">mime<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">timeUs<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token punctuation">, </span></span><span class="parameter ">flags<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">data<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/java/nio/ByteBuffer.html">ByteBuffer</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../-encoded-media-sample/index.html">EncodedMediaSample</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Copies an audio access unit and returns newly schedulable audio/video samples in DTS order.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-609191727%2FFunctions%2F2069375596" anchor-label="appendVideo" id="-609191727%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="append-video.html"><span>append</span><wbr><span><span>Video</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-609191727%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="append-video.html"><span class="token function">appendVideo</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">mime<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">timeUs<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-long/index.html">Long</a><span class="token punctuation">, </span></span><span class="parameter ">flags<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">data<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/java/nio/ByteBuffer.html">ByteBuffer</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../-encoded-media-sample/index.html">EncodedMediaSample</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Copies a video access unit and returns newly schedulable audio/video samples in DTS order.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-2127482799%2FFunctions%2F2069375596" anchor-label="clear" id="-2127482799%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="clear.html"><span><span>clear</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-2127482799%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="clear.html"><span class="token function">clear</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Retires this publication, discarding all copied data and preventing future output.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="780906080%2FFunctions%2F2069375596" anchor-label="expireStartup" id="780906080%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="expire-startup.html"><span>expire</span><wbr><span><span>Startup</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="780906080%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="expire-startup.html"><span class="token function">expireStartup</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Marks an uncalibrated startup as failed. Call once the transport's startup timeout elapses.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1535830343%2FFunctions%2F2069375596" anchor-label="reject" id="1535830343%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="reject.html"><span><span>reject</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1535830343%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="reject.html"><span class="token function">reject</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">reason<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Rejects media that cannot be represented by the owning transport and discards pending data.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1816015973%2FFunctions%2F2069375596" anchor-label="takeFailure" id="-1816015973%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="take-failure.html"><span>take</span><wbr><span><span>Failure</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1816015973%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="take-failure.html"><span class="token function">takeFailure</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Returns a failure reason once for transport reporting, or null if absent/already reported.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="footer">
+        <div class="footer--container">
+            <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+            <div class="footer--content">
+                <div>
+                    <span>Generated by </span>
+                    <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                        Dokka
+                    </a>
+                    <div>© 2026 Copyright</div>
+                </div>
+            </div>
+        </div>
+    </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

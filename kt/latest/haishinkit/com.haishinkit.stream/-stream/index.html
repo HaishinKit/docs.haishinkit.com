@@ -93,7 +93,7 @@
   <div class="breadcrumbs"><a href="../../index.html">haishinkit</a><span class="delimiter">/</span><a href="../index.html">com.haishinkit.stream</a><span class="delimiter">/</span><span class="current">Stream</span></div>
   <div class="cover ">
     <h1 class="cover"><span><span>Stream</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">class </span><a href="index.html">Stream</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter ">playbackDynamicRangeMode<span class="token operator">: </span><a href="../../com.haishinkit.graphics/-dynamic-range-mode/index.html">DynamicRangeMode</a></span></span><span class="token punctuation">)</span> : <a href="../../com.haishinkit.media/-media-output/index.html">MediaOutput</a>, <a href="../../com.haishinkit.media/-media-output-data-source/index.html">MediaOutputDataSource</a></div><p class="paragraph">Base class for streams that encode captured media or decode incoming media.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">class </span><a href="index.html">Stream</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a><span class="token punctuation">, </span></span><span class="parameter ">playbackDynamicRangeMode<span class="token operator">: </span><a href="../../com.haishinkit.graphics/-dynamic-range-mode/index.html">DynamicRangeMode</a></span></span><span class="token punctuation">)</span> : <a href="../../com.haishinkit.media/-media-output/index.html">MediaOutput</a>, <a href="../../com.haishinkit.media/-audio-mixing-data-source/index.html">AudioMixingDataSource</a></div><p class="paragraph">Base class for streams that encode captured media or decode incoming media.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -119,7 +119,22 @@
       </div>
       <div data-togglable="PROPERTY">
         <h2 class="tableheader">Properties</h2>
-        <div class="table"><a data-name="-1873345202%2FProperties%2F2069375596" anchor-label="audioSetting" id="-1873345202%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+        <div class="table"><a data-name="1618224914%2FProperties%2F2069375596" anchor-label="audioMixerSettings" id="1618224914%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="audio-mixer-settings.html"><span>audio</span><wbr><span>Mixer</span><wbr><span><span>Settings</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1618224914%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">val </span><a href="audio-mixer-settings.html">audioMixerSettings</a><span class="token operator">: </span><a href="../../com.haishinkit.media/-audio-mixer-settings/index.html">AudioMixerSettings</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The upstream mixed PCM format, or null when this stream is not fed by a mixer.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1873345202%2FProperties%2F2069375596" anchor-label="audioSetting" id="-1873345202%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
           <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
@@ -190,6 +205,21 @@
               <div>
                 <div class="title">
                   <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="media-link.html">mediaLink</a><span class="token operator">: </span><a href="../../com.haishinkit.media/-media-link/index.html">MediaLink</a></div><div class="brief "><p class="paragraph">Coordinates audio and video playback timing for decoded media.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="985147191%2FProperties%2F2069375596" anchor-label="playbackObserver" id="985147191%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="playback-observer.html"><span>playback</span><wbr><span><span>Observer</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="985147191%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-volatile/index.html"><span class="token annotation builtin">Volatile</span></a></div></div><span class="token keyword">var </span><a href="playback-observer.html">playbackObserver</a><span class="token operator">: </span><a href="../-stream-playback-observer/index.html">StreamPlaybackObserver</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Optional decoded-media diagnostics, disabled by default. Set to <code class="lang-kotlin">null</code> to stop observing.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -269,6 +299,21 @@
               <div>
                 <div class="title">
                   <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="dispose.html"><span class="token function">dispose</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Detaches registered outputs and releases audio and video codec resources.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="653883307%2FFunctions%2F2069375596" anchor-label="getEncodingStatistics" id="653883307%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="get-encoding-statistics.html"><span>get</span><wbr><span>Encoding</span><wbr><span><span>Statistics</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="653883307%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="get-encoding-statistics.html"><span class="token function">getEncodingStatistics</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">resetInterval<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../-stream-encoding-statistics/index.html">StreamEncodingStatistics</a></div><div class="brief "><p class="paragraph">Samples real encoder output, starting a new baseline when an encoder restarts. No timer.</p></div></div></div>
                 </div>
               </div>
             </div>

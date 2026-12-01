@@ -93,7 +93,7 @@
   <div class="breadcrumbs"><a href="../../index.html">haishinkit</a><span class="delimiter">/</span><a href="../index.html">com.haishinkit.media.source</a><span class="delimiter">/</span><span class="current">AudioRecordSource</span></div>
   <div class="cover ">
     <h1 class="cover"><span>Audio</span><wbr><span>Record</span><wbr><span><span>Source</span></span></h1>
-    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">AudioRecordSource</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a></span></span><span class="token punctuation">)</span> : <a href="../-audio-source/index.html">AudioSource</a></div><p class="paragraph">Captures PCM audio using <a href="https://developer.android.com/reference/kotlin/android/media/AudioRecord.html">AudioRecord</a>.</p><p class="paragraph">Grant <code class="lang-kotlin">RECORD_AUDIO</code> permission and configure capture settings before attaching this source with <code class="lang-kotlin">MediaMixer.attachAudio</code>. The default format is 16-bit mono PCM at 44,100 Hz.</p></div></div>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">class </span><a href="index.html">AudioRecordSource</a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">context<span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/content/Context.html">Context</a></span></span><span class="token punctuation">)</span> : <a href="../-pcm-audio-source/index.html">PcmAudioSource</a></div><p class="paragraph">Captures PCM audio using <a href="https://developer.android.com/reference/kotlin/android/media/AudioRecord.html">AudioRecord</a>.</p><p class="paragraph">Grant <code class="lang-kotlin">RECORD_AUDIO</code> permission and configure capture settings before attaching this source with <code class="lang-kotlin">MediaMixer.attachAudio</code>. The default format is 16-bit mono PCM at 44,100 Hz.</p></div></div>
   </div>
   <div class="tabbedcontent">
     <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
@@ -138,7 +138,22 @@
       </div>
       <div data-togglable="PROPERTY">
         <h2 class="tableheader">Properties</h2>
-        <div class="table"><a data-name="10181112%2FProperties%2F2069375596" anchor-label="audioRecord" id="10181112%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+        <div class="table"><a data-name="-441445102%2FProperties%2F2069375596" anchor-label="audioFormat" id="-441445102%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="audio-format.html"><span>audio</span><wbr><span><span>Format</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-441445102%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">val </span><a href="audio-format.html">audioFormat</a><span class="token operator">: </span><a href="../../com.haishinkit.media.audio/-pcm-audio-format/index.html">PcmAudioFormat</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="10181112%2FProperties%2F2069375596" anchor-label="audioRecord" id="10181112%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
           <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
             <div class="main-subrow keyValue ">
               <div class=""><span class="inline-flex">
@@ -148,7 +163,22 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="audio-record.html">audioRecord</a><span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/media/AudioRecord.html">AudioRecord</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The lazily created recorder, or <code class="lang-kotlin">null</code> if audio recording permission has not been granted.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="audio-record.html">audioRecord</a><span class="token operator">: </span><a href="https://developer.android.com/reference/kotlin/android/media/AudioRecord.html">AudioRecord</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">The lazily created recorder, or <code class="lang-kotlin">null</code> without recording permission or during recovery backoff.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1510086048%2FProperties%2F2069375596" anchor-label="audioSessionId" id="1510086048%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="audio-session-id.html"><span>audio</span><wbr><span>Session</span><wbr><span><span>Id</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1510086048%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="audio-session-id.html">audioSessionId</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">?</span></div><div class="brief "><p class="paragraph">Current capture session, without creating a recorder. Null while closed.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -193,7 +223,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">var </span><a href="is-muted.html">isMuted</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Whether captured audio is replaced with silence.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><div class="block"><div class="block"><span class="token annotation builtin">@</span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin.jvm/-volatile/index.html"><span class="token annotation builtin">Volatile</span></a></div></div><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">var </span><a href="is-muted.html">isMuted</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Whether captured audio is replaced with silence.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -213,6 +243,21 @@
               </div>
             </div>
           </div>
+<a data-name="-689380585%2FProperties%2F2069375596" anchor-label="preferBluetoothMicrophone" id="-689380585%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="prefer-bluetooth-microphone.html"><span>prefer</span><wbr><span>Bluetooth</span><wbr><span><span>Microphone</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-689380585%2FProperties%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="prefer-bluetooth-microphone.html">preferBluetoothMicrophone</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-boolean/index.html">Boolean</a></div><div class="brief "><p class="paragraph">Prefer a connected Bluetooth headset microphone, falling back to system input on removal. Configure before the first <a href="audio-record.html">audioRecord</a> access or mixer attach/<a href="open.html">open</a> call. Requires <code class="lang-kotlin">MODIFY_AUDIO_SETTINGS</code> permission. This opts into voice-communication capture/routing, which can also route playback to the headset. <a href="sample-rate.html">sampleRate</a> and <a href="channel.html">channel</a> remain the PCM format delivered to the mixer; Android converts the device's native format. The mixer's output format is selected independently and can convert this input to a different rate/channel count.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
 <a data-name="1087677681%2FProperties%2F2069375596" anchor-label="sampleRate" id="1087677681%2FProperties%2F2069375596" data-filterable-set=":haishinkit/release"></a>
           <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
             <div class="main-subrow keyValue ">
@@ -223,7 +268,7 @@
                   </span></span></div>
               <div>
                 <div class="title">
-                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="sample-rate.html">sampleRate</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The capture sample rate, in hertz.</p></div></div></div>
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">var </span><a href="sample-rate.html">sampleRate</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">The requested client PCM sample rate, in hertz. Configure before opening the recorder. Android converts the hardware input to this rate; route changes do not change it.</p></div></div></div>
                 </div>
               </div>
             </div>
@@ -273,6 +318,21 @@
               <div>
                 <div class="title">
                   <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">override </span><span class="token keyword">fun </span><a href="read.html"><span class="token function">read</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">track<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.haishinkit.media/-media-buffer/index.html">MediaBuffer</a></div><div class="brief "><p class="paragraph">Reads audio for the given track.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-384206868%2FFunctions%2F2069375596" anchor-label="readChecked" id="-384206868%2FFunctions%2F2069375596" data-filterable-set=":haishinkit/release"></a>
+          <div class="table-row table-row_content" data-filterable-current=":haishinkit/release" data-filterable-set=":haishinkit/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="read-checked.html"><span>read</span><wbr><span><span>Checked</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-384206868%2FFunctions%2F2069375596"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":haishinkit/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="read-checked.html"><span class="token function">readChecked</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">track<span class="token operator">: </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="../../com.haishinkit.media/-media-buffer/index.html">MediaBuffer</a></div><div class="brief "><p class="paragraph">Reads PCM like <a href="read.html">read</a>, but throws <a href="https://developer.android.com/reference/kotlin/java/io/IOException.html">IOException</a> for negative AudioRecord error codes. A valid zero-byte read still returns an empty buffer. Use this when an input pipeline must retire a failed recorder rather than continue polling empty PCM.</p></div></div></div>
                 </div>
               </div>
             </div>
