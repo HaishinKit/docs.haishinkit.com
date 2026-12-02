@@ -1,0 +1,9 @@
+{
+  "status": "development",
+  "repository": "https://github.com/HaishinKit/MCPHaishinKit",
+  "revision": "6d503918ad60a7eda5296c2f38d14bd797e2c395",
+  "ci": "https://github.com/HaishinKit/MCPHaishinKit/actions/runs/46749735102",
+  "artifact": "package-validation",
+  "hostingBasePath": "/mcp/development",
+  "xcode": "27.2"
+}
