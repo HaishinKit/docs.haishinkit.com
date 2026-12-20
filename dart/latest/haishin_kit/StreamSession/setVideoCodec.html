@@ -63,9 +63,11 @@
     </section>
     
 <section class="desc markdown">
-  <p>Selects an OS video encoder without changing native bitrate or dimensions.</p>
+  <p>Selects a native system or software encoder without changing bitrate or size.</p>
 <p>Select before connecting. HLG publishing requires <a href="../../haishin_kit/VideoCodec.html">VideoCodec.hevc</a> or,
-on supported Android devices, <a href="../../haishin_kit/VideoCodec.html">VideoCodec.av1</a>. Server support is required.</p>
+on compatible Android and desktop hosts, <a href="../../haishin_kit/VideoCodec.html">VideoCodec.av1</a>.
+Server support is required.
+A rejected selection throws and retains the previously acknowledged codec.</p>
 </section>
 
 
@@ -74,11 +76,15 @@ on supported Android devices, <a href="../../haishin_kit/VideoCodec.html">VideoC
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">Future&lt;void&gt; setVideoCodec(VideoCodec codec) async {
   assert(_memory != null);
-  _videoSettings = _videoSettings.copyWith(codec: codec);
+  final revision = ++_videoCodecRevision;
   await StreamSessionPlatformInterface.instance.setVideoSettings({
     &#39;memory&#39;: _memory,
     &#39;settings&#39;: {&#39;codec&#39;: codec.name},
   });
+  if (revision &gt; _appliedVideoCodecRevision) {
+    _appliedVideoCodecRevision = revision;
+    _videoSettings = _videoSettings.copyWith(codec: codec);
+  }
 }</code></pre>
 </section>
 
@@ -107,7 +113,7 @@ on supported Android devices, <a href="../../haishin_kit/VideoCodec.html">VideoC
 <footer>
   <span class="no-break">
     haishin_kit
-      0.20.0
+      0.21.0
   </span>
   
 </footer>

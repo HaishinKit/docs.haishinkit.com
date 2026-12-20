@@ -48,12 +48,21 @@
 <a href="https://pub.dev/packages/haishin_kit"><img src="https://img.shields.io/pub/v/haishin_kit.svg" alt="pub package"></a>
 <a href="#-installation"><img src="https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&amp;logoColor=white" alt="Android API 24+"></a>
 <a href="#-installation"><img src="https://img.shields.io/badge/Apple-iOS%2015%2B%20%7C%20macOS%2012%2B-black?logo=apple" alt="Apple platforms"></a>
+<a href="#-installation"><img src="https://img.shields.io/badge/Windows-x64%20beta-0078D4" alt="Windows x64 beta"></a>
+<a href="#-installation"><img src="https://img.shields.io/badge/Linux-x64%20beta-FCC624?logo=linux&amp;logoColor=black" alt="Linux x64 beta"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-BSD--3--Clause-blue" alt="BSD-3-Clause"></a></p>
-<p>A Flutter interface to HaishinKit's native streaming libraries for Android, iOS,
-and macOS. Capture, compose, preview, publish, and play audio/video with RTMP,
-RTMPS, SRT, WHIP, and WHEP.</p>
+<p>HaishinKit brings live audio and video streaming to Flutter on Android, iOS,
+macOS, <strong>Windows x64 (beta)</strong>, and <strong>Linux x64 (beta)</strong>. Capture, compose,
+preview, publish, and play streams with RTMP, RTMPS, SRT, WHIP, and WHEP.</p>
+<p>Windows and Linux use HaishinKit.net through Dart FFI. The same <code>MediaMixer</code>,
+<code>StreamSession</code>, and <code>StreamSessionView</code> APIs support native textures and
+RTMP(S) HLG streaming with SDR previews. See the
+<a href="tool/desktop_test/README.md">desktop build and test guide</a> for codec
+dependencies and platform limitations.</p>
 <p><a href="https://docs.haishinkit.com/dart/latest/">API reference</a> ·
 <a href="https://pub.dev/packages/haishin_kit">pub.dev</a> · <a href="example/README.md">Example app</a></p>
+<h2 id="-sponsorship">💖 Sponsorship</h2>
+<p><a href="https://github.com/sponsors/shogo4405">Support HaishinKit on GitHub Sponsors</a> to help fund ongoing maintenance and streaming compatibility testing.</p>
 <h2 id="-features">🎨 Features</h2>
 <ul>
 <li>Camera and microphone capture through a common <code>MediaMixer</code> interface.</li>
@@ -61,14 +70,14 @@ RTMPS, SRT, WHIP, and WHEP.</p>
 <li>Text, image, and video compositions, snapshots, and ScreenObject editing APIs.</li>
 <li>Local video asset composition and portable scene files with embedded media.</li>
 <li>Native video textures for Flutter previews and playback.</li>
-<li>OS video encoder selection, including AV1/VP8/VP9 for Android RTMP.</li>
+<li>Native video codec selection, including Apple AOM/VPX software encoding and Android OS encoders.</li>
 <li>HLG capture and native HDR previews on supported iOS and Android devices.</li>
 <li>A common <code>StreamSession</code> lifecycle across supported platforms.</li>
 </ul>
 <h2 id="-installation">📦 Installation</h2>
-<p>Add the published package to your app's <code>pubspec.yaml</code>:</p>
+<p>Add the package to your app's <code>pubspec.yaml</code>:</p>
 <pre class="language-yaml"><code class="language-yaml">dependencies:
-  haishin_kit: ^0.20.0
+  haishin_kit: ^0.21.0
 </code></pre>
 <pre class="language-sh"><code class="language-sh">flutter pub get
 </code></pre>
@@ -93,8 +102,18 @@ RTMPS, SRT, WHIP, and WHEP.</p>
 <td>macOS</td>
 <td>macOS 12; Xcode 26+</td>
 </tr>
+<tr>
+<td>Windows beta</td>
+<td>x64, Visual Studio C++ desktop tools and Windows SDK</td>
+</tr>
+<tr>
+<td>Linux beta</td>
+<td>x64, glibc, GTK 3, libepoxy, clang and zlib development files</td>
+</tr>
 </tbody>
 </table>
+<p>Windows and Linux x64 support is in beta. Builds require the .NET 10 SDK
+or a matching prebuilt Native AOT library.</p>
 <p>The Android app minimum follows Flutter's SDK minimum; the native bridge declares
 API 23. Android WHIP audio publishing requires an Opus encoder, provided by
 Android 10+.</p>
@@ -108,7 +127,7 @@ for permissions, Android build properties, Apple setup, and session lifecycle.</
 for capture, composition, stream sessions, and protocol integration.</p>
 <p>The <a href="lib/haishin_kit.dart">library documentation source</a> includes a versioned
 Swift/Kotlin feature comparison and tracks which native features Flutter exposes.</p>
-<p>The install example targets <strong>0.20.0</strong>. The <code>main</code> branch may include changes
+<p>The install example targets <strong>0.21.0</strong>. The <code>main</code> branch may include changes
 ahead of the published package or API reference; use a matching release tag when
 working with a published version.</p>
 <h2 id="-examples">🐾 Examples</h2>
@@ -117,9 +136,9 @@ text/image overlays, optional picture-in-picture camera capture, and touch editi
 Its studio interface keeps the preview clear, with camera tools in a bottom sheet.</p>
 <p>Flutter example running on Android (English, Pixel 5a):</p>
 <p>
-<img src="example/design/screenshots/publish.png" width="240" alt="Flutter sample publishing screen with a live camera preview in English on a Pixel 5a">
-<img src="example/design/screenshots/settings.png" width="240" alt="Flutter sample connection settings in English on a Pixel 5a">
-<img src="example/design/screenshots/playback.png" width="240" alt="Flutter sample playback waiting screen in English on a Pixel 5a">
+<img src="https://raw.githubusercontent.com/HaishinKit/HaishinKit.dart/0.20.0/example/design/screenshots/publish.png" width="240" alt="Flutter sample publishing screen with a live camera preview in English on a Pixel 5a">
+<img src="https://raw.githubusercontent.com/HaishinKit/HaishinKit.dart/0.20.0/example/design/screenshots/settings.png" width="240" alt="Flutter sample connection settings in English on a Pixel 5a">
+<img src="https://raw.githubusercontent.com/HaishinKit/HaishinKit.dart/0.20.0/example/design/screenshots/playback.png" width="240" alt="Flutter sample playback waiting screen in English on a Pixel 5a">
 </p>
 <p>From a repository checkout:</p>
 <pre class="language-sh"><code class="language-sh">cd example
@@ -132,12 +151,10 @@ flutter run
 <ul>
 <li><a href="https://github.com/HaishinKit/HaishinKit.swift">HaishinKit.swift</a> — Apple platforms.</li>
 <li><a href="https://github.com/HaishinKit/HaishinKit.kt">HaishinKit.kt</a> — Android.</li>
+<li><a href="https://github.com/HaishinKit/HaishinKit.net">HaishinKit.net</a> — Windows and Linux (beta).</li>
 </ul>
 <h2 id="-support">💖 Support</h2>
-<p>Community discussion is open to everyone following the
-<a href="https://github.com/HaishinKit/HaishinKit.dart?tab=coc-ov-file">code of conduct</a>. Technical support is available to
-contributors, academic researchers, and <a href="https://github.com/sponsors/shogo4405">sponsors</a>.
-The $50/month sponsorship tier includes priority support through Issues/Discussions.</p>
+<p>See the <a href="https://github.com/HaishinKit/.github/blob/main/SUPPORT.md">support guide</a> for bug reports, questions, and paid development.</p>
 <h2 id="-license">📜 License</h2>
 <p><a href="LICENSE">BSD 3-Clause</a>. Native dependencies carry their own licenses;
 see the native projects for third-party notices.</p>
@@ -181,7 +198,7 @@ see the native projects for third-party notices.</p>
 <footer>
   <span class="no-break">
     haishin_kit
-      0.20.0
+      0.21.0
   </span>
   
 </footer>

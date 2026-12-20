@@ -74,6 +74,7 @@ Change dimensions only while the session is closed.</p>
   <h2><span>Implementation</span></h2>
   <pre class="language-dart"><code class="language-dart">Future&lt;void&gt; setVideoSettings(VideoCodecSettings settings) async {
   assert(_memory != null);
+  _appliedVideoCodecRevision = ++_videoCodecRevision;
   _videoSettings = settings;
   await StreamSessionPlatformInterface.instance.setVideoSettings({
     &quot;memory&quot;: _memory,
@@ -107,7 +108,7 @@ Change dimensions only while the session is closed.</p>
 <footer>
   <span class="no-break">
     haishin_kit
-      0.20.0
+      0.21.0
   </span>
   
 </footer>

@@ -72,7 +72,8 @@
   &#47;&#47;&#47; The capture session mode. Defaults to [CaptureSessionMode.single].
   @Default(CaptureSessionMode.single) CaptureSessionMode captureSessionMode,
 
-  &#47;&#47;&#47; Whether to mix multiple audio tracks. Defaults to `false`.
+  &#47;&#47;&#47; Whether to mix multiple audio tracks on Apple, Windows and Linux.
+  &#47;&#47;&#47; By default desktop mixers only play the selected main audio track.
   @Default(false) bool multiTrackAudioMixingEnabled,
 }) = _MediaMixerOptions;</code></pre>
 </section>
@@ -102,7 +103,7 @@
 <footer>
   <span class="no-break">
     haishin_kit
-      0.20.0
+      0.21.0
   </span>
   
 </footer>

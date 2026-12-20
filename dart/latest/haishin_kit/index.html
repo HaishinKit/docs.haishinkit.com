@@ -65,8 +65,20 @@
 <a href="../haishin_kit/Screen-class.html">Screen</a>, <a href="../haishin_kit/StreamSession-class.html">StreamSession</a> for network sessions, and <a href="../haishin_kit/StreamSessionView-class.html">StreamSessionView</a>
 for native video previews and playback.</p>
 <h2 id="platform-integration">Platform integration</h2>
+<p>Windows and Linux x64 use a .NET 10 Native AOT shared library built by
+Flutter's CMake build. Install the SDK, MSVC with the Windows SDK on
+Windows, or clang and zlib development headers on glibc Linux.
+Desktop publishing selects the newest live <a href="../haishin_kit/MediaMixer-class.html">MediaMixer</a> matching the
+session's dynamic range at <a href="../haishin_kit/StreamSession/create.html">StreamSession.create</a>. Resize its screen
+and use the same size for <a href="../haishin_kit/StreamSession/setVideoSize.html">StreamSession.setVideoSize</a>. With no mixer,
+a publisher establishes a transport connection only.</p>
+<p>Desktop <a href="../haishin_kit/StreamSessionView-class.html">StreamSessionView</a> uses a native texture with a CPU fallback.
+HLG previews are tone mapped to SDR. Codec libraries are host dependent.
+Linux H.264/AAC requires the HaishinKit OpenH264 bridge, OpenH264 and
+FDK AAC. SRT requires libsrt and WHIP/WHEP require libdatachannel.
+Dispose sessions before their mixer and before a development hot restart.</p>
 <p>Use Flutter 3.44+, Dart 3.12+, and Xcode 26+ for Apple builds. The native Apple
-bridge uses HaishinKit.swift 2.3.2 through Swift Package Manager, targeting
+bridge uses HaishinKit.swift 2.3.3 through Swift Package Manager, targeting
 iOS 15 and macOS 12. CocoaPods installation of this plugin is not supported.
 Enable Swift Package Manager before resolving the consuming app:</p>
 <pre class="language-sh"><code class="language-sh">flutter config --enable-swift-package-manager
@@ -80,7 +92,8 @@ flutter pub get
 &lt;string&gt;Use the microphone for publishing.&lt;/string&gt;
 </code></pre>
 <p>On macOS, enable <code>com.apple.security.device.audio-input</code> and
-<code>com.apple.security.device.camera</code> in the app's Debug and Release entitlements.</p>
+<code>com.apple.security.device.camera</code> and <code>com.apple.security.network.client</code>
+in the app's Debug and Release entitlements.</p>
 <p>Android uses HaishinKit.kt 0.21.1 modules from JitPack and OpenGL composition.
 Use compile SDK 37+. The native bridge declares API 23, while Flutter 3.44
 requires an Android app minimum of API 24. With the repository's current
@@ -93,29 +106,29 @@ publishing needs an Opus encoder (available on Android 10+) and 48 kHz PCM.
 Plain HTTP requires the consuming app to allow cleartext traffic in its
 Android network-security configuration.</p>
 <h2 id="native-platform-feature-comparison">Native platform feature comparison</h2>
-<p>Verified against HaishinKit.swift <strong>2.3.2</strong> and HaishinKit.kt <strong>0.21.1</strong> on
-2026-11-28. These are native library capabilities, not a promise that every
+<p>Swift <strong>2.3.3</strong> capabilities were checked against release source on 2026-12-01.
+Kotlin <strong>0.21.1</strong> retains the comparison checked on 2026-11-28. This is an API
+comparison, not a streaming interoperability test or a promise that every
 feature is exposed by Flutter or supported by every device/server.
-The Flutter column below describes <code>haishin_kit: 0.20.0</code>, including its native
-dependency migration and new codec, HDR, asset and scene APIs.</p>
+The Flutter table describes the APIs available in haishin_kit 0.21.0.</p>
 <h3 id="native-video-and-transport-support">Native video and transport support</h3>
 <table>
 <thead>
 <tr>
 <th>Capability</th>
-<th>Swift 2.3.2</th>
+<th>Swift 2.3.3</th>
 <th>Kotlin 0.21.1</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>RTMP/RTMPS camera encoding</td>
-<td>H.264, HEVC</td>
+<td>H.264, HEVC; AV1/VP8/VP9 with registered optional factories</td>
 <td>H.264, HEVC, AV1, VP8, VP9</td>
 </tr>
 <tr>
 <td>RTMP/RTMPS video reception</td>
-<td>H.264, HEVC; AV1 with a VideoToolbox hardware decoder</td>
+<td>H.264, HEVC; AV1 with VideoToolbox hardware or registered AOM; VP8/VP9 with registered VPX</td>
 <td>H.264, HEVC, AV1, VP8, VP9 with suitable OS decoders</td>
 </tr>
 <tr>
@@ -130,7 +143,7 @@ dependency migration and new codec, HDR, asset and scene APIs.</p>
 </tr>
 <tr>
 <td>WHIP/WHEP video</td>
-<td>H.264</td>
+<td>H.264; VP8/VP9 (profile 0) with registered VPX</td>
 <td>H.264, VP8, VP9 (profile 0)</td>
 </tr>
 <tr>
@@ -161,20 +174,24 @@ dependency migration and new codec, HDR, asset and scene APIs.</p>
 </tbody>
 </table>
 <p>Codec support has three separate requirements: the transport must carry it,
-the OS must provide a compatible encoder/decoder, and the peer must accept
-the stream. Profile, size, frame rate and concurrent codec use also matter.
+a compatible system or registered software encoder/decoder must be available,
+and the peer must accept the stream. Profile, size, frame rate and concurrent codec use also matter.
 An OS capability listing is not a successful encode/decode test.
 The SRT rows describe these SDKs' MPEG-TS implementation, rather than every
 codec that the MPEG-TS container can represent.</p>
-<p>Swift's default streaming encoder uses VideoToolbox H.264/HEVC. Its optional
-AOMHaishinKit and VPXHaishinKit products provide separate codec APIs; their
-existence does not add AV1/VP8/VP9 camera publishing to the RTMP or RTC tables
-above. AV1 RTMP reception has no software fallback, and its HDR metadata path
-is outside the current Swift implementation. On unsupported hardware, native
-Swift keeps supported audio playing and ignores AV1 video.</p>
+<p>Swift's default streaming encoder uses VideoToolbox H.264/HEVC. Registering
+AOMHaishinKit or VPXHaishinKit codec factories enables their software codecs
+on the supported native transports above. This Flutter bridge links and
+registers AOM/VPX before creating sessions or reporting encoder availability.
+Native hosts may pre-register these identifiers; their factories are preserved
+and discovery reflects the encoding capabilities of those exact factories.
+AV1/VP8/VP9 publishing uses 8-bit SDR software encoding on iOS 16+ and macOS
+12+. iOS 15 keeps software decoding; normal Flutter camera/composition input
+cannot be converted for these encoders and explicit publishing selection fails.
+RTMP AV1 reception prefers supported VideoToolbox hardware, with AOM fallback
+on unsupported hardware. Software decoding does not support HDR.</p>
 <h3 id="flutter-exposure-and-migration-status">Flutter exposure and migration status</h3>
-<p>The following APIs are included in <strong>0.20.0</strong>. PR references link the
-implementation details. Use matching package and native release versions.</p>
+<p>Use matching package and native release versions.</p>
 <table>
 <thead>
 <tr>
@@ -193,15 +210,15 @@ implementation details. Use matching package and native release versions.</p>
 </tr>
 <tr>
 <td>RTMP playback codec detection</td>
-<td>Native H.264/HEVC/AV1 receive behavior</td>
 <td>Native H.264/HEVC/AV1/VP8/VP9 receive behavior</td>
-<td>Native dependency migration; no publishing codec selection required</td>
+<td>Native H.264/HEVC/AV1/VP8/VP9 receive behavior</td>
+<td>Apple software decoding: 0.21.0; no publishing codec selection required</td>
 </tr>
 <tr>
-<td>OS encoder discovery and codec selection</td>
-<td>H.264/HEVC; WHIP H.264</td>
+<td>Native encoder discovery and codec selection</td>
 <td>RTMP five codecs; SRT H.264/HEVC; WHIP H.264/VP8/VP9</td>
-<td><a href="https://github.com/HaishinKit/HaishinKit.dart/pull/204">PR #204</a></td>
+<td>RTMP five codecs; SRT H.264/HEVC; WHIP H.264/VP8/VP9</td>
+<td>Apple software codecs: 0.21.0; existing API: <a href="https://github.com/HaishinKit/HaishinKit.dart/pull/204">PR #204</a></td>
 </tr>
 <tr>
 <td>HLG capture and native HDR preview</td>
@@ -246,9 +263,9 @@ package declares only iOS and macOS on Apple platforms. Do not infer Flutter
 support from native package targets. AssetScreenObject is unavailable on
 native visionOS, and its example uses a generated test signal for publishing.</p>
 <p>Sources for this comparison:
-<a href="https://github.com/HaishinKit/HaishinKit.swift/blob/2.3.2/HaishinKit/Sources/Codec/VideoCodecSettings.swift">Swift encoder settings</a>,
-<a href="https://github.com/HaishinKit/HaishinKit.swift/blob/2.3.2/HaishinKit/Sources/Docs.docc/av1-playback.md">Swift AV1 reception</a>,
-<a href="https://github.com/HaishinKit/HaishinKit.swift/blob/2.3.2/RTCHaishinKit/Sources/RTC/RTCStream.swift">Swift RTC formats</a>,
+<a href="https://github.com/HaishinKit/HaishinKit.swift/blob/2.3.3/HaishinKit/Sources/Codec/VideoCodecSettings.swift">Swift encoder settings</a>,
+<a href="https://github.com/HaishinKit/HaishinKit.swift/blob/2.3.3/HaishinKit/Sources/Docs.docc/av1-playback.md">Swift AV1 reception</a>,
+<a href="https://github.com/HaishinKit/HaishinKit.swift/blob/2.3.3/RTCHaishinKit/Sources/RTC/RTCStream.swift">Swift RTC formats</a>,
 <a href="https://github.com/HaishinKit/HaishinKit.kt/blob/0.21.1/rtmp/src/main/java/com/haishinkit/rtmp/RtmpMuxer.kt">Kotlin RTMP muxer</a>,
 <a href="https://github.com/HaishinKit/HaishinKit.kt/blob/0.21.1/srt/src/main/java/com/haishinkit/srt/SrtStream.kt">Kotlin SRT stream</a>,
 <a href="https://github.com/HaishinKit/HaishinKit.kt/blob/0.21.1/rtc/src/main/java/com/haishinkit/rtc/RtcVideoCodec.kt">Kotlin RTC formats</a>.
@@ -313,12 +330,13 @@ layout and retained type/element properties. Unsupported objects/resources
 survive subsequent exports without rendering. Screen-owned media URIs expire
 on disposal; export a scene before disposing to persist media elsewhere.</p>
 <h2 id="video-codecs-and-hlg-hdr">Video codecs and HLG HDR</h2>
-<p>Query <code>HaishinKitPlatformInterface.instance.supportedVideoCodecs()</code> for OS
-encoders. Server/protocol support is a separate requirement: Android RTMP
-publishing supports H.264, HEVC, AV1, VP8 and VP9; Apple RTMP publishing
-supports H.264 and HEVC.
-SRT publishes H.264 and HEVC on both platforms. Android WHIP
-supports H.264/VP8/VP9; Apple WHIP uses H.264. No codecs are added by this API.</p>
+<p>Query <code>HaishinKitPlatformInterface.instance.supportedVideoCodecs()</code> for native
+encoders. iOS 16+ and macOS include AOM/VPX encoders for 8-bit SDR; Android
+reports OS encoders. Server/protocol support is a separate requirement:
+RTMP publishes H.264/HEVC/AV1/VP8/VP9, SRT publishes H.264/HEVC, and WHIP
+publishes H.264/VP8/VP9. Use only codecs returned by the availability query.
+The Apple bridge registers software codecs automatically; registration does
+not guarantee that every profile, size or frame rate can be encoded.</p>
 <p>Use <code>await session.setVideoCodec(codec)</code> before connecting to preserve native
 bitrate and dimensions. <code>setVideoSettings</code> explicitly applies all fields.</p>
 <p>HLG capture and display require iOS 16+ or Android 13+, compatible camera,
@@ -381,6 +399,14 @@ HLG playback supports HEVC; AV1 HDR metadata is outside the native Apple SDK.</p
   Selects the default audio input for capture.
 </dd>
 
+          <dt id="HaishinKitDesktop">
+  <span class="name "><a href="../haishin_kit/HaishinKitDesktop-class.html">HaishinKitDesktop</a></span> 
+
+</dt>
+<dd>
+  Windows and Linux plugin entry point, invoked by Flutter's Dart registrant.
+</dd>
+
           <dt id="HaishinKitPlatformInterface">
   <span class="name "><a href="../haishin_kit/HaishinKitPlatformInterface-class.html">HaishinKitPlatformInterface</a></span> 
 
@@ -410,7 +436,7 @@ HLG playback supports HEVC; AV1 HDR metadata is outside the native Apple SDK.</p
 
 </dt>
 <dd>
-  Configures native dynamic range and Apple capture/audio mixing behavior.
+  Configures dynamic range, Apple capture sessions and audio mixing.
 </dd>
 
           <dt id="RestoredScreenObject">
@@ -625,7 +651,7 @@ that are rendered on the screen.
 
 </dt>
 <dd>
-  The video codec requested from the native OS encoder.
+  The video codec requested from a native system or software encoder.
 </dd>
 
           <dt id="VideoGravity">
@@ -799,7 +825,7 @@ that are rendered on the screen.
 <footer>
   <span class="no-break">
     haishin_kit
-      0.20.0
+      0.21.0
   </span>
   
 </footer>

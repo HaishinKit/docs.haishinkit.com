@@ -56,6 +56,11 @@
     
 <section class="desc markdown">
   <p>Settings for mixing captured audio.</p>
+<p>On Android, zero <code>channels</code> or <code>sampleRate</code> retains the native mixer's current
+output format (initially stereo at 48,000 Hz). An explicit format must be set
+before capture starts or a streaming output is registered. Supported channel
+counts are 1 and 2; supported rates in Hz are 8000, 12000, 16000, 22050, 24000,
+32000, 44100, 48000, and 96000. Muting can be changed while capture is running.</p>
 </section>
 
 
@@ -495,7 +500,7 @@ tools and by <a href="https://api.flutter.dev/flutter/foundation/DiagnosticsNode
 <footer>
   <span class="no-break">
     haishin_kit
-      0.20.0
+      0.21.0
   </span>
   
 </footer>

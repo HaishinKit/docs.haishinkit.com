@@ -85,8 +85,8 @@ Call <a href="../../haishin_kit/StreamSession/connect.html">connect</a> when rea
   object._memory = await HaishinKitPlatformInterface.instance
       .newSessionWithOptions(url, mode, dynamicRangeMode);
   object._dynamicRangeMode = dynamicRangeMode;
-  object._channel = EventChannel(
-    &quot;com.haishinkit.eventchannel&#47;${object._memory}&quot;,
+  object._readyState = StreamSessionPlatformInterface.instance.readyState(
+    object._memory,
   );
   return object;
 }</code></pre>
@@ -117,7 +117,7 @@ Call <a href="../../haishin_kit/StreamSession/connect.html">connect</a> when rea
 <footer>
   <span class="no-break">
     haishin_kit
-      0.20.0
+      0.21.0
   </span>
   
 </footer>
