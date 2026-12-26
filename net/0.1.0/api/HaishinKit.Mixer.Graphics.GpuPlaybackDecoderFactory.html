@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class GpuPlaybackDecoderFactory | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class GpuPlaybackDecoderFactory | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Opt-in bridge from native SDR decoders to StreamSession or file playback. Recent frames can be retained by the compositor. Older ScreenFrames remain readable.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory">
+
+
+
+  <h1 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory" class="text-break">
+    <span dir="auto">Class GpuPlaybackDecoderFactory</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a>.<a class="xref" href="HaishinKit.Mixer.Graphics.html">Graphics</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Opt-in bridge from native SDR decoders to StreamSession or file playback.
+Recent frames can be retained by the compositor. Older ScreenFrames remain readable.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class GpuPlaybackDecoderFactory : IVideoDecoderFactory</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">GpuPlaybackDecoderFactory</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Codecs.IVideoDecoderFactory.html">IVideoDecoderFactory</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>For macOS AV1, registration preserves the default libaom startup fallback.
+Use CodecCapabilities.CreateHardwareDecoderRegistry for an explicit hardware selection.</p>
+</div>
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory__ctor_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory__ctor_HaishinKit_Streaming_VideoStreamCodec_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.#ctor(HaishinKit.Streaming.VideoStreamCodec)">
+    <span dir="auto">GpuPlaybackDecoderFactory(VideoStreamCodec)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GpuPlaybackDecoderFactory(VideoStreamCodec codec)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Codecs_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Codecs*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Codecs" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Codecs">
+    <span dir="auto">Codecs</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyCollection&lt;VideoStreamCodec&gt; Codecs { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlycollection-1">IReadOnlyCollection</a>&lt;<a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_DefaultHlgMaximumRetainedBytes_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.DefaultHlgMaximumRetainedBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_DefaultHlgMaximumRetainedBytes" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.DefaultHlgMaximumRetainedBytes">
+    <span dir="auto">DefaultHlgMaximumRetainedBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Default packed byte budget per native HLG playback decoder (264 MiB).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int DefaultHlgMaximumRetainedBytes { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_DefaultMaximumRetainedBytes_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.DefaultMaximumRetainedBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_DefaultMaximumRetainedBytes" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.DefaultMaximumRetainedBytes">
+    <span dir="auto">DefaultMaximumRetainedBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Default packed byte budget per native SDR playback decoder (144 MiB).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static int DefaultMaximumRetainedBytes { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Identifier_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Identifier*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Identifier" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Identifier">
+    <span dir="auto">Identifier</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Identifier { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_MaximumRetainedBytes_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.MaximumRetainedBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_MaximumRetainedBytes" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.MaximumRetainedBytes">
+    <span dir="auto">MaximumRetainedBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Packed byte budget per decoder. Always keeps at least the newest frame.
+The default covers twelve UHD NV12 pictures. Set before creating the decoder.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MaximumRetainedBytes { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_PreviewOnly_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.PreviewOnly*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_PreviewOnly" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.PreviewOnly">
+    <span dir="auto">PreviewOnly</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Only for sessions whose sole video consumer is VideoPreviewOutput.
+Early eviction can keep a CPU snapshot for pictures still awaiting presentation.
+Do not access ScreenFrame pixels directly or attach other video consumers.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool PreviewOnly { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_CopyPixels_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.CopyPixels*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_CopyPixels_HaishinKit_Mixer_Video_VideoLayer_System_Span_System_Byte__" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.CopyPixels(HaishinKit.Mixer.Video.VideoLayer,System.Span{System.Byte})">
+    <span dir="auto">CopyPixels(VideoLayer, Span&lt;byte&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Copies a packed layer into caller-owned storage without exposing the
+decoder's private readback buffer. The copy is valid after the frame is released.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static void CopyPixels(VideoLayer layer, Span&lt;byte&gt; destination)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layer</code> <a class="xref" href="HaishinKit.Mixer.Video.VideoLayer.html">VideoLayer</a></dt>
+    <dd></dd>
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.span-1">Span</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Create_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Create*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Create_HaishinKit_Streaming_VideoStreamCodec_HaishinKit_Codecs_VideoDecoderOutput_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Create(HaishinKit.Streaming.VideoStreamCodec,HaishinKit.Codecs.VideoDecoderOutput)">
+    <span dir="auto">Create(VideoStreamCodec, VideoDecoderOutput)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IVideoDecoder Create(VideoStreamCodec candidate, VideoDecoderOutput output)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>candidate</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>output</code> <a class="xref" href="HaishinKit.Codecs.VideoDecoderOutput.html">VideoDecoderOutput</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.IVideoDecoder.html">IVideoDecoder</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_HasNativePreview_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.HasNativePreview*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_HasNativePreview_HaishinKit_Mixer_Video_VideoLayer_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.HasNativePreview(HaishinKit.Mixer.Video.VideoLayer)">
+    <span dir="auto">HasNativePreview(VideoLayer)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>True for a native, borrowed preview layer that can feed the platform compositor.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasNativePreview(VideoLayer layer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layer</code> <a class="xref" href="HaishinKit.Mixer.Video.VideoLayer.html">VideoLayer</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_HasVulkanBuffer_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.HasVulkanBuffer*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_HasVulkanBuffer_HaishinKit_Mixer_Video_VideoLayer_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.HasVulkanBuffer(HaishinKit.Mixer.Video.VideoLayer)">
+    <span dir="auto">HasVulkanBuffer(VideoLayer)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Whether a layer still has a buffer on its Vulkan decoder device.
+Pass the original layer to VideoCompositor for same-device compute.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool HasVulkanBuffer(VideoLayer layer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layer</code> <a class="xref" href="HaishinKit.Mixer.Video.VideoLayer.html">VideoLayer</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_IsAvailable_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.IsAvailable*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_IsAvailable_HaishinKit_Streaming_VideoStreamCodec_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.IsAvailable(HaishinKit.Streaming.VideoStreamCodec)">
+    <span dir="auto">IsAvailable(VideoStreamCodec)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks registration eligibility. H.264 and HEVC checks on macOS and Linux
+leave device selection open. Initialization and stream-specific checks can still fail.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsAvailable(VideoStreamCodec candidate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>candidate</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Retain_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Retain*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuPlaybackDecoderFactory_Retain_HaishinKit_Mixer_Video_VideoLayer_" data-uid="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.Retain(HaishinKit.Mixer.Video.VideoLayer)">
+    <span dir="auto">Retain(VideoLayer)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an owned reference when the exact packed image is still on the device.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static GpuVideoFrame? Retain(VideoLayer layer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layer</code> <a class="xref" href="HaishinKit.Mixer.Video.VideoLayer.html">VideoLayer</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html">GpuVideoFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

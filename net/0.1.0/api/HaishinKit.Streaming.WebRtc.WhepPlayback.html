@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class WhepPlayback | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class WhepPlayback | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Receives H.264, VP8 or VP9 with Opus from WHEP and exposes decoded NV12 and stereo PCM.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback">
+
+
+
+  <h1 id="HaishinKit_Streaming_WebRtc_WhepPlayback" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback" class="text-break">
+    <span dir="auto">Class WhepPlayback</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a>.<a class="xref" href="HaishinKit.Streaming.WebRtc.html">WebRtc</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.Streaming.WebRtc.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Receives H.264, VP8 or VP9 with Opus from WHEP and exposes decoded NV12 and stereo PCM.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class WhepPlayback : IStreamPlayback, IAsyncDisposable, IConnectionStatisticsSource</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">WhepPlayback</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Streaming.IStreamPlayback.html">IStreamPlayback</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iasyncdisposable">IAsyncDisposable</a></div>
+      <div><a class="xref" href="HaishinKit.Streaming.IConnectionStatisticsSource.html">IConnectionStatisticsSource</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_Completion_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.Completion*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_Completion" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.Completion">
+    <span dir="auto">Completion</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task Completion { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_ConnectAsync_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.ConnectAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_ConnectAsync_System_Uri_HaishinKit_Streaming_VideoStreamCodec_System_String_System_Collections_Generic_IReadOnlyList_System_String__System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.ConnectAsync(System.Uri,HaishinKit.Streaming.VideoStreamCodec,System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Threading.CancellationToken)">
+    <span dir="auto">ConnectAsync(Uri, VideoStreamCodec, string?, IReadOnlyList&lt;string&gt;?, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;WhepPlayback&gt; ConnectAsync(Uri url, VideoStreamCodec videoCodec, string? bearerToken = null, IReadOnlyList&lt;string&gt;? iceServers = null, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uri">Uri</a></dt>
+    <dd></dd>
+    <dt><code>videoCodec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>bearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>iceServers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.WebRtc.WhepPlayback.html">WhepPlayback</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_ConnectAsync_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.ConnectAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_ConnectAsync_System_Uri_System_String_System_Collections_Generic_IReadOnlyList_System_String__System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.ConnectAsync(System.Uri,System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Threading.CancellationToken)">
+    <span dir="auto">ConnectAsync(Uri, string?, IReadOnlyList&lt;string&gt;?, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;WhepPlayback&gt; ConnectAsync(Uri url, string? bearerToken = null, IReadOnlyList&lt;string&gt;? iceServers = null, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uri">Uri</a></dt>
+    <dd></dd>
+    <dt><code>bearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>iceServers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.WebRtc.WhepPlayback.html">WhepPlayback</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_ConnectObservedAsync_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.ConnectObservedAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_ConnectObservedAsync_System_Uri_HaishinKit_Streaming_VideoStreamCodec_HaishinKit_Streaming_IStreamPlaybackObserver_System_String_System_Collections_Generic_IReadOnlyList_System_String__System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.ConnectObservedAsync(System.Uri,HaishinKit.Streaming.VideoStreamCodec,HaishinKit.Streaming.IStreamPlaybackObserver,System.String,System.Collections.Generic.IReadOnlyList{System.String},System.Threading.CancellationToken)">
+    <span dir="auto">ConnectObservedAsync(Uri, VideoStreamCodec, IStreamPlaybackObserver, string?, IReadOnlyList&lt;string&gt;?, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Establishes WHEP playback with an observer attached before any decoded media is received.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;WhepPlayback&gt; ConnectObservedAsync(Uri url, VideoStreamCodec videoCodec, IStreamPlaybackObserver observer, string? bearerToken = null, IReadOnlyList&lt;string&gt;? iceServers = null, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uri">Uri</a></dt>
+    <dd></dd>
+    <dt><code>videoCodec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>observer</code> <a class="xref" href="HaishinKit.Streaming.IStreamPlaybackObserver.html">IStreamPlaybackObserver</a></dt>
+    <dd></dd>
+    <dt><code>bearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>iceServers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.WebRtc.WhepPlayback.html">WhepPlayback</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_DisposeAsync_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.DisposeAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_DisposeAsync" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.DisposeAsync">
+    <span dir="auto">DisposeAsync()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or
+resetting unmanaged resources asynchronously.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ValueTask DisposeAsync()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask">ValueTask</a></dt>
+    <dd><p>A task that represents the asynchronous dispose operation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_GetAudio_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.GetAudio*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_GetAudio_System_Int64_System_Int32_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.GetAudio(System.Int64,System.Int32)">
+    <span dir="auto">GetAudio(long, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads decoded audio for the caller's sample timeline, or null when no block is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenAudioFrame? GetAudio(long firstSample, int samplesPerChannel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>firstSample</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>samplesPerChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenAudioFrame.html">ScreenAudioFrame</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_GetStatistics_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.GetStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_GetStatistics_System_Boolean_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.GetStatistics(System.Boolean)">
+    <span dir="auto">GetStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the counters. When requested, advances the baseline for the next interval.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ConnectionStatistics GetStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.ConnectionStatistics.html">ConnectionStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_WebRtc_WhepPlayback_GetVideo_" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.GetVideo*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_WebRtc_WhepPlayback_GetVideo" data-uid="HaishinKit.Streaming.WebRtc.WhepPlayback.GetVideo">
+    <span dir="auto">GetVideo()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads the current video frame, or null when no frame is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenFrame? GetVideo()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

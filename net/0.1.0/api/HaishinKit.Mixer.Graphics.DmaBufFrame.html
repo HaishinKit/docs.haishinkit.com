@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class DmaBufFrame | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class DmaBufFrame | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="A completed Linux VA-API surface with a DRM PRIME 2 export.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame">
+
+
+
+  <h1 id="HaishinKit_Mixer_Graphics_DmaBufFrame" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame" class="text-break">
+    <span dir="auto">Class DmaBufFrame</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a>.<a class="xref" href="HaishinKit.Mixer.Graphics.html">Graphics</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A completed Linux VA-API surface with a DRM PRIME 2 export.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class DmaBufFrame : GpuVideoFrame, IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html">GpuVideoFrame</a></div>
+      <div><span class="xref">DmaBufFrame</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html#HaishinKit_Mixer_Graphics_GpuVideoFrame_Width">GpuVideoFrame.Width</a>
+    </div>
+    <div>
+      <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html#HaishinKit_Mixer_Graphics_GpuVideoFrame_Height">GpuVideoFrame.Height</a>
+    </div>
+    <div>
+      <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html#HaishinKit_Mixer_Graphics_GpuVideoFrame_Format">GpuVideoFrame.Format</a>
+    </div>
+    <div>
+      <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html#HaishinKit_Mixer_Graphics_GpuVideoFrame_Storage">GpuVideoFrame.Storage</a>
+    </div>
+    <div>
+      <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html#HaishinKit_Mixer_Graphics_GpuVideoFrame_ByteCount">GpuVideoFrame.ByteCount</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Mixer_Graphics_DmaBufFrame_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Use with trusted peers. A duplicate file descriptor does not reserve a decoder slot.
+Retain the source frame until all consumers have released it, including any delayed encoder work.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Layout_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Layout*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Layout" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Layout">
+    <span dir="auto">Layout</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DmaBufLayout Layout { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufLayout.html">DmaBufLayout</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_UVObject_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.UVObject*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_UVObject" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.UVObject">
+    <span dir="auto">UVObject</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DmaBufObject? UVObject { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufObject.html">DmaBufObject</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Dispose_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Dispose*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Dispose" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Dispose">
+    <span dir="auto">Dispose()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Export_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Export*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Export" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Export">
+    <span dir="auto">Export()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Duplicates a single-object frame. Use Export(0) and Export(1) when UVObject is present.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SafeFileHandle Export()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.win32.safehandles.safefilehandle">SafeFileHandle</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Export_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Export*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Export_System_Int32_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Export(System.Int32)">
+    <span dir="auto">Export(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an independently owned close-on-exec descriptor. Dispose after sending via SCM_RIGHTS.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SafeFileHandle Export(int objectIndex)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>objectIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.win32.safehandles.safefilehandle">SafeFileHandle</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Import_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Import*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Import_HaishinKit_Mixer_Graphics_DmaBufLayout_Microsoft_Win32_SafeHandles_SafeFileHandle_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Import(HaishinKit.Mixer.Graphics.DmaBufLayout,Microsoft.Win32.SafeHandles.SafeFileHandle)">
+    <span dir="auto">Import(DmaBufLayout, SafeFileHandle)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Imports a borrowed DMA-BUF descriptor on the selected render node. The sender must
+finish writing and synchronize the image before sending its descriptor.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static DmaBufFrame Import(DmaBufLayout layout, SafeFileHandle fd)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layout</code> <a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufLayout.html">DmaBufLayout</a></dt>
+    <dd></dd>
+    <dt><code>fd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.win32.safehandles.safefilehandle">SafeFileHandle</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufFrame.html">DmaBufFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Import_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Import*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Import_HaishinKit_Mixer_Graphics_DmaBufLayout_Microsoft_Win32_SafeHandles_SafeFileHandle_HaishinKit_Mixer_Graphics_DmaBufObject_Microsoft_Win32_SafeHandles_SafeFileHandle_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Import(HaishinKit.Mixer.Graphics.DmaBufLayout,Microsoft.Win32.SafeHandles.SafeFileHandle,HaishinKit.Mixer.Graphics.DmaBufObject,Microsoft.Win32.SafeHandles.SafeFileHandle)">
+    <span dir="auto">Import(DmaBufLayout, SafeFileHandle, DmaBufObject, SafeFileHandle)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Imports two borrowed NV12 or P010 objects, one per plane, in Y then UV order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static DmaBufFrame Import(DmaBufLayout layout, SafeFileHandle yFd, DmaBufObject uvObject, SafeFileHandle uvFd)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>layout</code> <a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufLayout.html">DmaBufLayout</a></dt>
+    <dd></dd>
+    <dt><code>yFd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.win32.safehandles.safefilehandle">SafeFileHandle</a></dt>
+    <dd></dd>
+    <dt><code>uvObject</code> <a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufObject.html">DmaBufObject</a></dt>
+    <dd></dd>
+    <dt><code>uvFd</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/microsoft.win32.safehandles.safefilehandle">SafeFileHandle</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufFrame.html">DmaBufFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Receive_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Receive*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Receive_System_Net_Sockets_Socket_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Receive(System.Net.Sockets.Socket)">
+    <span dir="auto">Receive(Socket)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Receives a ready packet without waiting. Only accept trusted peers.
+Acknowledge only after releasing all uses, including pending encoder inputs.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static DmaBufFrame Receive(Socket connectedSeqpacket)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>connectedSeqpacket</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufFrame.html">DmaBufFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Retain_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Retain*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Retain" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Retain">
+    <span dir="auto">Retain()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override DmaBufFrame Retain()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufFrame.html">DmaBufFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_Send_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Send*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_Send_System_Net_Sockets_Socket_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.Send(System.Net.Sockets.Socket)">
+    <span dir="auto">Send(Socket)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Nonblocking SCM_RIGHTS transfer to a trusted connected Unix SOCK_SEQPACKET peer.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Send(Socket connectedSeqpacket)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>connectedSeqpacket</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.sockets.socket">Socket</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_Graphics_DmaBufFrame_Send_System_Net_Sockets_Socket__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Retain this frame until the peer acknowledges completion. If the queue is full
+this call throws IOException. Use a dedicated bounded channel for preview traffic.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufFrame_TryCopyTo_" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.TryCopyTo*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufFrame_TryCopyTo_System_Span_System_Byte__" data-uid="HaishinKit.Mixer.Graphics.DmaBufFrame.TryCopyTo(System.Span{System.Byte})">
+    <span dir="auto">TryCopyTo(Span&lt;byte&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool TryCopyTo(Span&lt;byte&gt; destination)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.span-1">Span</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

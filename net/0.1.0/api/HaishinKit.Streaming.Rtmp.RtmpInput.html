@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class RtmpInput | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class RtmpInput | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Plays an RTMP stream or accepts one local publisher, using the platform&#39;s playback decoders.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.Rtmp.RtmpInput">
+
+
+
+  <h1 id="HaishinKit_Streaming_Rtmp_RtmpInput" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput" class="text-break">
+    <span dir="auto">Class RtmpInput</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a>.<a class="xref" href="HaishinKit.Streaming.Rtmp.html">Rtmp</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.Streaming.Rtmp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Plays an RTMP stream or accepts one local publisher, using the platform's playback decoders.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class RtmpInput : IStreamPlayback, IAsyncDisposable, IConnectionStatisticsSource</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">RtmpInput</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Streaming.IStreamPlayback.html">IStreamPlayback</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iasyncdisposable">IAsyncDisposable</a></div>
+      <div><a class="xref" href="HaishinKit.Streaming.IConnectionStatisticsSource.html">IConnectionStatisticsSource</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput__ctor_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput__ctor" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.#ctor">
+    <span dir="auto">RtmpInput()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RtmpInput()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput__ctor_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput__ctor_HaishinKit_Codecs_VideoCodecRegistry_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.#ctor(HaishinKit.Codecs.VideoCodecRegistry)">
+    <span dir="auto">RtmpInput(VideoCodecRegistry)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Uses the specified registry for SDR and HLG video playback on this input.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RtmpInput(VideoCodecRegistry videoCodecs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput__ctor_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput__ctor_System_Boolean_System_Boolean_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.#ctor(System.Boolean,System.Boolean)">
+    <span dir="auto">RtmpInput(bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RtmpInput(bool hlgPlayback = false, bool useVulkanAv1Decoder = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>hlgPlayback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>useVulkanAv1Decoder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_AudioTrackId_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.AudioTrackId*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_AudioTrackId" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.AudioTrackId">
+    <span dir="auto">AudioTrackId</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Audio track to decode. Zero selects the default, including untagged audio.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte AudioTrackId { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_HlgPlayback_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.HlgPlayback*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_HlgPlayback" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.HlgPlayback">
+    <span dir="auto">HlgPlayback</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Request P010 output for a limited-range BT.2020 HLG HEVC or AV1 stream.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HlgPlayback { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_Rtmp_RtmpInput_HlgPlayback_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Automatic playback tries native Main10 hardware first, then the host decoder on startup failure.
+An explicit HLG or Vulkan AV1 selection requires that backend.
+A changed HEVC SequenceStart drains the previous decoder even without SequenceEnd.
+Playback resumes on the next keyframe with the original timeline. Repeated headers are ignored.
+SequenceEnd drains the decoder while the RTMP connection stays active.
+A stream stop or connection close ends live playback immediately and clears queued frames.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_IsRunning_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.IsRunning*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_IsRunning" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.IsRunning">
+    <span dir="auto">IsRunning</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsRunning { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_PlaybackObserver_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.PlaybackObserver*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_PlaybackObserver" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.PlaybackObserver">
+    <span dir="auto">PlaybackObserver</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optionally observes decoder and playback output. Set to null to detach.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IStreamPlaybackObserver? PlaybackObserver { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.IStreamPlaybackObserver.html">IStreamPlaybackObserver</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_Rtmp_RtmpInput_PlaybackObserver_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The registration is retained when this input is stopped and reused.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_ReceivedColorInfo_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ReceivedColorInfo*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_ReceivedColorInfo" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ReceivedColorInfo">
+    <span dir="auto">ReceivedColorInfo</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Latest color information on the active input, or null before metadata or after reset.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RtmpColorInfo? ReceivedColorInfo { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.Rtmp.RtmpColorInfo.html">RtmpColorInfo</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_State_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.State*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_State" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.State">
+    <span dir="auto">State</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RtmpInputState State { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.Rtmp.RtmpInputState.html">RtmpInputState</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_UseVulkanAv1Decoder_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.UseVulkanAv1Decoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_UseVulkanAv1Decoder" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.UseVulkanAv1Decoder">
+    <span dir="auto">UseVulkanAv1Decoder</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Use the optional Vulkan Video backend for Enhanced RTMP AV1.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool UseVulkanAv1Decoder { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_VideoTrackId_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.VideoTrackId*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_VideoTrackId" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.VideoTrackId">
+    <span dir="auto">VideoTrackId</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Video track to decode. Zero selects the default, including untagged video.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte VideoTrackId { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_DisposeAsync_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.DisposeAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_DisposeAsync" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.DisposeAsync">
+    <span dir="auto">DisposeAsync()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or
+resetting unmanaged resources asynchronously.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ValueTask DisposeAsync()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask">ValueTask</a></dt>
+    <dd><p>A task that represents the asynchronous dispose operation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_GetAudio_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.GetAudio*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_GetAudio_System_Int64_System_Int32_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.GetAudio(System.Int64,System.Int32)">
+    <span dir="auto">GetAudio(long, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads decoded audio for the caller's sample timeline, or null when no block is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenAudioFrame? GetAudio(long firstSample, int count)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>firstSample</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>count</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenAudioFrame.html">ScreenAudioFrame</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_GetStatistics_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.GetStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_GetStatistics_System_Boolean_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.GetStatistics(System.Boolean)">
+    <span dir="auto">GetStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the counters. When requested, advances the baseline for the next interval.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ConnectionStatistics GetStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.ConnectionStatistics.html">ConnectionStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_GetVideo_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.GetVideo*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_GetVideo" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.GetVideo">
+    <span dir="auto">GetVideo()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads the current video frame, or null when no frame is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenFrame? GetVideo()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_Listen_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.Listen*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_Listen_System_Int32_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.Listen(System.Int32)">
+    <span dir="auto">Listen(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Listen on a fixed loopback port. Use CreateRtmpListenerSession for an ephemeral port.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Listen(int port)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_Play_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.Play*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_Play_System_String_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.Play(System.String)">
+    <span dir="auto">Play(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Play(string url)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeHlgAv1Decoder_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ProbeHlgAv1Decoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeHlgAv1Decoder" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ProbeHlgAv1Decoder">
+    <span dir="auto">ProbeHlgAv1Decoder()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks the selected AV1 HLG backend without starting playback. Call on a worker thread.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ProbeHlgAv1Decoder()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeHlgAv1Decoder_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The driver must also support the stream's 10-bit profile and dimensions.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeHlgHevcDecoder_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ProbeHlgHevcDecoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeHlgHevcDecoder" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ProbeHlgHevcDecoder">
+    <span dir="auto">ProbeHlgHevcDecoder()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks the HEVC Main10 HLG decoder on this platform. Call on an MTA worker thread.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ProbeHlgHevcDecoder()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeVulkanAv1Decoder_" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ProbeVulkanAv1Decoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeVulkanAv1Decoder" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ProbeVulkanAv1Decoder">
+    <span dir="auto">ProbeVulkanAv1Decoder()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Probes Vulkan AV1 before starting network I/O. The result is cached for this input.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool ProbeVulkanAv1Decoder()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_Rtmp_RtmpInput_ProbeVulkanAv1Decoder_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>May block while loading the driver. Run on a worker thread when called from a UI.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_ColorInfoChanged" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.ColorInfoChanged">
+    <span dir="auto">ColorInfoChanged</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Receives video color changes and resets on the decoder worker before the next picture.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event EventHandler&lt;RtmpColorInfoEventArgs&gt;? ColorInfoChanged</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.eventhandler-1">EventHandler</a>&lt;<a class="xref" href="HaishinKit.Streaming.Rtmp.RtmpColorInfoEventArgs.html">RtmpColorInfoEventArgs</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="HaishinKit_Streaming_Rtmp_RtmpInput_TimestampReceived" data-uid="HaishinKit.Streaming.Rtmp.RtmpInput.TimestampReceived">
+    <span dir="auto">TimestampReceived</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reports the exact timestamp for each ModEx timestamp on the decoder worker.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event EventHandler&lt;RtmpTimestampEventArgs&gt;? TimestampReceived</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.eventhandler-1">EventHandler</a>&lt;<a class="xref" href="HaishinKit.Streaming.Rtmp.RtmpTimestampEventArgs.html">RtmpTimestampEventArgs</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

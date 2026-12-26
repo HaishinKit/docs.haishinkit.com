@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class VideoCodecRegistry | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class VideoCodecRegistry | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Selects video encoder and decoder factories independently from transport format support.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Codecs.VideoCodecRegistry">
+
+
+
+  <h1 id="HaishinKit_Codecs_VideoCodecRegistry" data-uid="HaishinKit.Codecs.VideoCodecRegistry" class="text-break">
+    <span dir="auto">Class VideoCodecRegistry</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Codecs.html">Codecs</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Selects video encoder and decoder factories independently from transport format support.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class VideoCodecRegistry</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">VideoCodecRegistry</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_Av1MaximumRetainedBytes_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Av1MaximumRetainedBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_Av1MaximumRetainedBytes" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Av1MaximumRetainedBytes">
+    <span dir="auto">Av1MaximumRetainedBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Override SdrMaximumRetainedBytes for automatic AV1 SDR playback.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int? Av1MaximumRetainedBytes { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_DecoderSelectionProgress_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.DecoderSelectionProgress*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_DecoderSelectionProgress" data-uid="HaishinKit.Codecs.VideoCodecRegistry.DecoderSelectionProgress">
+    <span dir="auto">DecoderSelectionProgress</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional observer for automatic SDR and HLG playback decisions, including startup retries
+and resets. Use a separate registry per input to correlate reports. Explicit factories bypass it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IProgress&lt;VideoCodecSelection&gt;? DecoderSelectionProgress { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iprogress-1">IProgress</a>&lt;<a class="xref" href="HaishinKit.Codecs.VideoCodecSelection.html">VideoCodecSelection</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Codecs_VideoCodecRegistry_DecoderSelectionProgress_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Report runs on the decoder thread. Do not block or reenter the decoder. A candidate can
+change before the first picture. The standard route is reported before opening it so that
+failures remain visible even if it cannot open. On macOS, AV1 SDR can decide per sequence.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_Factories_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Factories*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_Factories" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Factories">
+    <span dir="auto">Factories</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Explicit decoder registrations in priority order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;VideoDecoderFactoryInfo&gt; Factories { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Codecs.VideoDecoderFactoryInfo.html">VideoDecoderFactoryInfo</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_HlgDecoder_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.HlgDecoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_HlgDecoder" data-uid="HaishinKit.Codecs.VideoCodecRegistry.HlgDecoder">
+    <span dir="auto">HlgDecoder</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Per-input factory for Enhanced RTMP HLG only. Supply the desired HEVC or AV1
+route before connecting. SDR registration and other formats keep their existing defaults.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IVideoDecoderFactory? HlgDecoder { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.IVideoDecoderFactory.html">IVideoDecoderFactory</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_HlgMaximumRetainedBytes_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.HlgMaximumRetainedBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_HlgMaximumRetainedBytes" data-uid="HaishinKit.Codecs.VideoCodecRegistry.HlgMaximumRetainedBytes">
+    <span dir="auto">HlgMaximumRetainedBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Packed byte budget for each automatic native HLG decoder, excluding
+driver pools and external references. Always keeps the latest image.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int HlgMaximumRetainedBytes { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_SdrMaximumRetainedBytes_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.SdrMaximumRetainedBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_SdrMaximumRetainedBytes" data-uid="HaishinKit.Codecs.VideoCodecRegistry.SdrMaximumRetainedBytes">
+    <span dir="auto">SdrMaximumRetainedBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional native frame budget for automatic H.264, HEVC and AV1 SDR playback.
+Measured in packed bytes. Null requests host playback (DXGI retains only the latest frame).</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int? SdrMaximumRetainedBytes { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_Shared_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Shared*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_Shared" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Shared">
+    <span dir="auto">Shared</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The registry used by SDK playback unless an application supplies another registry.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static VideoCodecRegistry Shared { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_CreateDecoder_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.CreateDecoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_CreateDecoder_HaishinKit_Streaming_VideoStreamCodec_HaishinKit_Codecs_VideoDecoderOutput_System_String_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.CreateDecoder(HaishinKit.Streaming.VideoStreamCodec,HaishinKit.Codecs.VideoDecoderOutput,System.String)">
+    <span dir="auto">CreateDecoder(VideoStreamCodec, VideoDecoderOutput, string?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a decoder. Without an explicit identifier, uses registration order and then
+automatic hardware selection with startup fallback for H.264, HEVC and AV1.
+Errors from registered or explicitly selected factories propagate.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IVideoDecoder CreateDecoder(VideoStreamCodec codec, VideoDecoderOutput output, string? factoryIdentifier = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>output</code> <a class="xref" href="HaishinKit.Codecs.VideoDecoderOutput.html">VideoDecoderOutput</a></dt>
+    <dd></dd>
+    <dt><code>factoryIdentifier</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.IVideoDecoder.html">IVideoDecoder</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_CreateEncoder_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.CreateEncoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_CreateEncoder_HaishinKit_Streaming_VideoStreamCodec_HaishinKit_Codecs_VideoEncoderSettings_System_String_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.CreateEncoder(HaishinKit.Streaming.VideoStreamCodec,HaishinKit.Codecs.VideoEncoderSettings,System.String)">
+    <span dir="auto">CreateEncoder(VideoStreamCodec, VideoEncoderSettings, string?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an encoder. With an identifier, only that factory is considered.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IVideoEncoder CreateEncoder(VideoStreamCodec codec, VideoEncoderSettings settings, string? factoryIdentifier = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>settings</code> <a class="xref" href="HaishinKit.Codecs.VideoEncoderSettings.html">VideoEncoderSettings</a></dt>
+    <dd></dd>
+    <dt><code>factoryIdentifier</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.IVideoEncoder.html">IVideoEncoder</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_GetCodecs_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.GetCodecs*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_GetCodecs" data-uid="HaishinKit.Codecs.VideoCodecRegistry.GetCodecs">
+    <span dir="auto">GetCodecs()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns a snapshot of the distinct codecs declared by default and registered video factories.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;VideoStreamCodec&gt; GetCodecs()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Codecs_VideoCodecRegistry_GetCodecs_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Built-in encoders and decoders come first in declaration order, then additional registered codecs
+in enum order. This does not probe native support or guarantee that a session can be created.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_Register_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Register*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_Register_HaishinKit_Codecs_IVideoDecoderFactory_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.Register(HaishinKit.Codecs.IVideoDecoderFactory)">
+    <span dir="auto">Register(IVideoDecoderFactory)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers a factory for subsequent decoder creation. First available registration wins.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Register(IVideoDecoderFactory factory)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>factory</code> <a class="xref" href="HaishinKit.Codecs.IVideoDecoderFactory.html">IVideoDecoderFactory</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoCodecRegistry_RegisterEncoder_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.RegisterEncoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoCodecRegistry_RegisterEncoder_HaishinKit_Codecs_IVideoEncoderFactory_" data-uid="HaishinKit.Codecs.VideoCodecRegistry.RegisterEncoder(HaishinKit.Codecs.IVideoEncoderFactory)">
+    <span dir="auto">RegisterEncoder(IVideoEncoderFactory)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers an encoder factory. The first eligible registration wins.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RegisterEncoder(IVideoEncoderFactory factory)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>factory</code> <a class="xref" href="HaishinKit.Codecs.IVideoEncoderFactory.html">IVideoEncoderFactory</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

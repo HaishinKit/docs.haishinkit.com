@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class SrtConnectionStatistics | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class SrtConnectionStatistics | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="A native SRT sample for one socket. Rates are decimal megabits per second. RTT and bandwidth are libsrt estimates, which can contain initial values before traffic flows. The stream ID is supplied by the Caller, including on the Listener&#39;s accepted socket.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics">
+
+
+
+  <h1 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics" class="text-break">
+    <span dir="auto">Class SrtConnectionStatistics</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a>.<a class="xref" href="HaishinKit.Streaming.Srt.html">Srt</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>A native SRT sample for one socket. Rates are decimal megabits per second.
+RTT and bandwidth are libsrt estimates, which can contain initial values before traffic flows.
+The stream ID is supplied by the Caller, including on the Listener's accepted socket.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed record SrtConnectionStatistics : IEquatable&lt;SrtConnectionStatistics&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">SrtConnectionStatistics</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iequatable-1">IEquatable</a>&lt;<a class="xref" href="HaishinKit.Streaming.Srt.SrtConnectionStatistics.html">SrtConnectionStatistics</a>&gt;</div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics__ctor_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics__ctor_System_String_System_TimeSpan_System_TimeSpan_HaishinKit_Streaming_Srt_SrtTraffic_HaishinKit_Streaming_Srt_SrtTraffic_System_Double_System_Double_System_Double_System_TimeSpan_System_TimeSpan_System_TimeSpan_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.#ctor(System.String,System.TimeSpan,System.TimeSpan,HaishinKit.Streaming.Srt.SrtTraffic,HaishinKit.Streaming.Srt.SrtTraffic,System.Double,System.Double,System.Double,System.TimeSpan,System.TimeSpan,System.TimeSpan)">
+    <span dir="auto">SrtConnectionStatistics(string?, TimeSpan, TimeSpan, SrtTraffic, SrtTraffic, double, double, double, TimeSpan, TimeSpan, TimeSpan)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>A native SRT sample for one socket. Rates are decimal megabits per second.
+RTT and bandwidth are libsrt estimates, which can contain initial values before traffic flows.
+The stream ID is supplied by the Caller, including on the Listener's accepted socket.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtConnectionStatistics(string? StreamId, TimeSpan ConnectionAge, TimeSpan IntervalDuration, SrtTraffic Total, SrtTraffic Interval, double SendMegabitsPerSecond, double ReceiveMegabitsPerSecond, double EstimatedBandwidthMegabitsPerSecond, TimeSpan RoundTripTime, TimeSpan SendDeliveryDelay, TimeSpan ReceiveDeliveryDelay)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>StreamId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>ConnectionAge</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>IntervalDuration</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>Total</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtTraffic.html">SrtTraffic</a></dt>
+    <dd></dd>
+    <dt><code>Interval</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtTraffic.html">SrtTraffic</a></dt>
+    <dd></dd>
+    <dt><code>SendMegabitsPerSecond</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+    <dt><code>ReceiveMegabitsPerSecond</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+    <dt><code>EstimatedBandwidthMegabitsPerSecond</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+    <dt><code>RoundTripTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>SendDeliveryDelay</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>ReceiveDeliveryDelay</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_AverageBelatedTime_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.AverageBelatedTime*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_AverageBelatedTime" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.AverageBelatedTime">
+    <span dir="auto">AverageBelatedTime</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan AverageBelatedTime { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_CongestionWindowPackets_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.CongestionWindowPackets*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_CongestionWindowPackets" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.CongestionWindowPackets">
+    <span dir="auto">CongestionWindowPackets</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int CongestionWindowPackets { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ConnectionAge_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ConnectionAge*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ConnectionAge" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ConnectionAge">
+    <span dir="auto">ConnectionAge</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan ConnectionAge { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_EstimatedBandwidthMegabitsPerSecond_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.EstimatedBandwidthMegabitsPerSecond*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_EstimatedBandwidthMegabitsPerSecond" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.EstimatedBandwidthMegabitsPerSecond">
+    <span dir="auto">EstimatedBandwidthMegabitsPerSecond</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double EstimatedBandwidthMegabitsPerSecond { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_FlowWindowPackets_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.FlowWindowPackets*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_FlowWindowPackets" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.FlowWindowPackets">
+    <span dir="auto">FlowWindowPackets</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FlowWindowPackets { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_InFlightPackets_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.InFlightPackets*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_InFlightPackets" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.InFlightPackets">
+    <span dir="auto">InFlightPackets</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int InFlightPackets { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_Interval_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.Interval*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_Interval" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.Interval">
+    <span dir="auto">Interval</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtTraffic Interval { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.Srt.SrtTraffic.html">SrtTraffic</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_IntervalBelatedPackets_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.IntervalBelatedPackets*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_IntervalBelatedPackets" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.IntervalBelatedPackets">
+    <span dir="auto">IntervalBelatedPackets</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long IntervalBelatedPackets { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_IntervalDuration_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.IntervalDuration*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_IntervalDuration" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.IntervalDuration">
+    <span dir="auto">IntervalDuration</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan IntervalDuration { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_IntervalRetransmissionsReceived_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.IntervalRetransmissionsReceived*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_IntervalRetransmissionsReceived" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.IntervalRetransmissionsReceived">
+    <span dir="auto">IntervalRetransmissionsReceived</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int IntervalRetransmissionsReceived { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_MaximumTransmissionUnitBytes_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.MaximumTransmissionUnitBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_MaximumTransmissionUnitBytes" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.MaximumTransmissionUnitBytes">
+    <span dir="auto">MaximumTransmissionUnitBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MaximumTransmissionUnitBytes { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_MaxSendMegabitsPerSecond_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.MaxSendMegabitsPerSecond*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_MaxSendMegabitsPerSecond" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.MaxSendMegabitsPerSecond">
+    <span dir="auto">MaxSendMegabitsPerSecond</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double MaxSendMegabitsPerSecond { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReceiveBuffer_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReceiveBuffer*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReceiveBuffer" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReceiveBuffer">
+    <span dir="auto">ReceiveBuffer</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtBufferStatistics? ReceiveBuffer { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.Srt.SrtBufferStatistics.html">SrtBufferStatistics</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReceiveDeliveryDelay_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReceiveDeliveryDelay*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReceiveDeliveryDelay" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReceiveDeliveryDelay">
+    <span dir="auto">ReceiveDeliveryDelay</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan ReceiveDeliveryDelay { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReceiveMegabitsPerSecond_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReceiveMegabitsPerSecond*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReceiveMegabitsPerSecond" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReceiveMegabitsPerSecond">
+    <span dir="auto">ReceiveMegabitsPerSecond</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double ReceiveMegabitsPerSecond { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReorderDistance_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReorderDistance*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReorderDistance" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReorderDistance">
+    <span dir="auto">ReorderDistance</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ReorderDistance { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReorderTolerance_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReorderTolerance*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_ReorderTolerance" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.ReorderTolerance">
+    <span dir="auto">ReorderTolerance</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int ReorderTolerance { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_RoundTripTime_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.RoundTripTime*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_RoundTripTime" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.RoundTripTime">
+    <span dir="auto">RoundTripTime</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan RoundTripTime { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendBuffer_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendBuffer*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendBuffer" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendBuffer">
+    <span dir="auto">SendBuffer</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtBufferStatistics? SendBuffer { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.Srt.SrtBufferStatistics.html">SrtBufferStatistics</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendDeliveryDelay_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendDeliveryDelay*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendDeliveryDelay" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendDeliveryDelay">
+    <span dir="auto">SendDeliveryDelay</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan SendDeliveryDelay { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendMegabitsPerSecond_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendMegabitsPerSecond*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendMegabitsPerSecond" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendMegabitsPerSecond">
+    <span dir="auto">SendMegabitsPerSecond</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double SendMegabitsPerSecond { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendPacketPeriod_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendPacketPeriod*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_SendPacketPeriod" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.SendPacketPeriod">
+    <span dir="auto">SendPacketPeriod</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public TimeSpan SendPacketPeriod { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_StreamId_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.StreamId*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_StreamId" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.StreamId">
+    <span dir="auto">StreamId</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? StreamId { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_Total_" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.Total*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtConnectionStatistics_Total" data-uid="HaishinKit.Streaming.Srt.SrtConnectionStatistics.Total">
+    <span dir="auto">Total</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtTraffic Total { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.Srt.SrtTraffic.html">SrtTraffic</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

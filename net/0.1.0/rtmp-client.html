@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>RTMP connections and streams | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="RTMP connections and streams | HaishinKit for .NET API Reference ">
+      
+      
+      <link rel="icon" href="favicon.ico">
+      <link rel="stylesheet" href="public/docfx.min.css">
+      <link rel="stylesheet" href="public/main.css">
+      <meta name="docfx:navrel" content="toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      <meta name="docfx:docurl" content="https://github.com/HaishinKit/HaishinKit.net/blob/0.1.0/docs/rtmp-client.md/#L1">
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="index.html">
+            <img id="logo" class="svg" src="logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+
+      <div class="content">
+        <div class="actionbar">
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="">
+<h1 id="rtmp-connections-and-streams">RTMP connections and streams</h1>
+
+<p>Use <code>RtmpConnection</code> for one RTMP(S) application and <code>RtmpStream</code> for each
+named publication or playback. The URL-based <code>StreamSessionFactory</code> APIs still
+open dedicated connections. Use them for a common interface across protocols.</p>
+<h2 id="playback-and-events">Playback and events</h2>
+<p>This example takes the application URI and stream name separately. The host
+supplies the cancellation token and reads decoded media on its own render and
+audio clocks. Register handlers before starting the operation.</p>
+<pre><code class="lang-csharp">using HaishinKit.Streaming.Rtmp;
+
+static async Task MonitorAsync(Uri app, string name, CancellationToken token)
+{
+    await using var connection = new RtmpConnection();
+    connection.StatusChanged += (_, e) =&gt; Console.WriteLine(e.Code);
+    await connection.ConnectAsync(app, token);
+
+    await using var stream = new RtmpStream(connection);
+    stream.StatusChanged += (_, e) =&gt; Console.WriteLine($&quot;{e.Level} {e.Code}&quot;);
+    stream.DataReceived += (_, e) =&gt;
+    {
+        if (e.Name == &quot;onMetaData&quot; &amp;&amp;
+            e.Arguments is [IReadOnlyDictionary&lt;string, object?&gt; info, ..] &amp;&amp;
+            info.TryGetValue(&quot;width&quot;, out var width))
+            Console.WriteLine($&quot;Video width {width}&quot;);
+    };
+    await stream.PlayAsync(name, token);
+    // A renderer can pull stream.GetVideo() and stream.GetAudio(firstSample, count).
+    await stream.Completion.WaitAsync(token);
+}
+</code></pre>
+<p>For example, pass <code>rtmps://example.com/live</code> as the application URI and
+<code>camera</code> as the stream name. Use RTMPS for remote publishing. Avoid logging
+stream keys, peer descriptions, metadata and RPC payloads.</p>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Sender</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>StatusChanged</code></td>
+<td>Connection or stream</td>
+<td><code>Code</code>, <code>Level</code>, optional <code>Description</code> and the peer's <code>Info</code> dictionary</td>
+</tr>
+<tr>
+<td><code>DataReceived</code></td>
+<td>Stream</td>
+<td>Data message name, arguments and timestamp, including metadata and cue points</td>
+</tr>
+<tr>
+<td><code>CommandReceived</code></td>
+<td>Connection or stream</td>
+<td>Custom server command name and arguments, without the transaction ID or command object</td>
+</tr>
+<tr>
+<td><code>TimestampReceived</code></td>
+<td>Stream or RTMP input</td>
+<td>Original milliseconds and the exact nanosecond offset on tags carrying a timestamp modifier</td>
+</tr>
+<tr>
+<td><code>ColorInfoChanged</code></td>
+<td>Stream or RTMP input</td>
+<td>Replacement video color information or a reset, in decode order</td>
+</tr>
+</tbody>
+</table>
+<p>Playback delivers standalone and aggregated data in order on its decoder
+worker. Status and command events can run concurrently on the connection
+reader. Callbacks run synchronously. Return promptly, queue UI updates
+on your dispatcher and avoid blocking on connection operations. A subscriber
+throwing synchronously does not stop the reader or later subscribers.
+Server notifications depend on the peer. For example, playback can start on
+media without a <code>NetStream.Play.Start</code> message. Check the start task for acceptance,
+<code>PlaybackState</code> for buffer readiness and <code>Completion</code> for subsequent termination
+or errors. A local close does not manufacture a server stop notification.</p>
+<h3 id="video-configuration-changes">Video configuration changes</h3>
+<p>Classic AVC and Enhanced RTMP <code>avc1</code> playback validate the lengths and
+NAL unit types of the SPS and PPS in each configuration. Enhanced RTMP
+<code>hvc1</code> playback checks the HEVC NAL headers and lengths against the configuration
+arrays. The sender can also include VPS, SPS and PPS in the keyframe.
+If those sets arrive in separate keyframe tags before the picture, playback
+keeps the latest of each type (up to 65,535 bytes each) for missing or
+incomplete configuration arrays. Sets in the keyframe take precedence.
+Windows automatic and Media Foundation HLG playback require Main10 4:2:0.</p>
+<p>For Enhanced RTMP <code>av01</code> (SDR or HLG), playback prepends the configuration
+OBUs from <code>av1C</code> to the first keyframe. A keyframe tag can contain only
+sequence headers, temporal delimiters, metadata or padding with OBU size
+fields. Playback keeps up to 65,535 bytes of these tags in order until the
+picture arrives. Delayed <code>vp08</code> pictures keep the outgoing <code>vpcC</code> color
+settings. For <code>vp09</code>, the decoder reads color from the bitstream.</p>
+<p>Empty and repeated headers leave the decoder running. When a configuration
+changes, the receiver waits for a keyframe containing a picture. It compares
+that picture's decode timestamp with the previous picture's DTS, including
+Enhanced RTMP timestamp offsets. Headers, access unit delimiters, supplemental
+information and parameter sets alone do not set the picture time.</p>
+<p>On a continuous timeline, including a 32-bit timestamp wrap, the receiver
+drains delayed pictures before decoding the new keyframe. Queued audio and
+the playback clock carry over. If the picture DTS moves backwards across
+the change, the receiver discards the old pictures and restarts buffering.
+While waiting for that keyframe, playback retains references to at most
+1,536 PCM blocks and 3.84 seconds of audio received since the configuration
+change. On a restart it restores audio near the new timestamp without
+repeating observer callbacks. The interval from the new picture's DTS to
+its PTS does not count as an audio gap. When a gap crosses back to the last
+pre-change audio timestamp, the receiver ignores trailing blocks if the gap exceeds
+300 ms or the next block continues the old audio within timestamp rounding
+tolerance. On a continuous timeline it releases the extra references.
+Install matching versions of the RTMP and base packages. A host loading
+an older base assembly with only the DTS-based reset retains that assembly's
+audio recovery behavior.</p>
+<p><code>SequenceEnd</code> or normal end of input drains the old decoder even if the
+replacement keyframe never arrives. Switching codecs requires <code>SequenceEnd</code>.</p>
+<p>Use a delayed decoder and a simulated clock to check AVC, HEVC, AV1, VP8 and
+VP9, including HLG for HEVC and AV1.</p>
+<pre><code class="lang-sh">dotnet run --project validation/rtmp-playback -c Release -- --avc-drain
+dotnet run --project validation/rtmp-playback -c Release -- --hevc-drain
+dotnet run --project validation/rtmp-playback -c Release -- --enhanced-drain
+</code></pre>
+<h3 id="aac-sequence-changes">AAC sequence changes</h3>
+<p>Repeated or empty AAC headers keep the current decoder and sample clock.
+Enhanced RTMP <code>mp4a</code> <code>SequenceEnd</code> releases the AAC decoder and resampler.
+Playback keeps queued PCM, video and the session clock. It ignores AAC packets
+until a new AudioSpecificConfig arrives, even if the sender reuses the previous
+configuration. To switch between AAC and Opus, end the active sequence first.</p>
+<p>With the platform AAC codecs and libopus installed, check 44.1 kHz AAC
+decoding, 48 kHz stereo playback and timestamps across sequence changes.</p>
+<pre><code class="lang-sh">dotnet run --project validation/rtmp-playback -c Release -- --aac-sequence-end
+</code></pre>
+<h2 id="publish-from-a-mixer">Publish from a mixer</h2>
+<p>The host keeps rendering timed video and audio to the supplied mixer. Start
+the render loop independently, then call this method to publish until the
+server stops or the caller cancels.</p>
+<pre><code class="lang-csharp">using HaishinKit.Mixer;
+using HaishinKit.Streaming;
+using HaishinKit.Streaming.Rtmp;
+
+static async Task PublishCameraAsync(MediaMixer mixer, Uri app, CancellationToken token)
+{
+    await using var connection = new RtmpConnection();
+    await connection.ConnectAsync(app, token);
+
+    await using var stream = new RtmpStream(connection)
+    {
+        VideoSettings = new VideoCodecSettings
+        {
+            Codec = VideoStreamCodec.HevcAnnexB,
+            Bitrate = 2_500_000,
+            FrameRate = 30
+        },
+        AudioSettings = new AudioCodecSettings
+        {
+            Codec = AudioStreamCodec.Opus,
+            Bitrate = 128_000
+        }
+    };
+    mixer.AddOutput(stream);
+    try
+    {
+        await stream.PublishAsync(&quot;camera&quot;, token);
+        await stream.Completion.WaitAsync(token);
+    }
+    finally
+    {
+        await stream.CloseAsync();
+        mixer.RemoveOutput(stream);
+    }
+}
+</code></pre>
+<p>The stream uses the mixer's NV12 dimensions and PCM format. Without an explicit
+audio format, supply stereo PCM at 48 kHz. Opus needs 48 kHz. The default is
+H.264 with Opus. Select <code>AudioStreamCodec.AacRaw</code> with H.264 for traditional
+RTMP. The example requires installed HEVC and Opus codecs and an Enhanced
+RTMP server that accepts both.</p>
+<p>One dedicated worker per publication owns its encoders. The mixer copies
+timed video and audio into a queue of at most 40 combined packets. Overflow
+fails the publication. A normal close drains queued samples. Change settings
+and mixer bindings while idle. The stream keeps its binding across closes
+until removed or disposed. The caller owns the mixer.</p>
+<p>For pre-encoded input use <code>PublishAsync(name, format, token)</code> followed by
+<code>SendVideoAsync</code> and <code>SendAudioAsync</code>. This path ignores mixer bindings and
+settings. Keep each sample alive until its send finishes.</p>
+<h2 id="enhanced-rtmp-v2">Enhanced RTMP v2</h2>
+<h3 id="choose-mixer-codecs-from-the-server-reply">Choose mixer codecs from the server reply</h3>
+<p>After <code>ConnectAsync</code>, inspect <code>connection.ServerCapabilities</code>. The SDK reads
+both Properties and Information, preferring Information for repeated keys.
+For example,
+<code>CanReceive(VideoStreamCodec.HevcAnnexB)</code> checks whether the server can
+decode or forward HEVC. The SDK uses the per-track FourCC maps first and
+the older <code>fourCcList</code> if a map is missing. An encode-only flag does not
+qualify a server to receive that codec.</p>
+<p>To enable automatic selection, use this stream in the mixer example above.</p>
+<pre><code class="lang-csharp">await using var stream = new RtmpStream(connection)
+{
+    AutomaticCodecSelection = true,
+    VideoSettings = new VideoCodecSettings { Bitrate = 2_500_000 }
+};
+</code></pre>
+<p>Before publishing, the SDK tries locally available video encoders in HEVC,
+AV1, VP9, VP8 and H.264 order. Audio prefers Opus, then AAC. Without a codec
+announcement the fallback is H.264 and AAC. Explicitly setting either
+<code>Codec</code> pins that track. To restore automatic selection, replace its settings
+with a new instance that omits <code>Codec</code>. Selection defaults to off.</p>
+<p>Read <code>stream.SelectedVideoCodec</code> and <code>stream.SelectedAudioCodec</code> after
+<code>PublishAsync</code> completes, while the mixer is publishing. A server rejection
+ends the attempt. The SDK never retries a publish command with other codecs.
+Caller-encoded publications always use the supplied format.</p>
+<h3 id="preserve-sub-millisecond-time">Preserve sub-millisecond time</h3>
+<p>If <code>SupportsNanosecondTimestamps</code> is true, the server advertised both
+ModEx and timestamp offsets in <code>capsEx</code>. The publisher sends a modifier on
+enhanced frames with fractional milliseconds. For H.264 and AAC the peer
+must also advertise enhanced <code>avc1</code> and <code>mp4a</code> respectively. If a server
+accepts only the enhanced headers for these codecs, the SDK uses them
+even without ModEx, retaining millisecond timing in that case.</p>
+<pre><code class="lang-csharp">// 123 ms + 456789 ns. Each TimeSpan tick holds 100 ns.
+var sample = new StreamSample(encodedAudio, TimeSpan.FromTicks(1_234_567))
+{
+    NanosecondRemainder = 89
+};
+await stream.SendAudioAsync(sample, token);
+</code></pre>
+<p>The optional remainder adds 0–99 ns. On playback, subscribe to
+<code>TimestampReceived</code> before starting. The event exposes the exact wire time
+in <code>TimestampNanoseconds</code> and distinguishes video from audio with <code>IsVideo</code>.
+This clock wraps with the RTMP millisecond timestamp. Video composition
+offsets remain whole milliseconds. Decoder input uses <code>TimeSpan</code> and truncates
+to 100 ns ticks. Device clocks and renderers can have lower precision.</p>
+<h3 id="describe-the-video-color-signal">Describe the video color signal</h3>
+<p>For an already encoded 10-bit BT.2020 PQ source, set <code>ColorInfo</code> before
+publishing. The SDK sends the AMF0 video metadata frame before the first
+video sequence header. Check <code>connection.ServerCapabilities.SupportsVideoMetadata</code>
+if the relay's handling of these frames is unknown. Setting the property
+explicitly requests transmission even when the server omits its capabilities.</p>
+<pre><code class="lang-csharp">stream.ColorInfo = new RtmpColorInfo
+{
+    ColorConfig = new RtmpColorConfig(10, 9, 16, 9),
+    HdrCll = new RtmpHdrCll(MaxFall: 400, MaxCll: 1000)
+};
+await stream.PublishAsync(&quot;camera&quot;, format, token);
+</code></pre>
+<p>Use actual values for the source. <code>HdrMdcv</code> optionally describes mastering
+display primaries, white point and luminance. Metadata does not convert
+an SDR mixer to HDR or enable HDR rendering.</p>
+<p>Await <code>stream.SendColorInfoAsync(info, token)</code> before submitting the
+pictures affected by an update. Each update replaces all groups. Passing
+<code>null</code> sends AMF0 Undefined to reset them. For precise scene boundaries,
+account for pictures already queued by the mixer or the B-frame buffer.
+The initial setting persists for the next publication.</p>
+<p>On playback, read <code>ReceivedColorInfo</code> or subscribe to <code>ColorInfoChanged</code>.
+The event runs on the decoder worker before it processes subsequent pictures.
+An <code>RtmpInput</code> configured with <code>HlgPlayback = true</code> advertises HDR support
+for HLG playback. Ordinary SDR playback advertises metadata parsing only.
+A reset delivers null. This video metadata is separate from <code>onMetaData</code>,
+which still arrives on <code>DataReceived</code>.</p>
+<p>See the <a href="https://veovera.org/docs/enhanced/enhanced-rtmp-v2.html">Enhanced RTMP v2 specification</a>
+for packet modifiers, color fields and connection flags.</p>
+<h2 id="application-calls-and-timed-data">Application calls and timed data</h2>
+<p><code>await connection.CallAsync(&quot;echo&quot;, [&quot;hello&quot;], token)</code> waits for the server's
+AMF0 reply and returns the first result value. Unsupported result types, such
+as AMF0 Date, fail only that call with <code>IOException</code>. Supply a deadline for servers
+that may not respond. A cancelled request can still run on the server.
+<code>await stream.SendAsync(&quot;onCuePoint&quot;, [&quot;chapter 1&quot;], token)</code> sends a one-way
+data message at the latest media timestamp of either kind of publication.
+Both require peer support. Incoming custom commands are notifications only.</p>
+<h2 id="ownership-and-reuse">Ownership and reuse</h2>
+<ul>
+<li><code>connection.CreateStream()</code> and <code>new RtmpStream(connection)</code> both require an
+open connection. Each play or publish requests a new server stream ID.</li>
+<li>Use one logical stream per simultaneous operation. Share a connection only
+when the server supports multiple streams. For single-stream servers use a
+separate connection for each publication or playback.</li>
+<li>The token passed to a start method cancels startup. After startup, wait on
+<code>Completion</code> or call <code>CloseAsync()</code> to stop. Cancelling the wait alone leaves
+the operation running. Capture a new completion task after each start.</li>
+<li>Await <code>stream.CloseAsync()</code> before switching names or directions. An idle stream
+keeps its subscriptions and settings. The next start resets its counters.
+The server must keep the application connection open to allow reuse.</li>
+<li><code>stream.DisposeAsync()</code> permanently releases the stream. Closing the connection
+ends all of its streams and pending calls. Reconnect with a new connection.</li>
+<li>For synchronous playback, <code>RtmpInput</code> reuses up to 16 KiB for audio and
+256 KiB for video or aggregate messages per connection. Larger messages and
+messages that overlap a busy buffer get separate storage. Messages queued
+for <code>RtmpStream</code> keep their own payloads.</li>
+</ul>
+
+</article>
+
+        <div class="contribution d-print-none">
+          <a href="https://github.com/HaishinKit/HaishinKit.net/blob/0.1.0/docs/rtmp-client.md/#L1" class="edit-link">Edit this page</a>
+        </div>
+
+        <div class="next-article d-print-none border-top" id="nextArticle"></div>
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

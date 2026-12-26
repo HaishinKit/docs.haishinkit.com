@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace HaishinKit.Mixer.Graphics | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace HaishinKit.Mixer.Graphics | HaishinKit for .NET API Reference ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.Graphics">
+
+  <h1 id="HaishinKit_Mixer_Graphics" data-uid="HaishinKit.Mixer.Graphics" class="text-break">Namespace HaishinKit.Mixer.Graphics</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.AppleSurfaceChannel.html">AppleSurfaceChannel</a></dt>
+      <dd><p>Nonblocking IOSurface transfer between dedicated, trusted Mach endpoints supplied by the host.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.AppleVideoFrame.html">AppleVideoFrame</a></dt>
+      <dd><p>An immutable IOSurface-backed CVPixelBuffer. Each reference owns one retain.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufFrame.html">DmaBufFrame</a></dt>
+      <dd><p>A completed Linux VA-API surface with a DRM PRIME 2 export.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufUploader.html">DmaBufUploader</a></dt>
+      <dd><p>Uploads a packed CPU frame to a reusable VA-API pool. Exported frames
+are independent of the uploader. Create, use and dispose on the mixer thread.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufVideoCompositor.html">DmaBufVideoCompositor</a></dt>
+      <dd><p>Mixes DMA-BUF images via VA-API VPP, OpenCL VA sharing or Vulkan DRM modifier import.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuPlaybackDecoderFactory.html">GpuPlaybackDecoderFactory</a></dt>
+      <dd><p>Opt-in bridge from native SDR decoders to StreamSession or file playback.
+Recent frames can be retained by the compositor. Older ScreenFrames remain readable.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoDevices.html">GpuVideoDevices</a></dt>
+      <dd><p>Process-wide startup preference for D3D11, Metal surfaces, VideoToolbox, VA-API,
+CUDA codecs and Vulkan Video. Vulkan composition follows the selection on
+Windows, Linux and macOS with KosmicKrisp.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoDiagnostic.html">GpuVideoDiagnostic</a></dt>
+      <dd><p>A failure observed by one call. A composition failure can coexist with working surface handoff.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html">GpuVideoFrame</a></dt>
+      <dd><p>An owned reference to a completed, immutable native image.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoScaler.html">GpuVideoScaler</a></dt>
+      <dd><p>Creates successive half-size SDR renditions on the original GPU.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoStatistics.html">GpuVideoStatistics</a></dt>
+      <dd><p>SDK-wide GPU video activity since load. Read two snapshots to measure an interval.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.HlgVideoOutput.html">HlgVideoOutput</a></dt>
+      <dd><p>Composes P010 for one AV1 or HEVC Main10 HLG destination using native images, Vulkan or the CPU.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.SharedVideoPreview.html">SharedVideoPreview</a></dt>
+      <dd><p>Single-writer preview for trusted local processes. Readers can skip frames without blocking
+the producer. Use a new private path per session. Dispose on the owning thread after access ends.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.VideoCompositor.html">VideoCompositor</a></dt>
+      <dd><p>Owns one NV12 canvas or HLG output backend. Dispose after the mixer or output stops.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.VideoPreviewOutput.html">VideoPreviewOutput</a></dt>
+      <dd><p>A single pending video frame for an asynchronous preview consumer.</p>
+</dd>
+    </dl>
+    <h3 id="structs">
+Structs
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufLayout.html">DmaBufLayout</a></dt>
+      <dd><p>DRM PRIME layout with object-relative plane offsets. Surface dimensions include
+driver padding. Size and Modifier describe the first object, including both planes when shared.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufObject.html">DmaBufObject</a></dt>
+      <dd><p>Size and DRM modifier of a separate UV plane object.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoCapabilities.html">GpuVideoCapabilities</a></dt>
+      <dd><p>Native NV12 handoff for a given canvas. Probe once on a render worker.
+This tests the surface path, not individual codec profiles. A specific stream, device,
+modifier or scene may still require host memory. Check IGpuVideoEncoder.CanEncode before submission.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoDevice.html">GpuVideoDevice</a></dt>
+      <dd><p>A device usable for selection. The opaque Id can be saved and revalidated at startup.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoLayer.html">GpuVideoLayer</a></dt>
+      <dd><p>Describes a borrowed frame and optional alpha mask. Keep both live and immutable through composition.
+Copying this descriptor does not retain the frame.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.VideoSurface.html">VideoSurface</a></dt>
+      <dd><p>A borrowed, completed NV12 or P010 frame. Never holds a transferable OS handle.</p>
+</dd>
+    </dl>
+    <h3 id="interfaces">
+Interfaces
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.IGpuVideoEncoder.html">IGpuVideoEncoder</a></dt>
+      <dd><p>Direct input to a compatible hardware encoder. The caller retains ownership.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.IGpuVideoOutput.html">IGpuVideoOutput</a></dt>
+      <dd><p>Called on the output thread with a borrowed GPU image.</p>
+</dd>
+    </dl>
+    <h3 id="enums">
+Enums
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFailure.html">GpuVideoFailure</a></dt>
+      <dd><p>Portable reasons for an unavailable GPU operation.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoStage.html">GpuVideoStage</a></dt>
+      <dd><p>The operation that could not complete during GPU startup or frame processing.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoSubmission.html">GpuVideoSubmission</a></dt>
+      <dd><p>Only Readback requests a host copy. Skipped means this output needs no video.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.VideoCompositorMode.html">VideoCompositorMode</a></dt>
+      <dd><p>Auto prefers Vulkan and falls back to CPU. Explicit modes never switch backends.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.VideoSurfaceStorage.html">VideoSurfaceStorage</a></dt>
+      <dd><p>Storage available for the duration of one synchronous consumer call.</p>
+</dd>
+    </dl>
+    <h3 id="delegates">
+Delegates
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoDecoderOutput.html">GpuVideoDecoderOutput</a></dt>
+      <dd><p>The decoder owns this reference until the callback returns. Retain to queue a frame.</p>
+</dd>
+    </dl>
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

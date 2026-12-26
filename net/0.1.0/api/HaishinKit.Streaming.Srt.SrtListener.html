@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class SrtListener | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class SrtListener | HaishinKit for .NET API Reference ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.Srt.SrtListener">
+
+
+
+  <h1 id="HaishinKit_Streaming_Srt_SrtListener" data-uid="HaishinKit.Streaming.Srt.SrtListener" class="text-break">
+    <span dir="auto">Class SrtListener</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a>.<a class="xref" href="HaishinKit.Streaming.Srt.html">Srt</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.Streaming.Srt.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"></div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class SrtListener : IStreamPlayback, IAsyncDisposable, IConnectionStatisticsSource</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">SrtListener</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Streaming.IStreamPlayback.html">IStreamPlayback</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iasyncdisposable">IAsyncDisposable</a></div>
+      <div><a class="xref" href="HaishinKit.Streaming.IConnectionStatisticsSource.html">IConnectionStatisticsSource</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener__ctor_" data-uid="HaishinKit.Streaming.Srt.SrtListener.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener__ctor" data-uid="HaishinKit.Streaming.Srt.SrtListener.#ctor">
+    <span dir="auto">SrtListener()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtListener()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener__ctor_" data-uid="HaishinKit.Streaming.Srt.SrtListener.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener__ctor_HaishinKit_Codecs_VideoCodecRegistry_" data-uid="HaishinKit.Streaming.Srt.SrtListener.#ctor(HaishinKit.Codecs.VideoCodecRegistry)">
+    <span dir="auto">SrtListener(VideoCodecRegistry)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Uses the specified registry for H.264 and HEVC decoding.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtListener(VideoCodecRegistry videoCodecs)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_AudioTrackId_" data-uid="HaishinKit.Streaming.Srt.SrtListener.AudioTrackId*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_AudioTrackId" data-uid="HaishinKit.Streaming.Srt.SrtListener.AudioTrackId">
+    <span dir="auto">AudioTrackId</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Audio track to decode. Defaults to 0. For untagged TS use the zero-based supported audio index in the PMT.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte AudioTrackId { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Endpoint_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Endpoint*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Endpoint" data-uid="HaishinKit.Streaming.Srt.SrtListener.Endpoint">
+    <span dir="auto">Endpoint</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>For a native listener using port zero, exposes the bound address once available.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IPEndPoint? Endpoint { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipendpoint">IPEndPoint</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_Srt_SrtListener_Endpoint_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Poll this property while the listener is active; it is null before an ephemeral bind and after it is released.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_IsListening_" data-uid="HaishinKit.Streaming.Srt.SrtListener.IsListening*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_IsListening" data-uid="HaishinKit.Streaming.Srt.SrtListener.IsListening">
+    <span dir="auto">IsListening</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsListening { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_PlaybackObserver_" data-uid="HaishinKit.Streaming.Srt.SrtListener.PlaybackObserver*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_PlaybackObserver" data-uid="HaishinKit.Streaming.Srt.SrtListener.PlaybackObserver">
+    <span dir="auto">PlaybackObserver</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optionally observes decoder and playback output. Set to null to detach.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IStreamPlaybackObserver? PlaybackObserver { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.IStreamPlaybackObserver.html">IStreamPlaybackObserver</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_Srt_SrtListener_PlaybackObserver_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The registration is retained when this input is stopped and reused.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_State_" data-uid="HaishinKit.Streaming.Srt.SrtListener.State*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_State" data-uid="HaishinKit.Streaming.Srt.SrtListener.State">
+    <span dir="auto">State</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public SrtInputState State { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.Srt.SrtInputState.html">SrtInputState</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_VideoTrackId_" data-uid="HaishinKit.Streaming.Srt.SrtListener.VideoTrackId*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_VideoTrackId" data-uid="HaishinKit.Streaming.Srt.SrtListener.VideoTrackId">
+    <span dir="auto">VideoTrackId</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Video track to decode. Defaults to 0. For untagged TS use the zero-based supported video index in the PMT.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte VideoTrackId { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_DisposeAsync_" data-uid="HaishinKit.Streaming.Srt.SrtListener.DisposeAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_DisposeAsync" data-uid="HaishinKit.Streaming.Srt.SrtListener.DisposeAsync">
+    <span dir="auto">DisposeAsync()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or
+resetting unmanaged resources asynchronously.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ValueTask DisposeAsync()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask">ValueTask</a></dt>
+    <dd><p>A task that represents the asynchronous dispose operation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_GetAudio_" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetAudio*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_GetAudio_System_Int32_" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetAudio(System.Int32)">
+    <span dir="auto">GetAudio(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenAudioFrame? GetAudio(int samplesPerChannel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>samplesPerChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenAudioFrame.html">ScreenAudioFrame</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_GetAudio_" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetAudio*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_GetAudio_System_Int64_System_Int32_" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetAudio(System.Int64,System.Int32)">
+    <span dir="auto">GetAudio(long, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads decoded audio for the caller's sample timeline, or null when no block is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenAudioFrame? GetAudio(long firstSample, int samplesPerChannel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>firstSample</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>samplesPerChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenAudioFrame.html">ScreenAudioFrame</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_GetStatistics_" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_GetStatistics_System_Boolean_" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetStatistics(System.Boolean)">
+    <span dir="auto">GetStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the counters. When requested, advances the baseline for the next interval.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ConnectionStatistics GetStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.ConnectionStatistics.html">ConnectionStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_GetVideo_" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetVideo*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_GetVideo" data-uid="HaishinKit.Streaming.Srt.SrtListener.GetVideo">
+    <span dir="auto">GetVideo()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads the current video frame, or null when no frame is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenFrame? GetVideo()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Play_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Play*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Play_System_String_HaishinKit_Streaming_Srt_SrtCallerOptions_System_Boolean_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Play(System.String,HaishinKit.Streaming.Srt.SrtCallerOptions,System.Boolean)">
+    <span dir="auto">Play(string, SrtCallerOptions, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Play(string url, SrtCallerOptions options, bool useNativeTransport = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtCallerOptions.html">SrtCallerOptions</a></dt>
+    <dd></dd>
+    <dt><code>useNativeTransport</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Play_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Play*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Play_System_String_System_Boolean_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Play(System.String,System.Boolean)">
+    <span dir="auto">Play(string, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Play(string url, bool useNativeTransport = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>url</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>useNativeTransport</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Start_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Start_System_Net_IPAddress_System_Int32_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start(System.Net.IPAddress,System.Int32)">
+    <span dir="auto">Start(IPAddress, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Start(IPAddress address, int port)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>address</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipaddress">IPAddress</a></dt>
+    <dd></dd>
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Start_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Start_System_Net_IPAddress_System_Int32_HaishinKit_Streaming_Srt_SrtListenerOptions_System_String_System_Int32_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start(System.Net.IPAddress,System.Int32,HaishinKit.Streaming.Srt.SrtListenerOptions,System.String,System.Int32)">
+    <span dir="auto">Start(IPAddress, int, SrtListenerOptions, string?, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Start(IPAddress address, int port, SrtListenerOptions options, string? passphrase = null, int keyLength = 16)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>address</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipaddress">IPAddress</a></dt>
+    <dd></dd>
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtListenerOptions.html">SrtListenerOptions</a></dt>
+    <dd></dd>
+    <dt><code>passphrase</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>keyLength</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Start_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Start_System_Net_IPAddress_System_Int32_System_Boolean_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start(System.Net.IPAddress,System.Int32,System.Boolean)">
+    <span dir="auto">Start(IPAddress, int, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Start(IPAddress address, int port, bool useNativeTransport)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>address</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipaddress">IPAddress</a></dt>
+    <dd></dd>
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>useNativeTransport</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Start_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Start_System_Net_IPAddress_System_Int32_System_Boolean_System_String_System_Int32_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start(System.Net.IPAddress,System.Int32,System.Boolean,System.String,System.Int32)">
+    <span dir="auto">Start(IPAddress, int, bool, string?, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Start(IPAddress address, int port, bool useNativeTransport, string? passphrase, int keyLength = 16)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>address</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipaddress">IPAddress</a></dt>
+    <dd></dd>
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>useNativeTransport</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>passphrase</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>keyLength</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Srt_SrtListener_Start_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Srt_SrtListener_Start_System_Net_IPAddress_System_Int32_System_Boolean_System_String_System_Int32_HaishinKit_Streaming_Srt_SrtListenerOptions_" data-uid="HaishinKit.Streaming.Srt.SrtListener.Start(System.Net.IPAddress,System.Int32,System.Boolean,System.String,System.Int32,HaishinKit.Streaming.Srt.SrtListenerOptions)">
+    <span dir="auto">Start(IPAddress, int, bool, string?, int, SrtListenerOptions)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Start(IPAddress address, int port, bool useNativeTransport, string? passphrase, int keyLength, SrtListenerOptions options)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>address</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipaddress">IPAddress</a></dt>
+    <dd></dd>
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>useNativeTransport</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>passphrase</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>keyLength</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtListenerOptions.html">SrtListenerOptions</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

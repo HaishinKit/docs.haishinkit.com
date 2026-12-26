@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace HaishinKit.Codecs | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace HaishinKit.Codecs | HaishinKit for .NET API Reference ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Codecs">
+
+  <h1 id="HaishinKit_Codecs" data-uid="HaishinKit.Codecs" class="text-break">Namespace HaishinKit.Codecs</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.AacEncoderOptions.html">AacEncoderOptions</a></dt>
+      <dd><p>Built-in AAC-LC encoder route. Static eligibility does not require a native library.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.AomCodec.html">AomCodec</a></dt>
+      <dd><p>Optional libaom software encoding and playback for AV1 SDR and HLG.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.AudioCodec.html">AudioCodec</a></dt>
+      <dd><p>An audio encoding or decoding session that owns its selected backend.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.AudioCodecRegistry.html">AudioCodecRegistry</a></dt>
+      <dd><p>Selects audio encoder and decoder factories independently from transport format support.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.AudioDecoderFactoryInfo.html">AudioDecoderFactoryInfo</a></dt>
+      <dd><p>Immutable metadata captured when an audio decoder factory is registered.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.AudioEncoderSettings.html">AudioEncoderSettings</a></dt>
+      <dd><p>PCM format and target bitrate for an audio encoder.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.CodecCapabilities.html">CodecCapabilities</a></dt>
+      <dd><p>Checks local codec initialization. Run on a worker thread (MTA on Windows).</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.CodecProbeResult.html">CodecProbeResult</a></dt>
+      <dd><p>Device and library state at the instant of the probe. Error retains the original failure.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.CodecProviderProbe-1.html">CodecProviderProbe&lt;TCodec&gt;</a></dt>
+      <dd><p>Independent initialization results for a codec and provider. A null direction was not probed.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.De265Codec.html">De265Codec</a></dt>
+      <dd><p>Optional Linux HEVC software playback using libde265.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.EncodedSample.html">EncodedSample</a></dt>
+      <dd><p>One compressed sample with a timestamp in 100-nanosecond units.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.FdkAacCodec.html">FdkAacCodec</a></dt>
+      <dd><p>Optional software AAC-LC encoder and playback decoder backed by FDK-AAC 2.x.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.LinuxHevcHlgDecoder.html">LinuxHevcHlgDecoder</a></dt>
+      <dd><p>Opt-in Linux HEVC Annex B decoder for limited-range BT.2020 HLG Main10 playback in P010.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.NvdecVideoDecoderFactory.html">NvdecVideoDecoderFactory</a></dt>
+      <dd><p>Opt-in Windows and Linux NVDEC on the selected CUDA device. Accepts progressive 4:2:0, 8-bit SDR or 10-bit limited-range BT.2020 HLG access units.
+Device capabilities are probed at registration selection. Dimensions are checked on sequence headers.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.OpenH264Codec.html">OpenH264Codec</a></dt>
+      <dd><p>Registers the Linux OpenH264 bridge for all registries.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.OpusCodec.html">OpusCodec</a></dt>
+      <dd><p>Optional software Opus encoder and playback decoder backed by libopus.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.SoftwareCodecs.html">SoftwareCodecs</a></dt>
+      <dd><p>Convenience registration for applications that install all software providers.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoCodec.html">VideoCodec</a></dt>
+      <dd><p>A video encoding or decoding session that owns its selected backend.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoCodecFailure.html">VideoCodecFailure</a></dt>
+      <dd><p>A hardware candidate rejected during automatic codec startup.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+      <dd><p>Selects video encoder and decoder factories independently from transport format support.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoCodecSelection.html">VideoCodecSelection</a></dt>
+      <dd><p>An immutable snapshot of one automatic encoder or decoder decision.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoDecoderFactoryInfo.html">VideoDecoderFactoryInfo</a></dt>
+      <dd><p>Immutable metadata captured when a decoder factory is registered.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoEncoderOptions.html">VideoEncoderOptions</a></dt>
+      <dd><p>Optional SDR or HLG controls exposed by a built-in encoder route, independent of the driver.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoEncoderSettings.html">VideoEncoderSettings</a></dt>
+      <dd><p>NV12 geometry, timing, and target bitrate for a video encoder.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoToolboxHevcHlgDecoder.html">VideoToolboxHevcHlgDecoder</a></dt>
+      <dd><p>Opt-in macOS VideoToolbox decoder for limited-range BT.2020 HLG HEVC Main10 in P010.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VpxCodec.html">VpxCodec</a></dt>
+      <dd><p>Registers VP8 and VP9 for all registries, without opening the native bridge.</p>
+</dd>
+    </dl>
+    <h3 id="interfaces">
+Interfaces
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IAudioDecoder.html">IAudioDecoder</a></dt>
+      <dd><p>An audio decoder owned by one processing thread.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IAudioDecoderFactory.html">IAudioDecoderFactory</a></dt>
+      <dd><p>Describes and creates independent audio decoders. Factories must be safe to share.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IAudioEncoder.html">IAudioEncoder</a></dt>
+      <dd><p>Encodes fixed-size interleaved PCM16 blocks on one processing thread.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IAudioEncoderFactory.html">IAudioEncoderFactory</a></dt>
+      <dd><p>Describes and creates independent audio encoders. Factories must be safe to share.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IVideoDecoder.html">IVideoDecoder</a></dt>
+      <dd><p>A decoder owned by one processing thread. Output is synchronous.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IVideoDecoderFactory.html">IVideoDecoderFactory</a></dt>
+      <dd><p>Describes and creates independent video decoders. Implementations must be safe to share.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IVideoEncoder.html">IVideoEncoder</a></dt>
+      <dd><p>Encodes tightly packed NV12 frames on one processing thread.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.IVideoEncoderFactory.html">IVideoEncoderFactory</a></dt>
+      <dd><p>Describes and creates independent video encoders. Factories must be safe to share.</p>
+</dd>
+    </dl>
+    <h3 id="enums">
+Enums
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.CodecProbeStatus.html">CodecProbeStatus</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.CodecProviderMode.html">CodecProviderMode</a></dt>
+      <dd><p>How the provider selects its implementation. Auto includes application registrations.</p>
+</dd>
+    </dl>
+    <h3 id="delegates">
+Delegates
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Codecs.VideoDecoderOutput.html">VideoDecoderOutput</a></dt>
+      <dd><p>Delivers a decoded video frame and its presentation timing.</p>
+</dd>
+    </dl>
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

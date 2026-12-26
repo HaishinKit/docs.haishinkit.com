@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class VideoToolboxAv1Decoder | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class VideoToolboxAv1Decoder | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Decodes macOS AV1 with VideoToolbox and falls back to libaom during startup.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder">
+
+
+
+  <h1 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder" class="text-break">
+    <span dir="auto">Class VideoToolboxAv1Decoder</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Codecs.html">Codecs</a>.<a class="xref" href="HaishinKit.Codecs.VideoToolbox.html">VideoToolbox</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Decodes macOS AV1 with VideoToolbox and falls back to libaom during startup.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class VideoToolboxAv1Decoder : IVideoDecoder, IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">VideoToolboxAv1Decoder</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Codecs.IVideoDecoder.html">IVideoDecoder</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Input is a low-overhead OBU stream with an in-band sequence header.
+Standalone sized sequence headers, temporal delimiters, metadata and padding
+(up to 65,535 bytes in total) wait for the next picture and use its timestamps.
+Hardware selection is deferred until the first picture after creation or reset.</p>
+</div>
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder__ctor_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder__ctor_HaishinKit_Codecs_VideoDecoderOutput_System_Boolean_System_Boolean_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.#ctor(HaishinKit.Codecs.VideoDecoderOutput,System.Boolean,System.Boolean)">
+    <span dir="auto">VideoToolboxAv1Decoder(VideoDecoderOutput, bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VideoToolboxAv1Decoder(VideoDecoderOutput output, bool hlg = false, bool requireHardware = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>output</code> <a class="xref" href="HaishinKit.Codecs.VideoDecoderOutput.html">VideoDecoderOutput</a></dt>
+    <dd></dd>
+    <dt><code>hlg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>requireHardware</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_IsHardwareSupported_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.IsHardwareSupported*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_IsHardwareSupported" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.IsHardwareSupported">
+    <span dir="auto">IsHardwareSupported</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Platform and bridge capability. Actual hardware allocation depends on the stream and load.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsHardwareSupported { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_UsingHardware_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.UsingHardware*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_UsingHardware" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.UsingHardware">
+    <span dir="auto">UsingHardware</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>True while a hardware-only VideoToolbox session is active.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool UsingHardware { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Dispose_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Dispose*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Dispose" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Dispose">
+    <span dir="auto">Dispose()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Drain_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Drain*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Drain" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Drain">
+    <span dir="auto">Drain()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Emits delayed frames at end of input.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Drain()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Push_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Push*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Push_System_ReadOnlySpan_System_Byte__System_TimeSpan_System_Nullable_System_TimeSpan__" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Push(System.ReadOnlySpan{System.Byte},System.TimeSpan,System.Nullable{System.TimeSpan})">
+    <span dir="auto">Push(ReadOnlySpan&lt;byte&gt;, TimeSpan, TimeSpan?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Decodes an access unit. The input span is valid only for this call.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Push(ReadOnlySpan&lt;byte&gt; data, TimeSpan presentationTime, TimeSpan? decodeTime = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>data</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>decodeTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Reset_" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Reset*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VideoToolbox_VideoToolboxAv1Decoder_Reset" data-uid="HaishinKit.Codecs.VideoToolbox.VideoToolboxAv1Decoder.Reset">
+    <span dir="auto">Reset()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Discards delayed output and prepares for input after a discontinuity.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Reset()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

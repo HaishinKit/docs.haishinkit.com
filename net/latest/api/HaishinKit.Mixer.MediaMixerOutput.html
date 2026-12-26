@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class MediaMixerOutput | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class MediaMixerOutput | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Encodes timed mixer callbacks and sends them through one owned publishing session.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.MediaMixerOutput">
+
+
+
+  <h1 id="HaishinKit_Mixer_MediaMixerOutput" data-uid="HaishinKit.Mixer.MediaMixerOutput" class="text-break">
+    <span dir="auto">Class MediaMixerOutput</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Encodes timed mixer callbacks and sends them through one owned publishing session.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class MediaMixerOutput : IMediaTrackOutput, IFormattedMediaMixerOutput, IMediaMixerOutput, IGpuVideoOutput, IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">MediaMixerOutput</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Mixer.IMediaTrackOutput.html">IMediaTrackOutput</a></div>
+      <div><a class="xref" href="HaishinKit.Mixer.IFormattedMediaMixerOutput.html">IFormattedMediaMixerOutput</a></div>
+      <div><a class="xref" href="HaishinKit.Mixer.IMediaMixerOutput.html">IMediaMixerOutput</a></div>
+      <div><a class="xref" href="HaishinKit.Mixer.Graphics.IGpuVideoOutput.html">IGpuVideoOutput</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Mixer_MediaMixerOutput_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Start, render and dispose on the same worker thread (MTA on Windows). The mixer remains
+caller-owned. Network backpressure is synchronous. Supply a shared timeline for both inputs.
+Audio callback sizes may vary. Place timestamp discontinuities at encoder packet boundaries.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_LastGpuReadbackDiagnostic_" data-uid="HaishinKit.Mixer.MediaMixerOutput.LastGpuReadbackDiagnostic*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_LastGpuReadbackDiagnostic" data-uid="HaishinKit.Mixer.MediaMixerOutput.LastGpuReadbackDiagnostic">
+    <span dir="auto">LastGpuReadbackDiagnostic</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Why the last completed SubmitGpuVideo call requested packed input for the main video track.
+Null initially and after Accepted or Skipped. Safe to read from another thread.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GpuVideoDiagnostic? LastGpuReadbackDiagnostic { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoDiagnostic.html">GpuVideoDiagnostic</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_MediaMixerOutput_LastGpuReadbackDiagnostic_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Host deliveries, renditions and calls that throw leave the decision unchanged.
+A request does not indicate whether a readback succeeded. Use <a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html#HaishinKit_Mixer_MediaMixerOutput_GetVideoTrackDiagnostics_System_Byte_">GetVideoTrackDiagnostics(byte)</a>
+to inspect rendition scaling and readback decisions.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_SelectedVideoHardware_" data-uid="HaishinKit.Mixer.MediaMixerOutput.SelectedVideoHardware*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_SelectedVideoHardware" data-uid="HaishinKit.Mixer.MediaMixerOutput.SelectedVideoHardware">
+    <span dir="auto">SelectedVideoHardware</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Backend chosen by automatic GPU selection at startup. Null when
+using the standard encoder, a registration or an explicitly selected route.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? SelectedVideoHardware { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_Session_" data-uid="HaishinKit.Mixer.MediaMixerOutput.Session*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_Session" data-uid="HaishinKit.Mixer.MediaMixerOutput.Session">
+    <span dir="auto">Session</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The output owns this session. Observe its lifecycle and statistics here.
+Dispose the output on the render thread to stop publishing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamSession Session { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_TransportCompletion_" data-uid="HaishinKit.Mixer.MediaMixerOutput.TransportCompletion*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_TransportCompletion" data-uid="HaishinKit.Mixer.MediaMixerOutput.TransportCompletion">
+    <span dir="auto">TransportCompletion</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Completion of this output's transport, including any connection failure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task TransportCompletion { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_VideoEncoderSelection_" data-uid="HaishinKit.Mixer.MediaMixerOutput.VideoEncoderSelection*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_VideoEncoderSelection" data-uid="HaishinKit.Mixer.MediaMixerOutput.VideoEncoderSelection">
+    <span dir="auto">VideoEncoderSelection</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Automatic selection for the main video track, including rejected hardware candidates.
+Null if automatic selection was bypassed. Use <a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html#HaishinKit_Mixer_MediaMixerOutput_GetVideoTrackDiagnostics_System_Byte_">GetVideoTrackDiagnostics(byte)</a>
+for independent selections on additional tracks.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VideoCodecSelection? VideoEncoderSelection { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.VideoCodecSelection.html">VideoCodecSelection</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_AcceptsAudioTrack_" data-uid="HaishinKit.Mixer.MediaMixerOutput.AcceptsAudioTrack*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_AcceptsAudioTrack_System_Byte_" data-uid="HaishinKit.Mixer.MediaMixerOutput.AcceptsAudioTrack(System.Byte)">
+    <span dir="auto">AcceptsAudioTrack(byte)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AcceptsAudioTrack(byte trackId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>trackId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_AcceptsVideoTrack_" data-uid="HaishinKit.Mixer.MediaMixerOutput.AcceptsVideoTrack*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_AcceptsVideoTrack_System_Byte_" data-uid="HaishinKit.Mixer.MediaMixerOutput.AcceptsVideoTrack(System.Byte)">
+    <span dir="auto">AcceptsVideoTrack(byte)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AcceptsVideoTrack(byte trackId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>trackId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_Dispose_" data-uid="HaishinKit.Mixer.MediaMixerOutput.Dispose*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_Dispose" data-uid="HaishinKit.Mixer.MediaMixerOutput.Dispose">
+    <span dir="auto">Dispose()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Detaches from the mixer, flushes pending media on a clean stop, and closes the session.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_GetConnectionStatistics_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetConnectionStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_GetConnectionStatistics_System_Boolean_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetConnectionStatistics(System.Boolean)">
+    <span dir="auto">GetConnectionStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ConnectionStatistics? GetConnectionStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.ConnectionStatistics.html">ConnectionStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_GetEncodingStatistics_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetEncodingStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_GetEncodingStatistics_System_Boolean_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetEncodingStatistics(System.Boolean)">
+    <span dir="auto">GetEncodingStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples this output's encoder counters, including local files and final drained samples.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MixerEncodingStatistics GetEncodingStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.MixerEncodingStatistics.html">MixerEncodingStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_GetStatistics_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_GetStatistics_HaishinKit_Mixer_ManagedMediaMixer_System_Boolean_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetStatistics(HaishinKit.Mixer.ManagedMediaMixer,System.Boolean)">
+    <span dir="auto">GetStatistics(ManagedMediaMixer?, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the mixer, encoders and transport on the owning render thread.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MixerOutputStatistics GetStatistics(ManagedMediaMixer? capture = null, bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>capture</code> <a class="xref" href="HaishinKit.Mixer.ManagedMediaMixer.html">ManagedMediaMixer</a></dt>
+    <dd></dd>
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.MixerOutputStatistics.html">MixerOutputStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_GetTrackStatistics_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetTrackStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_GetTrackStatistics_System_Boolean_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetTrackStatistics(System.Boolean)">
+    <span dir="auto">GetTrackStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamTrackStatistics[] GetTrackStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamTrackStatistics.html">StreamTrackStatistics</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_GetVideoTrackDiagnostics_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetVideoTrackDiagnostics*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_GetVideoTrackDiagnostics_System_Byte_" data-uid="HaishinKit.Mixer.MediaMixerOutput.GetVideoTrackDiagnostics(System.Byte)">
+    <span dir="auto">GetVideoTrackDiagnostics(byte)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads a video track's diagnostics from any thread, including after disposal.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VideoTrackDiagnostics? GetVideoTrackDiagnostics(byte trackId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>trackId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd><p>Zero for the main video track, or the ID of a rendition or independent video input.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.VideoTrackDiagnostics.html">VideoTrackDiagnostics</a>?</dt>
+    <dd><p>A snapshot, or null if the output has no video track with this ID.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_MediaMixerOutput_GetVideoTrackDiagnostics_System_Byte__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Track zero mirrors <a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html#HaishinKit_Mixer_MediaMixerOutput_VideoEncoderSelection">VideoEncoderSelection</a> and <a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html#HaishinKit_Mixer_MediaMixerOutput_LastGpuReadbackDiagnostic">LastGpuReadbackDiagnostic</a>.
+A failed GPU scale reports <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoStage.html#HaishinKit_Mixer_Graphics_GpuVideoStage_Scaling">Scaling</a> on all active renditions sharing
+that readback. Encoder rejection affects only its own rendition. Packed input and skipped
+renditions, including disabled tracks, leave their last decision unchanged.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_OnAudioTrack_" data-uid="HaishinKit.Mixer.MediaMixerOutput.OnAudioTrack*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_OnAudioTrack_System_Byte_System_TimeSpan_System_ReadOnlySpan_System_Int16__HaishinKit_Mixer_Audio_MixerAudioFormat_" data-uid="HaishinKit.Mixer.MediaMixerOutput.OnAudioTrack(System.Byte,System.TimeSpan,System.ReadOnlySpan{System.Int16},HaishinKit.Mixer.Audio.MixerAudioFormat)">
+    <span dir="auto">OnAudioTrack(byte, TimeSpan, ReadOnlySpan&lt;short&gt;, MixerAudioFormat)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnAudioTrack(byte trackId, TimeSpan presentationTime, ReadOnlySpan&lt;short&gt; samples, MixerAudioFormat format)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>trackId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>samples</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>format</code> <a class="xref" href="HaishinKit.Mixer.Audio.MixerAudioFormat.html">MixerAudioFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_OnVideoTrack_" data-uid="HaishinKit.Mixer.MediaMixerOutput.OnVideoTrack*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_OnVideoTrack_System_Byte_System_TimeSpan_System_ReadOnlySpan_System_Byte__System_Int32_System_Int32_" data-uid="HaishinKit.Mixer.MediaMixerOutput.OnVideoTrack(System.Byte,System.TimeSpan,System.ReadOnlySpan{System.Byte},System.Int32,System.Int32)">
+    <span dir="auto">OnVideoTrack(byte, TimeSpan, ReadOnlySpan&lt;byte&gt;, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void OnVideoTrack(byte trackId, TimeSpan presentationTime, ReadOnlySpan&lt;byte&gt; nv12, int width, int height)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>trackId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>nv12</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_RequestKeyFrame_" data-uid="HaishinKit.Mixer.MediaMixerOutput.RequestKeyFrame*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_RequestKeyFrame" data-uid="HaishinKit.Mixer.MediaMixerOutput.RequestKeyFrame">
+    <span dir="auto">RequestKeyFrame()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RequestKeyFrame()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_RequestKeyFrame_" data-uid="HaishinKit.Mixer.MediaMixerOutput.RequestKeyFrame*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_RequestKeyFrame_System_Byte_" data-uid="HaishinKit.Mixer.MediaMixerOutput.RequestKeyFrame(System.Byte)">
+    <span dir="auto">RequestKeyFrame(byte)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RequestKeyFrame(byte trackId)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>trackId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_SetTargetBitrate_" data-uid="HaishinKit.Mixer.MediaMixerOutput.SetTargetBitrate*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_SetTargetBitrate_System_Byte_System_Int32_" data-uid="HaishinKit.Mixer.MediaMixerOutput.SetTargetBitrate(System.Byte,System.Int32)">
+    <span dir="auto">SetTargetBitrate(byte, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SetTargetBitrate(byte trackId, int bitrate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>trackId</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+    <dt><code>bitrate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_SetTargetBitrate_" data-uid="HaishinKit.Mixer.MediaMixerOutput.SetTargetBitrate*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_SetTargetBitrate_System_Int32_" data-uid="HaishinKit.Mixer.MediaMixerOutput.SetTargetBitrate(System.Int32)">
+    <span dir="auto">SetTargetBitrate(int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SetTargetBitrate(int bitrate)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>bitrate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_StartPublishing_" data-uid="HaishinKit.Mixer.MediaMixerOutput.StartPublishing*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_StartPublishing_HaishinKit_Mixer_MediaMixer_System_Func_HaishinKit_Streaming_IStreamSession__HaishinKit_Mixer_MediaMixerEncoding_System_Threading_CancellationToken_HaishinKit_Codecs_VideoCodecRegistry_HaishinKit_Codecs_AudioCodecRegistry_" data-uid="HaishinKit.Mixer.MediaMixerOutput.StartPublishing(HaishinKit.Mixer.MediaMixer,System.Func{HaishinKit.Streaming.IStreamSession},HaishinKit.Mixer.MediaMixerEncoding,System.Threading.CancellationToken,HaishinKit.Codecs.VideoCodecRegistry,HaishinKit.Codecs.AudioCodecRegistry)">
+    <span dir="auto">StartPublishing(MediaMixer, Func&lt;IStreamSession&gt;, MediaMixerEncoding?, CancellationToken, VideoCodecRegistry?, AudioCodecRegistry?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Wrap a custom transport or recording in a publishing session.
+The factory must return a new transport and runs on the session worker.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaMixerOutput StartPublishing(MediaMixer mixer, Func&lt;IStreamSession&gt; createTransport, MediaMixerEncoding? encoding = null, CancellationToken cancellation = default, VideoCodecRegistry? videoRegistry = null, AudioCodecRegistry? audioRegistry = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mixer</code> <a class="xref" href="HaishinKit.Mixer.MediaMixer.html">MediaMixer</a></dt>
+    <dd></dd>
+    <dt><code>createTransport</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;<a class="xref" href="HaishinKit.Streaming.IStreamSession.html">IStreamSession</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>encoding</code> <a class="xref" href="HaishinKit.Mixer.MediaMixerEncoding.html">MediaMixerEncoding</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+    <dt><code>videoRegistry</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>audioRegistry</code> <a class="xref" href="HaishinKit.Codecs.AudioCodecRegistry.html">AudioCodecRegistry</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html">MediaMixerOutput</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_StartPublishing_" data-uid="HaishinKit.Mixer.MediaMixerOutput.StartPublishing*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_StartPublishing_HaishinKit_Mixer_MediaMixer_System_Func_HaishinKit_Streaming_StreamPublishFormat_HaishinKit_Streaming_StreamSession__HaishinKit_Mixer_MediaMixerEncoding_System_Threading_CancellationToken_HaishinKit_Codecs_VideoCodecRegistry_HaishinKit_Codecs_AudioCodecRegistry_" data-uid="HaishinKit.Mixer.MediaMixerOutput.StartPublishing(HaishinKit.Mixer.MediaMixer,System.Func{HaishinKit.Streaming.StreamPublishFormat,HaishinKit.Streaming.StreamSession},HaishinKit.Mixer.MediaMixerEncoding,System.Threading.CancellationToken,HaishinKit.Codecs.VideoCodecRegistry,HaishinKit.Codecs.AudioCodecRegistry)">
+    <span dir="auto">StartPublishing(MediaMixer, Func&lt;StreamPublishFormat, StreamSession&gt;, MediaMixerEncoding?, CancellationToken, VideoCodecRegistry?, AudioCodecRegistry?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an owned publishing session with the encoders' actual stream format.
+Return a fresh, inactive session. The mixer remains caller-owned even on startup failure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaMixerOutput StartPublishing(MediaMixer mixer, Func&lt;StreamPublishFormat, StreamSession&gt; createSession, MediaMixerEncoding? encoding = null, CancellationToken cancellation = default, VideoCodecRegistry? videoRegistry = null, AudioCodecRegistry? audioRegistry = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mixer</code> <a class="xref" href="HaishinKit.Mixer.MediaMixer.html">MediaMixer</a></dt>
+    <dd></dd>
+    <dt><code>createSession</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamPublishFormat.html">StreamPublishFormat</a>, <a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>encoding</code> <a class="xref" href="HaishinKit.Mixer.MediaMixerEncoding.html">MediaMixerEncoding</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+    <dt><code>videoRegistry</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>audioRegistry</code> <a class="xref" href="HaishinKit.Codecs.AudioCodecRegistry.html">AudioCodecRegistry</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html">MediaMixerOutput</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_StartPublishing_" data-uid="HaishinKit.Mixer.MediaMixerOutput.StartPublishing*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_StartPublishing_HaishinKit_Mixer_MediaMixer_System_String_HaishinKit_Mixer_MediaMixerEncoding_System_Threading_CancellationToken_" data-uid="HaishinKit.Mixer.MediaMixerOutput.StartPublishing(HaishinKit.Mixer.MediaMixer,System.String,HaishinKit.Mixer.MediaMixerEncoding,System.Threading.CancellationToken)">
+    <span dir="auto">StartPublishing(MediaMixer, string, MediaMixerEncoding?, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Publish to RTMP(S), SRT or HTTP(S) WHIP through the shared session factory.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaMixerOutput StartPublishing(MediaMixer mixer, string destination, MediaMixerEncoding? encoding = null, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>mixer</code> <a class="xref" href="HaishinKit.Mixer.MediaMixer.html">MediaMixer</a></dt>
+    <dd></dd>
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>encoding</code> <a class="xref" href="HaishinKit.Mixer.MediaMixerEncoding.html">MediaMixerEncoding</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html">MediaMixerOutput</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_MediaMixerOutput_SubmitGpuVideo_" data-uid="HaishinKit.Mixer.MediaMixerOutput.SubmitGpuVideo*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_MediaMixerOutput_SubmitGpuVideo_System_TimeSpan_HaishinKit_Mixer_Graphics_GpuVideoFrame_" data-uid="HaishinKit.Mixer.MediaMixerOutput.SubmitGpuVideo(System.TimeSpan,HaishinKit.Mixer.Graphics.GpuVideoFrame)">
+    <span dir="auto">SubmitGpuVideo(TimeSpan, GpuVideoFrame)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Offers a borrowed GPU image to the primary encoder on the output thread.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GpuVideoSubmission SubmitGpuVideo(TimeSpan presentationTime, GpuVideoFrame surface)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>surface</code> <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html">GpuVideoFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoSubmission.html">GpuVideoSubmission</a></dt>
+    <dd><p>Only Readback requests packed input. See LastGpuReadbackDiagnostic for the reason.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

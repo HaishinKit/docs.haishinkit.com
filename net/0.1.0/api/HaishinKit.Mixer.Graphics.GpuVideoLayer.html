@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Struct GpuVideoLayer | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Struct GpuVideoLayer | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Describes a borrowed frame and optional alpha mask. Keep both live and immutable through composition. Copying this descriptor does not retain the frame.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer">
+
+
+
+  <h1 id="HaishinKit_Mixer_Graphics_GpuVideoLayer" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer" class="text-break">
+    <span dir="auto">Struct GpuVideoLayer</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a>.<a class="xref" href="HaishinKit.Mixer.Graphics.html">Graphics</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Describes a borrowed frame and optional alpha mask. Keep both live and immutable through composition.
+Copying this descriptor does not retain the frame.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly record struct GpuVideoLayer : IEquatable&lt;GpuVideoLayer&gt;</code></pre>
+  </div>
+
+
+
+
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iequatable-1">IEquatable</a>&lt;<a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoLayer.html">GpuVideoLayer</a>&gt;</div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.equals">ValueType.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode">ValueType.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.tostring">ValueType.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer__ctor_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer__ctor_HaishinKit_Mixer_Graphics_GpuVideoFrame_HaishinKit_Mixer_Video_VideoLayer__" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.#ctor(HaishinKit.Mixer.Graphics.GpuVideoFrame,HaishinKit.Mixer.Video.VideoLayer@)">
+    <span dir="auto">GpuVideoLayer(GpuVideoFrame, in VideoLayer)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Attach the placement and color metadata of a source layer to its native image.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GpuVideoLayer(GpuVideoFrame frame, in VideoLayer layer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>frame</code> <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html">GpuVideoFrame</a></dt>
+    <dd></dd>
+    <dt><code>layer</code> <a class="xref" href="HaishinKit.Mixer.Video.VideoLayer.html">VideoLayer</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer__ctor_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer__ctor_HaishinKit_Mixer_Graphics_GpuVideoFrame_System_Int32_System_Int32_System_Int32_System_Int32_System_Byte_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.#ctor(HaishinKit.Mixer.Graphics.GpuVideoFrame,System.Int32,System.Int32,System.Int32,System.Int32,System.Byte)">
+    <span dir="auto">GpuVideoLayer(GpuVideoFrame, int, int, int, int, byte)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Describes a borrowed frame and optional alpha mask. Keep both live and immutable through composition.
+Copying this descriptor does not retain the frame.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GpuVideoLayer(GpuVideoFrame Frame, int X, int Y, int DrawWidth, int DrawHeight, byte Opacity = 255)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Frame</code> <a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html">GpuVideoFrame</a></dt>
+    <dd></dd>
+    <dt><code>X</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>Y</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>DrawWidth</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>DrawHeight</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>Opacity</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Alpha_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Alpha*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Alpha" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Alpha">
+    <span dir="auto">Alpha</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional tightly packed alpha plane, one byte per source pixel.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ReadOnlyMemory&lt;byte&gt; Alpha { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlymemory-1">ReadOnlyMemory</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_CornerRadius_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.CornerRadius*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_CornerRadius" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.CornerRadius">
+    <span dir="auto">CornerRadius</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public double CornerRadius { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.double">double</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_DrawHeight_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.DrawHeight*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_DrawHeight" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.DrawHeight">
+    <span dir="auto">DrawHeight</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int DrawHeight { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_DrawWidth_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.DrawWidth*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_DrawWidth" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.DrawWidth">
+    <span dir="auto">DrawWidth</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int DrawWidth { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Format_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Format*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Format" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Format">
+    <span dir="auto">Format</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Logical color format. NV12 images can carry different transfer and matrix tags.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VideoLayerFormat Format { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Video.VideoLayerFormat.html">VideoLayerFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Frame_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Frame*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Frame" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Frame">
+    <span dir="auto">Frame</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GpuVideoFrame Frame { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoFrame.html">GpuVideoFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_HasMask_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.HasMask*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_HasMask" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.HasMask">
+    <span dir="auto">HasMask</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasMask { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_MaskHeight_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.MaskHeight*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_MaskHeight" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.MaskHeight">
+    <span dir="auto">MaskHeight</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MaskHeight { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_MaskWidth_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.MaskWidth*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_MaskWidth" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.MaskWidth">
+    <span dir="auto">MaskWidth</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MaskWidth { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Opacity_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Opacity*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Opacity" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Opacity">
+    <span dir="auto">Opacity</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte Opacity { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_X_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.X*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_X" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.X">
+    <span dir="auto">X</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int X { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Y_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Y*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoLayer_Y" data-uid="HaishinKit.Mixer.Graphics.GpuVideoLayer.Y">
+    <span dir="auto">Y</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Y { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

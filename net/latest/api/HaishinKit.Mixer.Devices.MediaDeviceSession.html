@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class MediaDeviceSession | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class MediaDeviceSession | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Runs one device at a time on a dedicated worker. Dispose or switch from outside its callbacks.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession">
+
+
+
+  <h1 id="HaishinKit_Mixer_Devices_MediaDeviceSession" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession" class="text-break">
+    <span dir="auto">Class MediaDeviceSession</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a>.<a class="xref" href="HaishinKit.Mixer.Devices.html">Devices</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Runs one device at a time on a dedicated worker. Dispose or switch from outside its callbacks.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class MediaDeviceSession : IAsyncDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">MediaDeviceSession</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iasyncdisposable">IAsyncDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Mixer_Devices_MediaDeviceSession_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>SwitchAsync waits for the previous device to release its handle before scheduling the next.
+Observe Completion for asynchronous errors such as a disconnected device. Passing null stops the worker.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Completion_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Completion*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Completion" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Completion">
+    <span dir="auto">Completion</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The current worker task. A requested stop is a normal completion.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task Completion { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Camera_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Camera*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Camera_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Int32_System_Int32_System_Int32_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Camera(System.Action{HaishinKit.Mixer.Screens.ScreenFrame},System.Int32,System.Int32,System.Int32)">
+    <span dir="auto">Camera(Action&lt;ScreenFrame&gt;, int, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Produces independently owned NV12 frames. The selected mode can differ from the requested mode.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Camera(Action&lt;ScreenFrame&gt; receive, int width = 640, int height = 360, int frameRate = 30)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>frameRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_Devices_MediaDeviceSession_Camera_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Int32_System_Int32_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>After setup, a ten-second wait for the first frame or a five-second wait after
+a callback returns faults <a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html#HaishinKit_Mixer_Devices_MediaDeviceSession_Completion">Completion</a> with a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_DisposeAsync_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.DisposeAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_DisposeAsync" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.DisposeAsync">
+    <span dir="auto">DisposeAsync()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stops the worker and releases the session. Repeated calls are safe.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ValueTask DisposeAsync()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask">ValueTask</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.aggregateexception">AggregateException</a></dt>
+    <dd><p>A session cancellation callback failed during shutdown.
+The session is still disposed.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Microphone_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Microphone*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Microphone_System_Action_System_Int16____" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Microphone(System.Action{System.Int16[]})">
+    <span dir="auto">Microphone(Action&lt;short[]&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Produces owned interleaved 48 kHz stereo PCM16 blocks.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Microphone(Action&lt;short[]&gt; receive)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>[]&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_Devices_MediaDeviceSession_Microphone_System_Action_System_Int16_____remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>After setup, a ten-second wait for the first PCM block or a five-second wait
+after a callback returns faults <a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html#HaishinKit_Mixer_Devices_MediaDeviceSession_Completion">Completion</a> with a <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>.
+Silent blocks count as audio. Permission prompts and callback time are excluded.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Microphone_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Microphone*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Microphone_System_Action_System_Int16____System_Action_HaishinKit_Mixer_Devices_MediaDevice_System_Action_System_Int16____System_Threading_CancellationToken__" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Microphone(System.Action{System.Int16[]},System.Action{HaishinKit.Mixer.Devices.MediaDevice,System.Action{System.Int16[]},System.Threading.CancellationToken})">
+    <span dir="auto">Microphone(Action&lt;short[]&gt;, Action&lt;MediaDevice, Action&lt;short[]&gt;, CancellationToken&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Runs a host microphone on a device-session worker. Supply 48 kHz stereo PCM16
+blocks serially and honor cancellation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Microphone(Action&lt;short[]&gt; receive, Action&lt;MediaDevice, Action&lt;short[]&gt;, CancellationToken&gt; renderer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>[]&gt;</dt>
+    <dd></dd>
+    <dt><code>renderer</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-3">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Devices.MediaDevice.html">MediaDevice</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>[]&gt;, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Screen_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Screen*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Screen_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Int32_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Screen(System.Action{HaishinKit.Mixer.Screens.ScreenFrame},System.Int32)">
+    <span dir="auto">Screen(Action&lt;ScreenFrame&gt;, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Captures owned NV12 frames at 1280×720 on every platform.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Screen(Action&lt;ScreenFrame&gt; receive, int frameRate = 30)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>frameRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Screen_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Screen*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Screen_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Int32_System_Int32_System_Int32_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Screen(System.Action{HaishinKit.Mixer.Screens.ScreenFrame},System.Int32,System.Int32,System.Int32)">
+    <span dir="auto">Screen(Action&lt;ScreenFrame&gt;, int, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Captures a display, window or picker selection as owned NV12 frames at the requested even size.
+Linux fits the source into that size with black borders, preserving its aspect ratio.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Screen(Action&lt;ScreenFrame&gt; receive, int width, int height, int frameRate = 30)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>frameRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_ScreenAtSourceSize_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.ScreenAtSourceSize*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_ScreenAtSourceSize_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Int32_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.ScreenAtSourceSize(System.Action{HaishinKit.Mixer.Screens.ScreenFrame},System.Int32)">
+    <span dir="auto">ScreenAtSourceSize(Action&lt;ScreenFrame&gt;, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Captures at the source dimensions, rounded to even pixels for NV12.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession ScreenAtSourceSize(Action&lt;ScreenFrame&gt; receive, int frameRate = 30)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>frameRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_Devices_MediaDeviceSession_ScreenAtSourceSize_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Frame dimensions can change during capture. Windows and macOS scale the source
+down to fit within 8192 pixels per side.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_ScreenAtSourceSize_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.ScreenAtSourceSize*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_ScreenAtSourceSize_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Int32_System_Int32_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.ScreenAtSourceSize(System.Action{HaishinKit.Mixer.Screens.ScreenFrame},System.Int32,System.Int32)">
+    <span dir="auto">ScreenAtSourceSize(Action&lt;ScreenFrame&gt;, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Follows the source and limits each output side to maxDimension (even, 2–8192).
+Frames already within the limit pass through unchanged.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession ScreenAtSourceSize(Action&lt;ScreenFrame&gt; receive, int frameRate, int maxDimension)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>frameRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>maxDimension</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Speaker_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Speaker*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Speaker_System_Func_System_Threading_CancellationToken_System_Int16____" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Speaker(System.Func{System.Threading.CancellationToken,System.Int16[]})">
+    <span dir="auto">Speaker(Func&lt;CancellationToken, short[]&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Consumes interleaved 48 kHz stereo PCM16 on a selected speaker or the default output.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Speaker(Func&lt;CancellationToken, short[]&gt; next)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>next</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>[]&gt;</dt>
+    <dd><p>Return a nonempty array of left/right sample pairs. A blocking source must
+honor the supplied token. The array may be reused on the next call.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_Devices_MediaDeviceSession_Speaker_System_Func_System_Threading_CancellationToken_System_Int16_____remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The device writes each block in order, splitting it as needed, before requesting
+another block. A stop can discard the unwritten remainder. A null, empty or odd-length block
+faults <a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html#HaishinKit_Mixer_Devices_MediaDeviceSession_Completion">Completion</a> with an <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.argumentexception">ArgumentException</a>.
+If a pending write makes no progress for three seconds, the worker reports an
+<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.ioexception">IOException</a> with an inner <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timeoutexception">TimeoutException</a>. This excludes
+time spent waiting for <code class="paramref">next</code> and requires an updated native bridge
+on PipeWire and CoreAudio.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Speaker_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Speaker*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Speaker_System_Func_System_Threading_CancellationToken_System_Int16____System_Action_HaishinKit_Mixer_Devices_MediaDevice_System_Func_System_Threading_CancellationToken_System_Int16____System_Threading_CancellationToken__" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Speaker(System.Func{System.Threading.CancellationToken,System.Int16[]},System.Action{HaishinKit.Mixer.Devices.MediaDevice,System.Func{System.Threading.CancellationToken,System.Int16[]},System.Threading.CancellationToken})">
+    <span dir="auto">Speaker(Func&lt;CancellationToken, short[]&gt;, Action&lt;MediaDevice, Func&lt;CancellationToken, short[]&gt;, CancellationToken&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Runs a host-provided PCM renderer on a device-session worker. The renderer must honor cancellation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Speaker(Func&lt;CancellationToken, short[]&gt; next, Action&lt;MediaDevice, Func&lt;CancellationToken, short[]&gt;, CancellationToken&gt; renderer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>next</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>[]&gt;</dt>
+    <dd></dd>
+    <dt><code>renderer</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-3">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Devices.MediaDevice.html">MediaDevice</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>[]&gt;, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_SwitchAsync_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.SwitchAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_SwitchAsync_HaishinKit_Mixer_Devices_MediaDevice_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.SwitchAsync(HaishinKit.Mixer.Devices.MediaDevice)">
+    <span dir="auto">SwitchAsync(MediaDevice?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stops the previous worker before starting the selected device. Pass null to stop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task SwitchAsync(MediaDevice? device)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>device</code> <a class="xref" href="HaishinKit.Mixer.Devices.MediaDevice.html">MediaDevice</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section">Exceptions</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.aggregateexception">AggregateException</a></dt>
+    <dd><p>A session cancellation callback failed. The worker has
+exited and no replacement was started. You can retry the switch.</p>
+</dd>
+  </dl>
+
+
+
+  <a id="HaishinKit_Mixer_Devices_MediaDeviceSession_Video_" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Video*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Devices_MediaDeviceSession_Video_HaishinKit_Mixer_Devices_MediaDeviceKind_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Action_HaishinKit_Mixer_Devices_MediaDevice_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__System_Threading_CancellationToken__" data-uid="HaishinKit.Mixer.Devices.MediaDeviceSession.Video(HaishinKit.Mixer.Devices.MediaDeviceKind,System.Action{HaishinKit.Mixer.Screens.ScreenFrame},System.Action{HaishinKit.Mixer.Devices.MediaDevice,System.Action{HaishinKit.Mixer.Screens.ScreenFrame},System.Threading.CancellationToken})">
+    <span dir="auto">Video(MediaDeviceKind, Action&lt;ScreenFrame&gt;, Action&lt;MediaDevice, Action&lt;ScreenFrame&gt;, CancellationToken&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Runs a host-provided camera or screen renderer. The renderer must honor cancellation and supply owned frames.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MediaDeviceSession Video(MediaDeviceKind kind, Action&lt;ScreenFrame&gt; receive, Action&lt;MediaDevice, Action&lt;ScreenFrame&gt;, CancellationToken&gt; renderer)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>kind</code> <a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceKind.html">MediaDeviceKind</a></dt>
+    <dd></dd>
+    <dt><code>receive</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>renderer</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-3">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Devices.MediaDevice.html">MediaDevice</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.action-1">Action</a>&lt;<a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a>&gt;, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Devices.MediaDeviceSession.html">MediaDeviceSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

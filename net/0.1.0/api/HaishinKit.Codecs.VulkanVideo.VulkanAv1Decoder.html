@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class VulkanAv1Decoder | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class VulkanAv1Decoder | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Decodes complete low-overhead AV1 temporal units using Vulkan Video.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder">
+
+
+
+  <h1 id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder" class="text-break">
+    <span dir="auto">Class VulkanAv1Decoder</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Codecs.html">Codecs</a>.<a class="xref" href="HaishinKit.Codecs.VulkanVideo.html">VulkanVideo</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Decodes complete low-overhead AV1 temporal units using Vulkan Video.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class VulkanAv1Decoder : IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">VulkanAv1Decoder</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder__ctor_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder__ctor_System_Boolean_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.#ctor(System.Boolean)">
+    <span dir="auto">VulkanAv1Decoder(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VulkanAv1Decoder(bool hlg = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>hlg</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_Decode_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.Decode*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_Decode_System_ReadOnlySpan_System_Byte__System_TimeSpan_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.Decode(System.ReadOnlySpan{System.Byte},System.TimeSpan)">
+    <span dir="auto">Decode(ReadOnlySpan&lt;byte&gt;, TimeSpan)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;VulkanAv1Frame&gt; Decode(ReadOnlySpan&lt;byte&gt; obus, TimeSpan presentationTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>obus</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Codecs.VulkanVideo.VulkanAv1Frame.html">VulkanAv1Frame</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_Dispose_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.Dispose*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_Dispose" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.Dispose">
+    <span dir="auto">Dispose()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_Drain_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.Drain*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_Drain_System_Threading_CancellationToken_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.Drain(System.Threading.CancellationToken)">
+    <span dir="auto">Drain(CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Ends input and reads delayed pictures. Repeated calls return no pictures.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;VulkanAv1Frame&gt; Drain(CancellationToken cancellationToken = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cancellationToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Codecs.VulkanVideo.VulkanAv1Frame.html">VulkanAv1Frame</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_Drain_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Cancellation before finishing starts leaves the session open. Once finishing starts,
+even an error or cancellation ends input. Create a new decoder for further input.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_IsLibraryAvailable_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.IsLibraryAvailable*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_IsLibraryAvailable" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.IsLibraryAvailable">
+    <span dir="auto">IsLibraryAvailable()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks whether the optional native AV1 backend is installed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsLibraryAvailable()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_IsSupported_" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.IsSupported*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_IsSupported" data-uid="HaishinKit.Codecs.VulkanVideo.VulkanAv1Decoder.IsSupported">
+    <span dir="auto">IsSupported()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks whether the Vulkan Video AV1 backend can initialize on this host.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static bool IsSupported()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Codecs_VulkanVideo_VulkanAv1Decoder_IsSupported_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Session creation occurs at the first picture. The driver must support its profile,
+dimensions and bit depth, and allow coincident DPB and output images.</p>
+</div>
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

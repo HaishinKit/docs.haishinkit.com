@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class GpuVideoStatistics | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class GpuVideoStatistics | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="SDK-wide GPU video activity since load. Read two snapshots to measure an interval.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics">
+
+
+
+  <h1 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics" class="text-break">
+    <span dir="auto">Class GpuVideoStatistics</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a>.<a class="xref" href="HaishinKit.Mixer.Graphics.html">Graphics</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>SDK-wide GPU video activity since load. Read two snapshots to measure an interval.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class GpuVideoStatistics</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">GpuVideoStatistics</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Each counter is atomic. A snapshot can span concurrent frame submissions and includes probes.
+Counts describe specific SDK operations. They cannot detect copies inside a driver, codec, or application.
+A single picture can contribute to several counters. Always dispose playback decoders to release their budgets.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_AutomaticCpuFrames_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.AutomaticCpuFrames*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_AutomaticCpuFrames" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.AutomaticCpuFrames">
+    <span dir="auto">AutomaticCpuFrames</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Frames composed on CPU after automatic Vulkan fallback. See VideoCompositor.FallbackDiagnostic.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long AutomaticCpuFrames { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_BufferedPlaybackBytes_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.BufferedPlaybackBytes*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_BufferedPlaybackBytes" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.BufferedPlaybackBytes">
+    <span dir="auto">BufferedPlaybackBytes</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Current packed byte budget occupied by queued decoder images. This is a gauge, not cumulative
+traffic. It excludes driver padding, host pools and independent references retained by consumers.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long BufferedPlaybackBytes { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_EncoderSubmissions_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.EncoderSubmissions*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_EncoderSubmissions" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.EncoderSubmissions">
+    <span dir="auto">EncoderSubmissions</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Successful GPU inputs submitted by mixer encoders, including renditions.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long EncoderSubmissions { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_FrameReadbacks_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.FrameReadbacks*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_FrameReadbacks" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.FrameReadbacks">
+    <span dir="auto">FrameReadbacks</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Full pictures copied to host pixels by SDK GPU frames or the packed Vulkan compositor.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long FrameReadbacks { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_FrameUploads_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.FrameUploads*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_FrameUploads" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.FrameUploads">
+    <span dir="auto">FrameUploads</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Full host pictures uploaded to native surfaces or copied to Vulkan input buffers.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long FrameUploads { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_GpuCopies_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.GpuCopies*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_GpuCopies" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.GpuCopies">
+    <span dir="auto">GpuCopies</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Explicit D3D11 and Vulkan device copies, one per picture regardless of plane count.
+Excludes staging for host access, shader dispatches and transfers hidden inside native libraries.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long GpuCopies { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerComposedFrames_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerComposedFrames*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerComposedFrames" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerComposedFrames">
+    <span dir="auto">MixerComposedFrames</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>MixGpuVideo scenes submitted with a newly composed GPU image, before output handling.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long MixerComposedFrames { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerCompositionFallbacks_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerCompositionFallbacks*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerCompositionFallbacks" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerCompositionFallbacks">
+    <span dir="auto">MixerCompositionFallbacks</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Native scenes staged as host layers for packed composition, once per nonempty scene.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long MixerCompositionFallbacks { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerDirectSubmissions_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerDirectSubmissions*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerDirectSubmissions" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerDirectSubmissions">
+    <span dir="auto">MixerDirectSubmissions</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Accepted native submissions by mixer output, including previews. Skipped outputs are excluded.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long MixerDirectSubmissions { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerOutputReadbacks_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerOutputReadbacks*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerOutputReadbacks" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerOutputReadbacks">
+    <span dir="auto">MixerOutputReadbacks</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Successful readbacks shared by one or more outputs in a mixer delivery.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long MixerOutputReadbacks { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerPassthroughFrames_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerPassthroughFrames*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_MixerPassthroughFrames" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.MixerPassthroughFrames">
+    <span dir="auto">MixerPassthroughFrames</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>MixGpuVideo scenes forwarded with the original opaque canvas image, before output handling.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long MixerPassthroughFrames { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_PlaybackReadbackFailures_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.PlaybackReadbackFailures*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_PlaybackReadbackFailures" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.PlaybackReadbackFailures">
+    <span dir="auto">PlaybackReadbackFailures</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Playback images replaced with black after a failed readback.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long PlaybackReadbackFailures { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_PlaybackReuploads_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.PlaybackReuploads*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_PlaybackReuploads" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.PlaybackReuploads">
+    <span dir="auto">PlaybackReuploads</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Subset of uploads whose source is a successful playback readback with preserved image identity.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long PlaybackReuploads { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_PreviewReplacements_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.PreviewReplacements*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_PreviewReplacements" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.PreviewReplacements">
+    <span dir="auto">PreviewReplacements</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Unread GPU images replaced by newer preview pictures. Clear and shutdown are excluded.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long PreviewReplacements { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_QueueDrops_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.QueueDrops*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_QueueDrops" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.QueueDrops">
+    <span dir="auto">QueueDrops</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>GPU packets declined by a closed or full send queue, or discarded during shutdown.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public long QueueDrops { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_Capture_" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.Capture*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_GpuVideoStatistics_Capture" data-uid="HaishinKit.Mixer.Graphics.GpuVideoStatistics.Capture">
+    <span dir="auto">Capture()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads the current counters without resetting other consumers' measurements.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static GpuVideoStatistics Capture()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Graphics.GpuVideoStatistics.html">GpuVideoStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

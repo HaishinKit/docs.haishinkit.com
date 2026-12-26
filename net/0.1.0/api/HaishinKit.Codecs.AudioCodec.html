@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class AudioCodec | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class AudioCodec | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="An audio encoding or decoding session that owns its selected backend.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Codecs.AudioCodec">
+
+
+
+  <h1 id="HaishinKit_Codecs_AudioCodec" data-uid="HaishinKit.Codecs.AudioCodec" class="text-break">
+    <span dir="auto">Class AudioCodec</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Codecs.html">Codecs</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>An audio encoding or decoding session that owns its selected backend.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class AudioCodec : IAudioEncoder, IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">AudioCodec</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Codecs.IAudioEncoder.html">IAudioEncoder</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Codecs_AudioCodec_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Use each session on one processing thread.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_AacSampleRates_" data-uid="HaishinKit.Codecs.AudioCodec.AacSampleRates*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_AacSampleRates" data-uid="HaishinKit.Codecs.AudioCodec.AacSampleRates">
+    <span dir="auto">AacSampleRates</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Indexed AAC-LC sample rates in AudioSpecificConfig order, in Hz.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyList&lt;int&gt; AacSampleRates { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Codecs_AudioCodec_AacSampleRates_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>These are codec candidates. Probe the selected rate, bitrate and layout on the target machine.
+Streaming transports and mixer inputs can have narrower limits.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_Lookahead_" data-uid="HaishinKit.Codecs.AudioCodec.Lookahead*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_Lookahead" data-uid="HaishinKit.Codecs.AudioCodec.Lookahead">
+    <span dir="auto">Lookahead</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Encoder delay in samples per channel. Append silence to flush delayed audio.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Lookahead { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_PlaybackChannels_" data-uid="HaishinKit.Codecs.AudioCodec.PlaybackChannels*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_PlaybackChannels" data-uid="HaishinKit.Codecs.AudioCodec.PlaybackChannels">
+    <span dir="auto">PlaybackChannels</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The channel count of the interleaved playback PCM.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int PlaybackChannels { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_SampleRate_" data-uid="HaishinKit.Codecs.AudioCodec.SampleRate*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_SampleRate" data-uid="HaishinKit.Codecs.AudioCodec.SampleRate">
+    <span dir="auto">SampleRate</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The decoded PCM sample rate.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SampleRate { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_SamplesPerFrame_" data-uid="HaishinKit.Codecs.AudioCodec.SamplesPerFrame*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_SamplesPerFrame" data-uid="HaishinKit.Codecs.AudioCodec.SamplesPerFrame">
+    <span dir="auto">SamplesPerFrame</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Number of PCM samples per channel accepted by each Encode call.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SamplesPerFrame { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_CreateAacDecoder_" data-uid="HaishinKit.Codecs.AudioCodec.CreateAacDecoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_CreateAacDecoder_System_ReadOnlySpan_System_Byte__" data-uid="HaishinKit.Codecs.AudioCodec.CreateAacDecoder(System.ReadOnlySpan{System.Byte})">
+    <span dir="auto">CreateAacDecoder(ReadOnlySpan&lt;byte&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an AAC-LC decoder for raw access units with a mono or stereo AudioSpecificConfig.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AudioCodec CreateAacDecoder(ReadOnlySpan&lt;byte&gt; audioSpecificConfig)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>audioSpecificConfig</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.AudioCodec.html">AudioCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Codecs_AudioCodec_CreateAacDecoder_System_ReadOnlySpan_System_Byte___remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Playback PCM is stereo at the coded sample rate. The coded PCM preserves the original channels.
+Windows uses Media Foundation through 48 kHz and optional FDK-AAC 2.x above 48 kHz.
+On Windows, create, use and dispose on one MTA thread.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_CreateDecoder_" data-uid="HaishinKit.Codecs.AudioCodec.CreateDecoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_CreateDecoder_HaishinKit_Streaming_AudioStreamCodec_" data-uid="HaishinKit.Codecs.AudioCodec.CreateDecoder(HaishinKit.Streaming.AudioStreamCodec)">
+    <span dir="auto">CreateDecoder(AudioStreamCodec)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an audio decoder for the requested compressed format.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AudioCodec CreateDecoder(AudioStreamCodec codec)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codec</code> <a class="xref" href="HaishinKit.Streaming.AudioStreamCodec.html">AudioStreamCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.AudioCodec.html">AudioCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_CreateDecoder_" data-uid="HaishinKit.Codecs.AudioCodec.CreateDecoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_CreateDecoder_HaishinKit_Streaming_AudioStreamCodec_HaishinKit_Codecs_AudioCodecRegistry_System_String_" data-uid="HaishinKit.Codecs.AudioCodec.CreateDecoder(HaishinKit.Streaming.AudioStreamCodec,HaishinKit.Codecs.AudioCodecRegistry,System.String)">
+    <span dir="auto">CreateDecoder(AudioStreamCodec, AudioCodecRegistry, string?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a decoder using the supplied registry and optional exact factory identifier.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AudioCodec CreateDecoder(AudioStreamCodec codec, AudioCodecRegistry registry, string? factoryIdentifier = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codec</code> <a class="xref" href="HaishinKit.Streaming.AudioStreamCodec.html">AudioStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>registry</code> <a class="xref" href="HaishinKit.Codecs.AudioCodecRegistry.html">AudioCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>factoryIdentifier</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.AudioCodec.html">AudioCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_CreateEncoder_" data-uid="HaishinKit.Codecs.AudioCodec.CreateEncoder*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_CreateEncoder_HaishinKit_Streaming_AudioStreamCodec_HaishinKit_Codecs_AudioEncoderSettings_HaishinKit_Codecs_AudioCodecRegistry_System_String_" data-uid="HaishinKit.Codecs.AudioCodec.CreateEncoder(HaishinKit.Streaming.AudioStreamCodec,HaishinKit.Codecs.AudioEncoderSettings,HaishinKit.Codecs.AudioCodecRegistry,System.String)">
+    <span dir="auto">CreateEncoder(AudioStreamCodec, AudioEncoderSettings, AudioCodecRegistry?, string?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an audio encoder using the supplied or shared registry.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static AudioCodec CreateEncoder(AudioStreamCodec codec, AudioEncoderSettings settings, AudioCodecRegistry? registry = null, string? factoryIdentifier = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>codec</code> <a class="xref" href="HaishinKit.Streaming.AudioStreamCodec.html">AudioStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>settings</code> <a class="xref" href="HaishinKit.Codecs.AudioEncoderSettings.html">AudioEncoderSettings</a></dt>
+    <dd></dd>
+    <dt><code>registry</code> <a class="xref" href="HaishinKit.Codecs.AudioCodecRegistry.html">AudioCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>factoryIdentifier</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Codecs.AudioCodec.html">AudioCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_Decode_" data-uid="HaishinKit.Codecs.AudioCodec.Decode*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_Decode_System_ReadOnlySpan_System_Byte__System_ReadOnlySpan_System_Int16___System_Int32__" data-uid="HaishinKit.Codecs.AudioCodec.Decode(System.ReadOnlySpan{System.Byte},System.ReadOnlySpan{System.Int16}@,System.Int32@)">
+    <span dir="auto">Decode(ReadOnlySpan&lt;byte&gt;, out ReadOnlySpan&lt;short&gt;, out int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Decodes a complete packet to interleaved PCM16 owned by the caller.
+Returns null if the packet does not decode.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public short[]? Decode(ReadOnlySpan&lt;byte&gt; packet, out ReadOnlySpan&lt;short&gt; codedPcm, out int codedChannels)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>packet</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>codedPcm</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>codedChannels</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Codecs_AudioCodec_Decode_System_ReadOnlySpan_System_Byte__System_ReadOnlySpan_System_Int16___System_Int32___remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The coded-channel PCM may alias the playback buffer and is valid until the
+next call to Decode, Reset or Dispose. Packet timing and trimming are handled by the caller.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_Dispose_" data-uid="HaishinKit.Codecs.AudioCodec.Dispose*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_Dispose" data-uid="HaishinKit.Codecs.AudioCodec.Dispose">
+    <span dir="auto">Dispose()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or resetting unmanaged resources.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_Encode_" data-uid="HaishinKit.Codecs.AudioCodec.Encode*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_Encode_System_ReadOnlySpan_System_Int16__" data-uid="HaishinKit.Codecs.AudioCodec.Encode(System.ReadOnlySpan{System.Int16})">
+    <span dir="auto">Encode(ReadOnlySpan&lt;short&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns an independently owned compressed packet for the block.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public byte[] Encode(ReadOnlySpan&lt;short&gt; pcm)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>pcm</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_GetStreamFormat_" data-uid="HaishinKit.Codecs.AudioCodec.GetStreamFormat*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_GetStreamFormat" data-uid="HaishinKit.Codecs.AudioCodec.GetStreamFormat">
+    <span dir="auto">GetStreamFormat()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public AudioStreamFormat GetStreamFormat()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.AudioStreamFormat.html">AudioStreamFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Codecs_AudioCodec_Reset_" data-uid="HaishinKit.Codecs.AudioCodec.Reset*" data-overload></a>
+
+  <h3 id="HaishinKit_Codecs_AudioCodec_Reset" data-uid="HaishinKit.Codecs.AudioCodec.Reset">
+    <span dir="auto">Reset()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Discards decoder history after a discontinuity.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Reset()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

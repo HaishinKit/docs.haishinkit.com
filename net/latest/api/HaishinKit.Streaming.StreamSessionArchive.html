@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class StreamSessionArchive | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class StreamSessionArchive | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Stores, lists, reads, exports, and deletes newline-delimited session diagnostics.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.StreamSessionArchive">
+
+
+
+  <h1 id="HaishinKit_Streaming_StreamSessionArchive" data-uid="HaishinKit.Streaming.StreamSessionArchive" class="text-break">
+    <span dir="auto">Class StreamSessionArchive</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Stores, lists, reads, exports, and deletes newline-delimited session diagnostics.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class StreamSessionArchive</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">StreamSessionArchive</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive__ctor_" data-uid="HaishinKit.Streaming.StreamSessionArchive.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive__ctor_System_String_" data-uid="HaishinKit.Streaming.StreamSessionArchive.#ctor(System.String)">
+    <span dir="auto">StreamSessionArchive(string)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamSessionArchive(string directory)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>directory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive__ctor_" data-uid="HaishinKit.Streaming.StreamSessionArchive.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive__ctor_System_String_HaishinKit_Streaming_StreamSessionArchiveRetention_" data-uid="HaishinKit.Streaming.StreamSessionArchive.#ctor(System.String,HaishinKit.Streaming.StreamSessionArchiveRetention)">
+    <span dir="auto">StreamSessionArchive(string, StreamSessionArchiveRetention)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Opens an archive with automatic pruning of older completed recordings.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamSessionArchive(string directory, StreamSessionArchiveRetention retention)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>directory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>retention</code> <a class="xref" href="HaishinKit.Streaming.StreamSessionArchiveRetention.html">StreamSessionArchiveRetention</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive__ctor_System_String_HaishinKit_Streaming_StreamSessionArchiveRetention__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Use a directory dedicated to diagnostic recordings. Pruning runs after
+publishing a recording; pruning failures surface to the caller and leave the recording available.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_Delete_" data-uid="HaishinKit.Streaming.StreamSessionArchive.Delete*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_Delete_System_Guid_" data-uid="HaishinKit.Streaming.StreamSessionArchive.Delete(System.Guid)">
+    <span dir="auto">Delete(Guid)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Delete(Guid id)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_ExportAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ExportAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_ExportAsync_System_Guid_System_IO_Stream_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ExportAsync(System.Guid,System.IO.Stream,System.Threading.CancellationToken)">
+    <span dir="auto">ExportAsync(Guid, Stream, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task ExportAsync(Guid id, Stream destination, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.io.stream">Stream</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_ExportKotlinSqliteAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ExportKotlinSqliteAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_ExportKotlinSqliteAsync_System_Guid_System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ExportKotlinSqliteAsync(System.Guid,System.String,HaishinKit.Streaming.KotlinRecordingMetadata,System.Threading.CancellationToken)">
+    <span dir="auto">ExportKotlinSqliteAsync(Guid, string, KotlinRecordingMetadata, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Exports a completed C# recording as a Kotlin v1 SQLite recording.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task ExportKotlinSqliteAsync(Guid id, string destinationPath, KotlinRecordingMetadata metadata, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>destinationPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>metadata</code> <a class="xref" href="HaishinKit.Streaming.KotlinRecordingMetadata.html">KotlinRecordingMetadata</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_ExportKotlinSqliteAsync_System_Guid_System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Place the file in a Kotlin recording store under the recording ID in hyphenated UUID format,
+followed by .sqlite. The metadata describes the recording and is constant throughout the export.
+The Kotlin format requires numeric transfer totals and bitrates. C# uses native SRT transport counters
+when present and otherwise uses available transport totals and sampled media interval rates. Unknown
+required counters become zero. The timeline uses elapsed time from the recording start. A recorded
+closure does not identify whether a client requested the stop.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_ExportSqliteAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ExportSqliteAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_ExportSqliteAsync_System_Guid_System_String_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ExportSqliteAsync(System.Guid,System.String,System.Threading.CancellationToken)">
+    <span dir="auto">ExportSqliteAsync(Guid, string, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Exports a completed recording to a standalone SQLite database at a new file path.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task ExportSqliteAsync(Guid id, string destinationPath, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>destinationPath</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_ExportSqliteAsync_System_Guid_System_String_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Schema version 1 stores all archived rows, including the footer when present.
+The records table contains sequence, elapsed_ticks, recorded_at_ms, attempt, record_type
+and payload_json columns. Sort by sequence for archive order or by elapsed_ticks and
+sequence for timeline order. The payload is the original C# JSON row.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_GetEventsAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.GetEventsAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_GetEventsAsync_System_Guid_System_Int32_System_Nullable_System_Int64__System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.GetEventsAsync(System.Guid,System.Int32,System.Nullable{System.Int64},System.Threading.CancellationToken)">
+    <span dir="auto">GetEventsAsync(Guid, int, long?, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the most recent matching lifecycle events in chronological order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;IReadOnlyList&lt;StreamSessionRecordedEvent&gt;&gt; GetEventsAsync(Guid id, int limit = 100, long? attempt = null, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd><p>The recording identifier.</p>
+</dd>
+    <dt><code>limit</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd><p>The maximum number of events to return, from 1 to 10,000.</p>
+</dd>
+    <dt><code>attempt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a>?</dt>
+    <dd><p>A connection attempt number, or null for all recorded events.</p>
+</dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd><p>Cancels reading the archive.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecordedEvent.html">StreamSessionRecordedEvent</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_GetSendRateGraphAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.GetSendRateGraphAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_GetSendRateGraphAsync_System_Guid_System_Int32_System_Nullable_System_Int64__System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.GetSendRateGraphAsync(System.Guid,System.Int32,System.Nullable{System.Int64},System.Threading.CancellationToken)">
+    <span dir="auto">GetSendRateGraphAsync(Guid, int, long?, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns peak send rates from consecutive buckets within each attempt.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;IReadOnlyList&lt;StreamSessionRatePoint&gt;&gt; GetSendRateGraphAsync(Guid id, int targetPointCount = 240, long? attempt = null, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>targetPointCount</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>attempt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a>?</dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRatePoint.html">StreamSessionRatePoint</a>&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_GetSendRateGraphAsync_System_Guid_System_Int32_System_Nullable_System_Int64__System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The bucket size is computed over all matching rate points. Buckets restart at
+attempt boundaries, so the returned count can exceed the target with multiple attempts.
+This reads the completed recording twice and does not hold the raw series in memory.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_GetSummaryAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.GetSummaryAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_GetSummaryAsync_System_Guid_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.GetSummaryAsync(System.Guid,System.Threading.CancellationToken)">
+    <span dir="auto">GetSummaryAsync(Guid, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads one recording and summarizes its identified connection attempts.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;StreamSessionRecordingSummary&gt; GetSummaryAsync(Guid id, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecordingSummary.html">StreamSessionRecordingSummary</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_GetSummaryAsync_System_Guid_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Rates are bits per second. The average is the arithmetic mean of valid rates.
+Rates use consecutive samples of the same attempt, with an initial native SRT rate when available. Unidentified samples contribute
+to the sample count but are not combined into a rate across possibly different attempts.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_LatestSampleAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.LatestSampleAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_LatestSampleAsync_System_Guid_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.LatestSampleAsync(System.Guid,System.Threading.CancellationToken)">
+    <span dir="auto">LatestSampleAsync(Guid, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the most recent statistics sample, or null when no samples were recorded.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;StreamSessionRecordedSample?&gt; LatestSampleAsync(Guid id, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecordedSample.html">StreamSessionRecordedSample</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_LatestSampleForAttemptAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.LatestSampleForAttemptAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_LatestSampleForAttemptAsync_System_Guid_System_Int64_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.LatestSampleForAttemptAsync(System.Guid,System.Int64,System.Threading.CancellationToken)">
+    <span dir="auto">LatestSampleForAttemptAsync(Guid, long, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the most recent sample recorded for one attempt.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;StreamSessionRecordedSample?&gt; LatestSampleForAttemptAsync(Guid id, long attempt, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>attempt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecordedSample.html">StreamSessionRecordedSample</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_List_" data-uid="HaishinKit.Streaming.StreamSessionArchive.List*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_List" data-uid="HaishinKit.Streaming.StreamSessionArchive.List">
+    <span dir="auto">List()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;StreamSessionRecording&gt; List()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecording.html">StreamSessionRecording</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_ReadAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ReadAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_ReadAsync_System_Guid_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ReadAsync(System.Guid,System.Threading.CancellationToken)">
+    <span dir="auto">ReadAsync(Guid, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads the event and statistics records in archive order.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IAsyncEnumerable&lt;JsonElement&gt; ReadAsync(Guid id, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1">IAsyncEnumerable</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.text.json.jsonelement">JsonElement</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_ReadSendRatePointsAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ReadSendRatePointsAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_ReadSendRatePointsAsync_System_Guid_System_Nullable_System_Int64__System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.ReadSendRatePointsAsync(System.Guid,System.Nullable{System.Int64},System.Threading.CancellationToken)">
+    <span dir="auto">ReadSendRatePointsAsync(Guid, long?, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Streams the identified samples that contribute to the send rate summary.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IAsyncEnumerable&lt;StreamSessionRatePoint&gt; ReadSendRatePointsAsync(Guid id, long? attempt = null, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>attempt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a>?</dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1">IAsyncEnumerable</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRatePoint.html">StreamSessionRatePoint</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_ReadSendRatePointsAsync_System_Guid_System_Nullable_System_Int64__System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Points follow archive order. The elapsed time is relative to the start of the
+recording. Missing rates and samples without attempt IDs are omitted.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_RecordAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_RecordAsync_HaishinKit_Streaming_StreamSession_System_Nullable_System_TimeSpan__System_Boolean_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordAsync(HaishinKit.Streaming.StreamSession,System.Nullable{System.TimeSpan},System.Boolean,System.Threading.CancellationToken)">
+    <span dir="auto">RecordAsync(StreamSession, TimeSpan?, bool, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Records until cancellation and then makes the completed recording available to readers.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;Guid&gt; RecordAsync(StreamSession session, TimeSpan? interval = null, bool resetInterval = true, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>session</code> <a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+    <dt><code>interval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a>?</dt>
+    <dd></dd>
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_RecordAsync_HaishinKit_Streaming_StreamSession_System_Nullable_System_TimeSpan__System_Boolean_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Use a separate cancellation token for each recording. Starting a recording does not connect the session.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_RecordKotlinSqliteAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordKotlinSqliteAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_RecordKotlinSqliteAsync_HaishinKit_Streaming_StreamSession_System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Nullable_System_TimeSpan__System_Int64_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordKotlinSqliteAsync(HaishinKit.Streaming.StreamSession,System.String,HaishinKit.Streaming.KotlinRecordingMetadata,System.Nullable{System.TimeSpan},System.Int64,System.Threading.CancellationToken)">
+    <span dir="auto">RecordKotlinSqliteAsync(StreamSession, string, KotlinRecordingMetadata, TimeSpan?, long, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Records directly to a live-readable Kotlin v1 SQLite database until cancellation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;Guid&gt; RecordKotlinSqliteAsync(StreamSession session, string directory, KotlinRecordingMetadata metadata, TimeSpan? interval = null, long maximumPayloadBytes = 8388608, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>session</code> <a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+    <dt><code>directory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>metadata</code> <a class="xref" href="HaishinKit.Streaming.KotlinRecordingMetadata.html">KotlinRecordingMetadata</a></dt>
+    <dd></dd>
+    <dt><code>interval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a>?</dt>
+    <dd></dd>
+    <dt><code>maximumPayloadBytes</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_RecordKotlinSqliteAsync_HaishinKit_Streaming_StreamSession_System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Nullable_System_TimeSpan__System_Int64_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Attach before connecting and use one recorder per session. A UUID-named .sqlite file
+appears in the supplied directory after the initial transaction and is readable while recording.
+The recorder commits the timeline and its summary together at each interval. Cancel to drain
+observed lifecycle events and finalize the file, returning its UUID. On a write failure the last
+committed state remains readable as interrupted. The byte budget limits stored JSON payload,
+excluding SQLite overhead. Recording stops adding rows at the limit, reserves space for a limit
+event and the footer, and remains active until cancellation. This API does not prune files.
+SQLite uses WAL while recording. A live reader can retain the WAL after recording ends.
+Close readers and checkpoint the database before copying a single .sqlite file.
+Existing JSONL archives and their retention policy are independent.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_RecordKotlinSqliteAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordKotlinSqliteAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_RecordKotlinSqliteAsync_System_Func_HaishinKit_Streaming_StreamSessionStatisticsSnapshot__System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Nullable_System_TimeSpan__System_Int64_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordKotlinSqliteAsync(System.Func{HaishinKit.Streaming.StreamSessionStatisticsSnapshot},System.String,HaishinKit.Streaming.KotlinRecordingMetadata,System.Nullable{System.TimeSpan},System.Int64,System.Threading.CancellationToken)">
+    <span dir="auto">RecordKotlinSqliteAsync(Func&lt;StreamSessionStatisticsSnapshot?&gt;, string, KotlinRecordingMetadata, TimeSpan?, long, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Records statistics from an active publisher directly to Kotlin v1 SQLite.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Task&lt;Guid?&gt; RecordKotlinSqliteAsync(Func&lt;StreamSessionStatisticsSnapshot?&gt; snapshot, string directory, KotlinRecordingMetadata metadata, TimeSpan? interval = null, long maximumPayloadBytes = 8388608, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>snapshot</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionStatisticsSnapshot.html">StreamSessionStatisticsSnapshot</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>directory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>metadata</code> <a class="xref" href="HaishinKit.Streaming.KotlinRecordingMetadata.html">KotlinRecordingMetadata</a></dt>
+    <dd></dd>
+    <dt><code>interval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a>?</dt>
+    <dd></dd>
+    <dt><code>maximumPayloadBytes</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a>?&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_RecordKotlinSqliteAsync_System_Func_HaishinKit_Streaming_StreamSessionStatisticsSnapshot__System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Nullable_System_TimeSpan__System_Int64_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Supply interval-normalized publishing snapshots. The callback runs serially, once
+synchronously at startup and then at each sampling interval. Return null only when the publisher has ended
+or is unavailable at startup. If the first call returns null, no file is created. After the
+first sample, null records a disconnection and finishes the file. Cancellation finishes the
+file without assuming the publisher disconnected. Callback or write failures leave any
+committed recording readable as interrupted. Samples use an observed positive video encoder target
+when available and otherwise use the recording metadata target. Storage limits and WAL behavior are
+the same as for the session overload.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_RecordWithProgressAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordWithProgressAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_RecordWithProgressAsync_HaishinKit_Streaming_StreamSession_System_IProgress_HaishinKit_Streaming_StreamSessionRecordingState__System_Nullable_System_TimeSpan__System_Boolean_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.RecordWithProgressAsync(HaishinKit.Streaming.StreamSession,System.IProgress{HaishinKit.Streaming.StreamSessionRecordingState},System.Nullable{System.TimeSpan},System.Boolean,System.Threading.CancellationToken)">
+    <span dir="auto">RecordWithProgressAsync(StreamSession, IProgress&lt;StreamSessionRecordingState&gt;, TimeSpan?, bool, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Records and reports live state and the latest sample until cancellation or failure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;Guid&gt; RecordWithProgressAsync(StreamSession session, IProgress&lt;StreamSessionRecordingState&gt; progress, TimeSpan? interval = null, bool resetInterval = true, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>session</code> <a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+    <dt><code>progress</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iprogress-1">IProgress</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecordingState.html">StreamSessionRecordingState</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>interval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a>?</dt>
+    <dd></dd>
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_RecordWithProgressAsync_HaishinKit_Streaming_StreamSession_System_IProgress_HaishinKit_Streaming_StreamSessionRecordingState__System_Nullable_System_TimeSpan__System_Boolean_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Callbacks follow the recording loop and continue for live samples after the archive reaches its limit.
+Supply an <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iprogress-1">IProgress&lt;T&gt;</a> implementation that does not throw. A stopped recording becomes readable
+before its completion notification. A failure is reported and also faults the returned task.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_SampleAtAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.SampleAtAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_SampleAtAsync_System_Guid_System_TimeSpan_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.SampleAtAsync(System.Guid,System.TimeSpan,System.Threading.CancellationToken)">
+    <span dir="auto">SampleAtAsync(Guid, TimeSpan, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the latest sample at or before the requested elapsed time, or null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;StreamSessionRecordedSample?&gt; SampleAtAsync(Guid id, TimeSpan elapsed, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>elapsed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecordedSample.html">StreamSessionRecordedSample</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_SampleAtAsync_System_Guid_System_TimeSpan_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Older archives use their first recorded timestamp as the origin and clamp backward clock changes.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_SampleForAttemptAtAsync_" data-uid="HaishinKit.Streaming.StreamSessionArchive.SampleForAttemptAtAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_SampleForAttemptAtAsync_System_Guid_System_Int64_System_TimeSpan_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.SampleForAttemptAtAsync(System.Guid,System.Int64,System.TimeSpan,System.Threading.CancellationToken)">
+    <span dir="auto">SampleForAttemptAtAsync(Guid, long, TimeSpan, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the latest sample at or before the recording-relative time for one attempt.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;StreamSessionRecordedSample?&gt; SampleForAttemptAtAsync(Guid id, long attempt, TimeSpan elapsed, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>id</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.guid">Guid</a></dt>
+    <dd></dd>
+    <dt><code>attempt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>elapsed</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionRecordedSample.html">StreamSessionRecordedSample</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionArchive_StartKotlinSqliteRecording_" data-uid="HaishinKit.Streaming.StreamSessionArchive.StartKotlinSqliteRecording*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionArchive_StartKotlinSqliteRecording_System_Func_HaishinKit_Streaming_StreamSessionStatisticsSnapshot__System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Nullable_System_TimeSpan__System_Int64_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSessionArchive.StartKotlinSqliteRecording(System.Func{HaishinKit.Streaming.StreamSessionStatisticsSnapshot},System.String,HaishinKit.Streaming.KotlinRecordingMetadata,System.Nullable{System.TimeSpan},System.Int64,System.Threading.CancellationToken)">
+    <span dir="auto">StartKotlinSqliteRecording(Func&lt;StreamSessionStatisticsSnapshot?&gt;, string, KotlinRecordingMetadata, TimeSpan?, long, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Starts a publisher log with an immediately available ID and automatic completion at the payload limit.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static KotlinSqliteRecordingHandle? StartKotlinSqliteRecording(Func&lt;StreamSessionStatisticsSnapshot?&gt; snapshot, string directory, KotlinRecordingMetadata metadata, TimeSpan? interval = null, long maximumPayloadBytes = 8388608, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>snapshot</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionStatisticsSnapshot.html">StreamSessionStatisticsSnapshot</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>directory</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>metadata</code> <a class="xref" href="HaishinKit.Streaming.KotlinRecordingMetadata.html">KotlinRecordingMetadata</a></dt>
+    <dd></dd>
+    <dt><code>interval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a>?</dt>
+    <dd></dd>
+    <dt><code>maximumPayloadBytes</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.KotlinSqliteRecordingHandle.html">KotlinSqliteRecordingHandle</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionArchive_StartKotlinSqliteRecording_System_Func_HaishinKit_Streaming_StreamSessionStatisticsSnapshot__System_String_HaishinKit_Streaming_KotlinRecordingMetadata_System_Nullable_System_TimeSpan__System_Int64_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Validation, cancellation checks and the first snapshot callback run synchronously and can
+throw before a handle is returned. A null first snapshot returns null and creates no file.
+The ID is allocated before setup and does not guarantee a file exists. Await the handle's
+Completion to observe setup, write and subsequent callback failures. Callbacks run serially.
+A later null snapshot records a disconnect. Cancel the supplied token to finish an active log
+without disconnecting the publisher. The recorder also finishes automatically when the byte
+budget prevents an insertion, committing the limit event and footer with Limited set to true.
+The budget counts JSON payload bytes and excludes SQLite overhead. The publisher remains caller-owned.</p>
+</div>
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

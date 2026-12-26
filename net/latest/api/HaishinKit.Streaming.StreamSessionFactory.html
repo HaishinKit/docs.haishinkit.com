@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class StreamSessionFactory | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class StreamSessionFactory | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Creates sessions using the protocols registered on StreamSessionRegistry.Default.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.StreamSessionFactory">
+
+
+
+  <h1 id="HaishinKit_Streaming_StreamSessionFactory" data-uid="HaishinKit.Streaming.StreamSessionFactory" class="text-break">
+    <span dir="auto">Class StreamSessionFactory</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Creates sessions using the protocols registered on StreamSessionRegistry.Default.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static class StreamSessionFactory</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">StreamSessionFactory</span></div>
+    </dd>
+  </dl>
+
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone">object.MemberwiseClone()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreateManagedPlaybackSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateManagedPlaybackSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreateManagedPlaybackSession_System_String_HaishinKit_Streaming_StreamTrackSelection_System_String_HaishinKit_Streaming_VideoStreamCodec_System_Collections_Generic_IReadOnlyList_System_String__HaishinKit_Streaming_Srt_SrtCallerOptions_System_Boolean_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateManagedPlaybackSession(System.String,HaishinKit.Streaming.StreamTrackSelection,System.String,HaishinKit.Streaming.VideoStreamCodec,System.Collections.Generic.IReadOnlyList{System.String},HaishinKit.Streaming.Srt.SrtCallerOptions,System.Boolean,HaishinKit.Codecs.VideoCodecRegistry,System.Boolean)">
+    <span dir="auto">CreateManagedPlaybackSession(string, StreamTrackSelection, string?, VideoStreamCodec, IReadOnlyList&lt;string&gt;?, SrtCallerOptions?, bool, VideoCodecRegistry?, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Select one video and one audio track for the lifetime of this playback session.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreateManagedPlaybackSession(string destination, StreamTrackSelection tracks, string? whepBearerToken = null, VideoStreamCodec whepVideoCodec = VideoStreamCodec.H264AnnexB, IReadOnlyList&lt;string&gt;? iceServers = null, SrtCallerOptions? srtOptions = null, bool rtmpHlgPlayback = false, VideoCodecRegistry? videoCodecs = null, bool useVulkanAv1Decoder = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>tracks</code> <a class="xref" href="HaishinKit.Streaming.StreamTrackSelection.html">StreamTrackSelection</a></dt>
+    <dd></dd>
+    <dt><code>whepBearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>whepVideoCodec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>iceServers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>srtOptions</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtCallerOptions.html">SrtCallerOptions</a></dt>
+    <dd></dd>
+    <dt><code>rtmpHlgPlayback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>useVulkanAv1Decoder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreateManagedPlaybackSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateManagedPlaybackSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreateManagedPlaybackSession_System_String_System_String_HaishinKit_Streaming_VideoStreamCodec_System_Collections_Generic_IReadOnlyList_System_String__HaishinKit_Streaming_Srt_SrtCallerOptions_System_Boolean_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateManagedPlaybackSession(System.String,System.String,HaishinKit.Streaming.VideoStreamCodec,System.Collections.Generic.IReadOnlyList{System.String},HaishinKit.Streaming.Srt.SrtCallerOptions,System.Boolean,HaishinKit.Codecs.VideoCodecRegistry,System.Boolean)">
+    <span dir="auto">CreateManagedPlaybackSession(string, string?, VideoStreamCodec, IReadOnlyList&lt;string&gt;?, SrtCallerOptions?, bool, VideoCodecRegistry?, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a session that delivers playback to registered outputs on connect.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreateManagedPlaybackSession(string destination, string? whepBearerToken = null, VideoStreamCodec whepVideoCodec = VideoStreamCodec.H264AnnexB, IReadOnlyList&lt;string&gt;? iceServers = null, SrtCallerOptions? srtOptions = null, bool rtmpHlgPlayback = false, VideoCodecRegistry? videoCodecs = null, bool useVulkanAv1Decoder = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>whepBearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>whepVideoCodec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>iceServers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>srtOptions</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtCallerOptions.html">SrtCallerOptions</a></dt>
+    <dd></dd>
+    <dt><code>rtmpHlgPlayback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>useVulkanAv1Decoder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionFactory_CreateManagedPlaybackSession_System_String_System_String_HaishinKit_Streaming_VideoStreamCodec_System_Collections_Generic_IReadOnlyList_System_String__HaishinKit_Streaming_Srt_SrtCallerOptions_System_Boolean_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Register outputs before connecting. The session drives their callbacks until close.
+Use CreatePlaybackSession to retain a caller-driven playback loop.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreatePlaybackSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePlaybackSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreatePlaybackSession_System_String_HaishinKit_Streaming_StreamTrackSelection_System_String_HaishinKit_Streaming_VideoStreamCodec_System_Collections_Generic_IReadOnlyList_System_String__HaishinKit_Streaming_Srt_SrtCallerOptions_System_Boolean_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePlaybackSession(System.String,HaishinKit.Streaming.StreamTrackSelection,System.String,HaishinKit.Streaming.VideoStreamCodec,System.Collections.Generic.IReadOnlyList{System.String},HaishinKit.Streaming.Srt.SrtCallerOptions,System.Boolean,HaishinKit.Codecs.VideoCodecRegistry,System.Boolean,System.Boolean)">
+    <span dir="auto">CreatePlaybackSession(string, StreamTrackSelection, string?, VideoStreamCodec, IReadOnlyList&lt;string&gt;?, SrtCallerOptions?, bool, VideoCodecRegistry?, bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Select one video and one audio track for the lifetime of this playback session.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreatePlaybackSession(string destination, StreamTrackSelection tracks, string? whepBearerToken = null, VideoStreamCodec whepVideoCodec = VideoStreamCodec.H264AnnexB, IReadOnlyList&lt;string&gt;? iceServers = null, SrtCallerOptions? srtOptions = null, bool rtmpHlgPlayback = false, VideoCodecRegistry? videoCodecs = null, bool useVulkanAv1Decoder = false, bool waitForRtmpPlayStart = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>tracks</code> <a class="xref" href="HaishinKit.Streaming.StreamTrackSelection.html">StreamTrackSelection</a></dt>
+    <dd></dd>
+    <dt><code>whepBearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>whepVideoCodec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>iceServers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>srtOptions</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtCallerOptions.html">SrtCallerOptions</a></dt>
+    <dd></dd>
+    <dt><code>rtmpHlgPlayback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>useVulkanAv1Decoder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>waitForRtmpPlayStart</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreatePlaybackSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePlaybackSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreatePlaybackSession_System_String_System_String_HaishinKit_Streaming_VideoStreamCodec_System_Collections_Generic_IReadOnlyList_System_String__HaishinKit_Streaming_Srt_SrtCallerOptions_System_Boolean_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePlaybackSession(System.String,System.String,HaishinKit.Streaming.VideoStreamCodec,System.Collections.Generic.IReadOnlyList{System.String},HaishinKit.Streaming.Srt.SrtCallerOptions,System.Boolean,HaishinKit.Codecs.VideoCodecRegistry,System.Boolean,System.Boolean)">
+    <span dir="auto">CreatePlaybackSession(string, string?, VideoStreamCodec, IReadOnlyList&lt;string&gt;?, SrtCallerOptions?, bool, VideoCodecRegistry?, bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an inactive RTMP(S), native SRT, or WHEP playback session.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreatePlaybackSession(string destination, string? whepBearerToken = null, VideoStreamCodec whepVideoCodec = VideoStreamCodec.H264AnnexB, IReadOnlyList&lt;string&gt;? iceServers = null, SrtCallerOptions? srtOptions = null, bool rtmpHlgPlayback = false, VideoCodecRegistry? videoCodecs = null, bool useVulkanAv1Decoder = false, bool waitForRtmpPlayStart = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>whepBearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>whepVideoCodec</code> <a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+    <dt><code>iceServers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>srtOptions</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtCallerOptions.html">SrtCallerOptions</a></dt>
+    <dd></dd>
+    <dt><code>rtmpHlgPlayback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>useVulkanAv1Decoder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>waitForRtmpPlayStart</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSessionFactory_CreatePlaybackSession_System_String_System_String_HaishinKit_Streaming_VideoStreamCodec_System_Collections_Generic_IReadOnlyList_System_String__HaishinKit_Streaming_Srt_SrtCallerOptions_System_Boolean_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean_System_Boolean__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>videoCodecs selects SDR decoders for this RTMP, SRT or WHEP input only.
+RTMP HLG and explicit Vulkan AV1 use their dedicated paths. SRT listener URLs
+wait for a peer. Use CreateSrtListenerSession for a persistent listener.
+By default RTMP waits for Play.Start or media. Set waitForRtmpPlayStart to false
+to open after sending play and allow publishers to arrive later.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreatePublisher_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePublisher*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreatePublisher_System_String_System_String_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePublisher(System.String,System.String)">
+    <span dir="auto">CreatePublisher(string, string?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an inactive publisher for a registered destination.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IStreamSession CreatePublisher(string destination, string? whipBearerToken = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>whipBearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.IStreamSession.html">IStreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreatePublishingSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePublishingSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreatePublishingSession_System_String_HaishinKit_Streaming_StreamPublishFormat_System_String_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreatePublishingSession(System.String,HaishinKit.Streaming.StreamPublishFormat,System.String)">
+    <span dir="auto">CreatePublishingSession(string, StreamPublishFormat, string?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates an inactive publishing session with reusable connection lifecycle.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreatePublishingSession(string destination, StreamPublishFormat format, string? whipBearerToken = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>destination</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>format</code> <a class="xref" href="HaishinKit.Streaming.StreamPublishFormat.html">StreamPublishFormat</a></dt>
+    <dd></dd>
+    <dt><code>whipBearerToken</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreateRtmpListenerSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateRtmpListenerSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreateRtmpListenerSession_System_Int32_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateRtmpListenerSession(System.Int32,HaishinKit.Codecs.VideoCodecRegistry,System.Boolean,System.Boolean)">
+    <span dir="auto">CreateRtmpListenerSession(int, VideoCodecRegistry?, bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a loopback RTMP listener. ConnectAsync completes after binding.
+Use port zero for an ephemeral port. The session accepts successive publishers until closed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreateRtmpListenerSession(int port, VideoCodecRegistry? videoCodecs = null, bool rtmpHlgPlayback = false, bool useVulkanAv1Decoder = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>rtmpHlgPlayback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>useVulkanAv1Decoder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreateRtmpListenerSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateRtmpListenerSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreateRtmpListenerSession_System_Int32_HaishinKit_Streaming_StreamTrackSelection_HaishinKit_Codecs_VideoCodecRegistry_System_Boolean_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateRtmpListenerSession(System.Int32,HaishinKit.Streaming.StreamTrackSelection,HaishinKit.Codecs.VideoCodecRegistry,System.Boolean,System.Boolean)">
+    <span dir="auto">CreateRtmpListenerSession(int, StreamTrackSelection, VideoCodecRegistry?, bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Select one video and one audio track for the lifetime of this playback session.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreateRtmpListenerSession(int port, StreamTrackSelection tracks, VideoCodecRegistry? videoCodecs = null, bool rtmpHlgPlayback = false, bool useVulkanAv1Decoder = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>tracks</code> <a class="xref" href="HaishinKit.Streaming.StreamTrackSelection.html">StreamTrackSelection</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+    <dt><code>rtmpHlgPlayback</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>useVulkanAv1Decoder</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreateSrtListenerSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateSrtListenerSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreateSrtListenerSession_System_Net_IPAddress_System_Int32_HaishinKit_Streaming_Srt_SrtListenerOptions_System_String_System_Int32_HaishinKit_Codecs_VideoCodecRegistry_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateSrtListenerSession(System.Net.IPAddress,System.Int32,HaishinKit.Streaming.Srt.SrtListenerOptions,System.String,System.Int32,HaishinKit.Codecs.VideoCodecRegistry)">
+    <span dir="auto">CreateSrtListenerSession(IPAddress, int, SrtListenerOptions?, string?, int, VideoCodecRegistry?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a persistent native SRT listener on a selected IPv4 address.
+ConnectAsync completes after binding. LocalEndpoint reports the port assigned for port zero.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreateSrtListenerSession(IPAddress address, int port, SrtListenerOptions? options = null, string? passphrase = null, int keyLength = 16, VideoCodecRegistry? videoCodecs = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>address</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipaddress">IPAddress</a></dt>
+    <dd></dd>
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtListenerOptions.html">SrtListenerOptions</a></dt>
+    <dd></dd>
+    <dt><code>passphrase</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>keyLength</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSessionFactory_CreateSrtListenerSession_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateSrtListenerSession*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSessionFactory_CreateSrtListenerSession_System_Net_IPAddress_System_Int32_HaishinKit_Streaming_StreamTrackSelection_HaishinKit_Streaming_Srt_SrtListenerOptions_System_String_System_Int32_HaishinKit_Codecs_VideoCodecRegistry_" data-uid="HaishinKit.Streaming.StreamSessionFactory.CreateSrtListenerSession(System.Net.IPAddress,System.Int32,HaishinKit.Streaming.StreamTrackSelection,HaishinKit.Streaming.Srt.SrtListenerOptions,System.String,System.Int32,HaishinKit.Codecs.VideoCodecRegistry)">
+    <span dir="auto">CreateSrtListenerSession(IPAddress, int, StreamTrackSelection, SrtListenerOptions?, string?, int, VideoCodecRegistry?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Select one video and one audio track for the lifetime of this playback session.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static StreamSession CreateSrtListenerSession(IPAddress address, int port, StreamTrackSelection tracks, SrtListenerOptions? options = null, string? passphrase = null, int keyLength = 16, VideoCodecRegistry? videoCodecs = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>address</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipaddress">IPAddress</a></dt>
+    <dd></dd>
+    <dt><code>port</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>tracks</code> <a class="xref" href="HaishinKit.Streaming.StreamTrackSelection.html">StreamTrackSelection</a></dt>
+    <dd></dd>
+    <dt><code>options</code> <a class="xref" href="HaishinKit.Streaming.Srt.SrtListenerOptions.html">SrtListenerOptions</a></dt>
+    <dd></dd>
+    <dt><code>passphrase</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+    <dt><code>keyLength</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>videoCodecs</code> <a class="xref" href="HaishinKit.Codecs.VideoCodecRegistry.html">VideoCodecRegistry</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSession.html">StreamSession</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

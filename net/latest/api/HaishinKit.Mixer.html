@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Namespace HaishinKit.Mixer | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Namespace HaishinKit.Mixer | HaishinKit for .NET API Reference ">
+      
+      
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer">
+
+  <h1 id="HaishinKit_Mixer" data-uid="HaishinKit.Mixer" class="text-break">Namespace HaishinKit.Mixer</h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="markdown level0 remarks"></div>
+
+    <h3 id="classes">
+Classes
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.AudioChannelTrack.html">AudioChannelTrack</a></dt>
+      <dd><p>Additional mono soundtrack sourced from a zero-based PCM channel.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.AudioMixTrack.html">AudioMixTrack</a></dt>
+      <dd><p>An independent stereo bus at the mixer sample rate.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.InputCaptureStatistics.html">InputCaptureStatistics</a></dt>
+      <dd><p>Raw media delivered by a capture input, before mixing and encoding.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.ManagedMediaMixer.html">ManagedMediaMixer</a></dt>
+      <dd><p>Owns the lifecycle of input handles registered with a media mixer.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MediaMixer.html">MediaMixer</a></dt>
+      <dd><p>Mixes timestamp-aligned input frames into a canvas and PCM16 audio.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MediaMixerEncoding.html">MediaMixerEncoding</a></dt>
+      <dd><p>Video and audio settings for a portable mixer publication.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MediaMixerOutput.html">MediaMixerOutput</a></dt>
+      <dd><p>Encodes timed mixer callbacks and sends them through one owned publishing session.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MediaSendQueue.html">MediaSendQueue</a></dt>
+      <dd><p>Bounds queued media and transfers it on a caller-owned encoder/transport worker.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MixerEncodingStatistics.html">MixerEncodingStatistics</a></dt>
+      <dd><p>Measures the encoded output of one mixer encoder.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MixerOutputStatistics.html">MixerOutputStatistics</a></dt>
+      <dd><p>Capture, encoder, and transport snapshots from a managed mixer pipeline.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MixerTrackCaptureStatistics.html">MixerTrackCaptureStatistics</a></dt>
+      <dd><p>The capture snapshot for one managed mixer track.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.RtmpMixerExtensions.html">RtmpMixerExtensions</a></dt>
+      <dd></dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.TestSignal.html">TestSignal</a></dt>
+      <dd><p>Compatibility entry point for the original mixer test signal.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.VideoInputEncoding.html">VideoInputEncoding</a></dt>
+      <dd><p>An independent SDR source on the same timeline and cadence as the main video.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.VideoRendition.html">VideoRendition</a></dt>
+      <dd><p>Additional encoding at half the width and height of the preceding layer (rounded down to even).</p>
+</dd>
+    </dl>
+    <h3 id="structs">
+Structs
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.VideoTrackDiagnostics.html">VideoTrackDiagnostics</a></dt>
+      <dd><p>Encoder startup and the most recent GPU input decision for one video track.</p>
+</dd>
+    </dl>
+    <h3 id="interfaces">
+Interfaces
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.IFormattedMediaMixerOutput.html">IFormattedMediaMixerOutput</a></dt>
+      <dd><p>Receives mixed audio with its PCM16 channel count and sample rate.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.IInputCaptureStatisticsSource.html">IInputCaptureStatisticsSource</a></dt>
+      <dd><p>Optional statistics interface for an input's disposable capture handle.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.IMediaMixerOutput.html">IMediaMixerOutput</a></dt>
+      <dd><p>Receives timestamped, mixed PCM16 stereo and NV12 video.</p>
+</dd>
+    </dl>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.IMediaTrackOutput.html">IMediaTrackOutput</a></dt>
+      <dd><p>Optional additional inputs. Buffers are borrowed only for the synchronous callback.</p>
+</dd>
+    </dl>
+    <h3 id="enums">
+Enums
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.AdditionalTrackFailurePolicy.html">AdditionalTrackFailurePolicy</a></dt>
+      <dd><p>Controls local encoder errors after negotiation. A transport error always stops the publication.</p>
+</dd>
+    </dl>
+    <h3 id="delegates">
+Delegates
+</h3>
+    <dl class="jumplist">
+      <dt><a class="xref" href="HaishinKit.Mixer.MediaQueuedVideoTransform.html">MediaQueuedVideoTransform</a></dt>
+      <dd><p>Composes queued immutable layers into a worker-owned video buffer consumed before returning.</p>
+</dd>
+    </dl>
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

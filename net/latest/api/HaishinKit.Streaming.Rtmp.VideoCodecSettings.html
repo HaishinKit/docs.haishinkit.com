@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class VideoCodecSettings | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class VideoCodecSettings | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Video settings used at the next mixer-backed RTMP publication.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings">
+
+
+
+  <h1 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings" class="text-break">
+    <span dir="auto">Class VideoCodecSettings</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a>.<a class="xref" href="HaishinKit.Streaming.Rtmp.html">Rtmp</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.Streaming.Rtmp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Video settings used at the next mixer-backed RTMP publication.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed record VideoCodecSettings : IEquatable&lt;VideoCodecSettings&gt;</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">VideoCodecSettings</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iequatable-1">IEquatable</a>&lt;<a class="xref" href="HaishinKit.Streaming.Rtmp.VideoCodecSettings.html">VideoCodecSettings</a>&gt;</div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>The mixer supplies the frame size. Encoder availability depends on the installed codecs.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_Bitrate_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.Bitrate*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_Bitrate" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.Bitrate">
+    <span dir="auto">Bitrate</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Positive target video rate in bits per second.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Bitrate { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_Codec_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.Codec*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_Codec" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.Codec">
+    <span dir="auto">Codec</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The video codec. Defaults to H.264 unless automatic selection is enabled.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VideoStreamCodec Codec { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.VideoStreamCodec.html">VideoStreamCodec</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_Codec_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Setting this property pins the video codec even during automatic selection.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_EncoderIdentifier_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.EncoderIdentifier*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_EncoderIdentifier" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.EncoderIdentifier">
+    <span dir="auto">EncoderIdentifier</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional encoder factory identifier from the video codec registry.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string? EncoderIdentifier { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_FrameRate_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.FrameRate*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_FrameRate" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.FrameRate">
+    <span dir="auto">FrameRate</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Positive nominal frame rate in frames per second. The host drives the mixer clock.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int FrameRate { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_GopSize_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.GopSize*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_GopSize" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.GopSize">
+    <span dir="auto">GopSize</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Maximum keyframe spacing in frames, or null for the encoder default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public uint? GopSize { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_H264Level_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.H264Level*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_H264Level" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.H264Level">
+    <span dir="auto">H264Level</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional H.264 level IDC. Leave null for other codecs.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public uint? H264Level { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_H264Profile_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.H264Profile*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_H264Profile" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.H264Profile">
+    <span dir="auto">H264Profile</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optional H.264 profile IDC. Leave null for other codecs.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int? H264Profile { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_MaxBFrames_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.MaxBFrames*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_MaxBFrames" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.MaxBFrames">
+    <span dir="auto">MaxBFrames</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Maximum consecutive B-frames (0–16) for a compatible explicitly selected AVC or HEVC encoder.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int MaxBFrames { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_VideoInputs_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.VideoInputs*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_VideoInputs" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.VideoInputs">
+    <span dir="auto">VideoInputs</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;VideoInputEncoding&gt; VideoInputs { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Mixer.VideoInputEncoding.html">VideoInputEncoding</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_VideoRenditions_" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.VideoRenditions*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_Rtmp_VideoCodecSettings_VideoRenditions" data-uid="HaishinKit.Streaming.Rtmp.VideoCodecSettings.VideoRenditions">
+    <span dir="auto">VideoRenditions</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Additional lower-resolution video tracks derived from the same mixer output.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;VideoRendition&gt; VideoRenditions { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Mixer.VideoRendition.html">VideoRendition</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

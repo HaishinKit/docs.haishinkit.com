@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class ManagedMediaMixer | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class ManagedMediaMixer | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Owns the lifecycle of input handles registered with a media mixer.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.ManagedMediaMixer">
+
+
+
+  <h1 id="HaishinKit_Mixer_ManagedMediaMixer" data-uid="HaishinKit.Mixer.ManagedMediaMixer" class="text-break">
+    <span dir="auto">Class ManagedMediaMixer</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Owns the lifecycle of input handles registered with a media mixer.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class ManagedMediaMixer : IDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">ManagedMediaMixer</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+  <dl class="typelist extensionMethods">
+    <dt>Extension Methods</dt>
+    <dd>
+  <div>
+      <a class="xref" href="HaishinKit.Mixer.Devices.MediaMixerInputs.html#HaishinKit_Mixer_Devices_MediaMixerInputs_AttachCamera_HaishinKit_Mixer_ManagedMediaMixer_System_Int32_HaishinKit_Mixer_Devices_MediaDevice_System_Nullable_HaishinKit_Mixer_Screens_ScreenPlacement__System_Int32_System_Byte_System_Int32_System_Int32_System_Int32_System_Func_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__HaishinKit_Mixer_Devices_MediaDeviceSession__">MediaMixerInputs.AttachCamera(ManagedMediaMixer, int, MediaDevice?, ScreenPlacement?, int, byte, int, int, int, Func&lt;Action&lt;ScreenFrame&gt;, MediaDeviceSession&gt;?)</a>
+  </div>
+  <div>
+      <a class="xref" href="HaishinKit.Mixer.Devices.MediaMixerInputs.html#HaishinKit_Mixer_Devices_MediaMixerInputs_AttachMicrophone_HaishinKit_Mixer_ManagedMediaMixer_System_Int32_HaishinKit_Mixer_Devices_MediaDevice_System_Single_System_Boolean_System_Func_System_Action_System_Int16____HaishinKit_Mixer_Devices_MediaDeviceSession__">MediaMixerInputs.AttachMicrophone(ManagedMediaMixer, int, MediaDevice?, float, bool, Func&lt;Action&lt;short[]&gt;, MediaDeviceSession&gt;?)</a>
+  </div>
+  <div>
+      <a class="xref" href="HaishinKit.Mixer.Devices.MediaMixerInputs.html#HaishinKit_Mixer_Devices_MediaMixerInputs_AttachMicrophoneAtSampleRate_HaishinKit_Mixer_ManagedMediaMixer_System_Int32_HaishinKit_Mixer_Devices_MediaDevice_System_Int32_System_Single_System_Boolean_System_Func_System_Action_System_Int16____HaishinKit_Mixer_Devices_MediaDeviceSession__">MediaMixerInputs.AttachMicrophoneAtSampleRate(ManagedMediaMixer, int, MediaDevice?, int, float, bool, Func&lt;Action&lt;short[]&gt;, MediaDeviceSession&gt;?)</a>
+  </div>
+  <div>
+      <a class="xref" href="HaishinKit.Mixer.Devices.MediaMixerInputs.html#HaishinKit_Mixer_Devices_MediaMixerInputs_AttachScreen_HaishinKit_Mixer_ManagedMediaMixer_System_Int32_HaishinKit_Mixer_Devices_MediaDevice_System_Nullable_HaishinKit_Mixer_Screens_ScreenPlacement__System_Int32_System_Byte_System_Int32_System_Int32_System_Int32_System_Func_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__HaishinKit_Mixer_Devices_MediaDeviceSession__">MediaMixerInputs.AttachScreen(ManagedMediaMixer, int, MediaDevice?, ScreenPlacement?, int, byte, int, int, int, Func&lt;Action&lt;ScreenFrame&gt;, MediaDeviceSession&gt;?)</a>
+  </div>
+  <div>
+      <a class="xref" href="HaishinKit.Mixer.Devices.MediaMixerInputs.html#HaishinKit_Mixer_Devices_MediaMixerInputs_AttachScreenAtSourceSize_HaishinKit_Mixer_ManagedMediaMixer_System_Int32_HaishinKit_Mixer_Devices_MediaDevice_System_Nullable_HaishinKit_Mixer_Screens_ScreenPlacement__System_Int32_System_Byte_System_Int32_System_Func_System_Action_HaishinKit_Mixer_Screens_ScreenFrame__HaishinKit_Mixer_Devices_MediaDeviceSession__">MediaMixerInputs.AttachScreenAtSourceSize(ManagedMediaMixer, int, MediaDevice?, ScreenPlacement?, int, byte, int, Func&lt;Action&lt;ScreenFrame&gt;, MediaDeviceSession&gt;?)</a>
+  </div>
+  </dd></dl>
+
+
+
+  <h2 id="HaishinKit_Mixer_ManagedMediaMixer_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Serialize configuration, start, stop, and render calls on the capture owner thread.
+Supply timing through <a class="xref" href="HaishinKit.Mixer.MediaMixer.html">MediaMixer</a>. Use this wrapper to configure input tracks.
+If opening an input and rolling it back both fail, an <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.aggregateexception">AggregateException</a>
+reports the opening error first and the cleanup error second.</p>
+</div>
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer__ctor_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer__ctor_System_Int32_System_Int32_HaishinKit_Mixer_Video_IVideoCompositor_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.#ctor(System.Int32,System.Int32,HaishinKit.Mixer.Video.IVideoCompositor)">
+    <span dir="auto">ManagedMediaMixer(int, int, IVideoCompositor?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ManagedMediaMixer(int width, int height, IVideoCompositor? compositor = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>compositor</code> <a class="xref" href="HaishinKit.Mixer.Video.IVideoCompositor.html">IVideoCompositor</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer__ctor_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer__ctor_System_Int32_System_Int32_HaishinKit_Mixer_Video_IVideoCompositor_HaishinKit_Mixer_Audio_MixerAudioFormat_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.#ctor(System.Int32,System.Int32,HaishinKit.Mixer.Video.IVideoCompositor,HaishinKit.Mixer.Audio.MixerAudioFormat)">
+    <span dir="auto">ManagedMediaMixer(int, int, IVideoCompositor?, MixerAudioFormat)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Creates a managed mixer with a fixed format for configured audio renders.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ManagedMediaMixer(int width, int height, IVideoCompositor? compositor, MixerAudioFormat audioFormat)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>compositor</code> <a class="xref" href="HaishinKit.Mixer.Video.IVideoCompositor.html">IVideoCompositor</a></dt>
+    <dd></dd>
+    <dt><code>audioFormat</code> <a class="xref" href="HaishinKit.Mixer.Audio.MixerAudioFormat.html">MixerAudioFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_IsRunning_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.IsRunning*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_IsRunning" data-uid="HaishinKit.Mixer.ManagedMediaMixer.IsRunning">
+    <span dir="auto">IsRunning</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsRunning { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_Mixer_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.Mixer*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_Mixer" data-uid="HaishinKit.Mixer.ManagedMediaMixer.Mixer">
+    <span dir="auto">Mixer</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public MediaMixer Mixer { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.MediaMixer.html">MediaMixer</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_AttachAudio_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachAudio*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_AttachAudio_System_Int32_System_Func_System_ValueTuple_HaishinKit_Mixer_Screens_ScreenAudioSource_System_IDisposable___System_Single_System_Boolean_System_Nullable_System_Int32__System_Nullable_System_Int32__" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachAudio(System.Int32,System.Func{System.ValueTuple{HaishinKit.Mixer.Screens.ScreenAudioSource,System.IDisposable}},System.Single,System.Boolean,System.Nullable{System.Int32},System.Nullable{System.Int32})">
+    <span dir="auto">AttachAudio(int, Func&lt;(ScreenAudioSource Source, IDisposable Lifetime)&gt;?, float, bool, int?, int?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers an opener for an audio source, or removes the track when null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AttachAudio(int track, Func&lt;(ScreenAudioSource Source, IDisposable Lifetime)&gt;? open, float gain = 1, bool muted = false, int? leftChannel = null, int? rightChannel = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>track</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>open</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;(<a class="xref" href="HaishinKit.Mixer.Screens.ScreenAudioSource.html">ScreenAudioSource</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenaudiosource,system.idisposable-.source">Source</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenaudiosource,system.idisposable-.lifetime">Lifetime</a>)&gt;</dt>
+    <dd></dd>
+    <dt><code>gain</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>muted</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>leftChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+    <dt><code>rightChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_AttachAudioAtSampleRate_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachAudioAtSampleRate*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_AttachAudioAtSampleRate_System_Int32_System_Int32_System_Func_System_ValueTuple_HaishinKit_Mixer_Screens_ScreenAudioSource_System_IDisposable___System_Single_System_Boolean_System_Nullable_System_Int32__System_Nullable_System_Int32__" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachAudioAtSampleRate(System.Int32,System.Int32,System.Func{System.ValueTuple{HaishinKit.Mixer.Screens.ScreenAudioSource,System.IDisposable}},System.Single,System.Boolean,System.Nullable{System.Int32},System.Nullable{System.Int32})">
+    <span dir="auto">AttachAudioAtSampleRate(int, int, Func&lt;(ScreenAudioSource Source, IDisposable Lifetime)&gt;?, float, bool, int?, int?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers an opener for a rate-aware PCM16 source on a fixed-format mixer.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AttachAudioAtSampleRate(int track, int sourceSampleRate, Func&lt;(ScreenAudioSource Source, IDisposable Lifetime)&gt;? open, float gain = 1, bool muted = false, int? leftChannel = null, int? rightChannel = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>track</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>sourceSampleRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>open</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;(<a class="xref" href="HaishinKit.Mixer.Screens.ScreenAudioSource.html">ScreenAudioSource</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenaudiosource,system.idisposable-.source">Source</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenaudiosource,system.idisposable-.lifetime">Lifetime</a>)&gt;</dt>
+    <dd></dd>
+    <dt><code>gain</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>muted</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>leftChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+    <dt><code>rightChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_ManagedMediaMixer_AttachAudioAtSampleRate_System_Int32_System_Int32_System_Func_System_ValueTuple_HaishinKit_Mixer_Screens_ScreenAudioSource_System_IDisposable___System_Single_System_Boolean_System_Nullable_System_Int32__System_Nullable_System_Int32___remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The source follows the overlapping-window pull contract of
+<a class="xref" href="HaishinKit.Mixer.MediaMixer.html#HaishinKit_Mixer_MediaMixer_AttachAudioAtSampleRate_System_Int32_System_Int32_HaishinKit_Mixer_Screens_ScreenAudioSource_System_Single_System_Boolean_System_Nullable_System_Int32__System_Nullable_System_Int32__">AttachAudioAtSampleRate(int, int, ScreenAudioSource?, float, bool, int?, int?)</a>. Passing a null opener detaches the track.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_AttachVideo_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachVideo*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_AttachVideo_System_Int32_System_Func_System_ValueTuple_HaishinKit_Mixer_Screens_ScreenVideoSource_System_IDisposable___System_Nullable_HaishinKit_Mixer_Screens_ScreenPlacement__System_Int32_System_Byte_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachVideo(System.Int32,System.Func{System.ValueTuple{HaishinKit.Mixer.Screens.ScreenVideoSource,System.IDisposable}},System.Nullable{HaishinKit.Mixer.Screens.ScreenPlacement},System.Int32,System.Byte)">
+    <span dir="auto">AttachVideo(int, Func&lt;(ScreenVideoSource Source, IDisposable Lifetime)&gt;?, ScreenPlacement?, int, byte)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers an opener for a video source, or removes the track when null.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AttachVideo(int track, Func&lt;(ScreenVideoSource Source, IDisposable Lifetime)&gt;? open, ScreenPlacement? placement = null, int zIndex = 0, byte opacity = 255)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>track</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>open</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;(<a class="xref" href="HaishinKit.Mixer.Screens.ScreenVideoSource.html">ScreenVideoSource</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenvideosource,system.idisposable-.source">Source</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenvideosource,system.idisposable-.lifetime">Lifetime</a>)&gt;</dt>
+    <dd></dd>
+    <dt><code>placement</code> <a class="xref" href="HaishinKit.Mixer.Screens.ScreenPlacement.html">ScreenPlacement</a>?</dt>
+    <dd></dd>
+    <dt><code>zIndex</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>opacity</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.byte">byte</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_AttachVideos_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachVideos*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_AttachVideos_System_Collections_Generic_IReadOnlyDictionary_System_Int32_System_Func_System_ValueTuple_HaishinKit_Mixer_Screens_ScreenVideoSource_System_IDisposable____" data-uid="HaishinKit.Mixer.ManagedMediaMixer.AttachVideos(System.Collections.Generic.IReadOnlyDictionary{System.Int32,System.Func{System.ValueTuple{HaishinKit.Mixer.Screens.ScreenVideoSource,System.IDisposable}}})">
+    <span dir="auto">AttachVideos(IReadOnlyDictionary&lt;int, Func&lt;(ScreenVideoSource Source, IDisposable Lifetime)&gt;?&gt;)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Replaces or detaches several managed video tracks with default placement.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void AttachVideos(IReadOnlyDictionary&lt;int, Func&lt;(ScreenVideoSource Source, IDisposable Lifetime)&gt;?&gt; openers)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>openers</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlydictionary-2">IReadOnlyDictionary</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-1">Func</a>&lt;(<a class="xref" href="HaishinKit.Mixer.Screens.ScreenVideoSource.html">ScreenVideoSource</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenvideosource,system.idisposable-.source">Source</a>, <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.idisposable">IDisposable</a> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetuple-haishinkit.mixer.screens.screenvideosource,system.idisposable-.lifetime">Lifetime</a>)&gt;&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Mixer_ManagedMediaMixer_AttachVideos_System_Collections_Generic_IReadOnlyDictionary_System_Int32_System_Func_System_ValueTuple_HaishinKit_Mixer_Screens_ScreenVideoSource_System_IDisposable_____remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>During a run, all new handles must open before the old tracks are replaced.
+If an opener fails, existing tracks remain active. A device that only supports one open
+handle must be detached before it can be opened again.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_Dispose_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.Dispose*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_Dispose" data-uid="HaishinKit.Mixer.ManagedMediaMixer.Dispose">
+    <span dir="auto">Dispose()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Closes input handles and clears this mixer's registrations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Dispose()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_GetCaptureStatistics_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.GetCaptureStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_GetCaptureStatistics_System_Boolean_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.GetCaptureStatistics(System.Boolean)">
+    <span dir="auto">GetCaptureStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples active inputs whose capture handles provide statistics.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;MixerTrackCaptureStatistics&gt; GetCaptureStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Mixer.MixerTrackCaptureStatistics.html">MixerTrackCaptureStatistics</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_StartRunning_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.StartRunning*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_StartRunning" data-uid="HaishinKit.Mixer.ManagedMediaMixer.StartRunning">
+    <span dir="auto">StartRunning()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Opens registered inputs and allows the caller's render loop to pull them.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void StartRunning()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_StopRunning_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.StopRunning*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_StopRunning" data-uid="HaishinKit.Mixer.ManagedMediaMixer.StopRunning">
+    <span dir="auto">StopRunning()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stops input pulls and releases handles. Registrations remain available for restart.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void StopRunning()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_ManagedMediaMixer_TrySetAudioTrackMix_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.TrySetAudioTrackMix*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_ManagedMediaMixer_TrySetAudioTrackMix_System_Int32_System_Single_System_Boolean_" data-uid="HaishinKit.Mixer.ManagedMediaMixer.TrySetAudioTrackMix(System.Int32,System.Single,System.Boolean)">
+    <span dir="auto">TrySetAudioTrackMix(int, float, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Changes a managed track's mix and preserves it across stop and restart.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TrySetAudioTrackMix(int track, float gain = 1, bool muted = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>track</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>gain</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">float</a></dt>
+    <dd></dd>
+    <dt><code>muted</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

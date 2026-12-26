@@ -1,0 +1,1261 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Class StreamSession | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Class StreamSession | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Manages connection attempts for an encoded publisher or a decoded playback source.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.StreamSession">
+
+
+
+  <h1 id="HaishinKit_Streaming_StreamSession" data-uid="HaishinKit.Streaming.StreamSession" class="text-break">
+    <span dir="auto">Class StreamSession</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Manages connection attempts for an encoded publisher or a decoded playback source.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public sealed class StreamSession : IStreamPlayback, IAsyncDisposable</code></pre>
+  </div>
+
+
+
+
+  <dl class="typelist inheritance">
+    <dt>Inheritance</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object">object</a></div>
+      <div><span class="xref">StreamSession</span></div>
+    </dd>
+  </dl>
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="HaishinKit.Streaming.IStreamPlayback.html">IStreamPlayback</a></div>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iasyncdisposable">IAsyncDisposable</a></div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">object.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode">object.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.tostring">object.ToString()</a>
+    </div>
+  </dd></dl>
+
+
+
+
+  <h2 id="HaishinKit_Streaming_StreamSession_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>After an attempt closes, connect again to create a fresh transport. Event handlers run on the
+lifecycle worker. Return promptly and do not block waiting for session operations from a handler.</p>
+</div>
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Streaming_StreamSession_IsConnected_" data-uid="HaishinKit.Streaming.StreamSession.IsConnected*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_IsConnected" data-uid="HaishinKit.Streaming.StreamSession.IsConnected">
+    <span dir="auto">IsConnected</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsConnected { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_LocalEndpoint_" data-uid="HaishinKit.Streaming.StreamSession.LocalEndpoint*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_LocalEndpoint" data-uid="HaishinKit.Streaming.StreamSession.LocalEndpoint">
+    <span dir="auto">LocalEndpoint</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>The RTMP listener or native SRT local endpoint for the active attempt, when available.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IPEndPoint? LocalEndpoint { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipendpoint">IPEndPoint</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_LocalEndpoint_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Listeners report their bound port before accepting a peer.
+Other transports and attempts that are closing do not report an endpoint.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_Mode_" data-uid="HaishinKit.Streaming.StreamSession.Mode*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_Mode" data-uid="HaishinKit.Streaming.StreamSession.Mode">
+    <span dir="auto">Mode</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamSessionMode Mode { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSessionMode.html">StreamSessionMode</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_PlaybackObserver_" data-uid="HaishinKit.Streaming.StreamSession.PlaybackObserver*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_PlaybackObserver" data-uid="HaishinKit.Streaming.StreamSession.PlaybackObserver">
+    <span dir="auto">PlaybackObserver</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Optionally observes built-in RTMP, SRT, and WHEP decoder output. Set to null to detach.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IStreamPlaybackObserver? PlaybackObserver { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.IStreamPlaybackObserver.html">IStreamPlaybackObserver</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_PlaybackState_" data-uid="HaishinKit.Streaming.StreamSession.PlaybackState*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_PlaybackState" data-uid="HaishinKit.Streaming.StreamSession.PlaybackState">
+    <span dir="auto">PlaybackState</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reports the current playback transport state, including idle listeners and peer replacement.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamPlaybackState PlaybackState { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamPlaybackState.html">StreamPlaybackState</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_ReadyState_" data-uid="HaishinKit.Streaming.StreamSession.ReadyState*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_ReadyState" data-uid="HaishinKit.Streaming.StreamSession.ReadyState">
+    <span dir="auto">ReadyState</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamSessionReadyState ReadyState { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSessionReadyState.html">StreamSessionReadyState</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Streaming_StreamSession_CloseAsync_" data-uid="HaishinKit.Streaming.StreamSession.CloseAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_CloseAsync_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSession.CloseAsync(System.Threading.CancellationToken)">
+    <span dir="auto">CloseAsync(CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Stops the current attempt. Cancellation limits the wait, while cleanup continues.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task CloseAsync(CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_ConnectAsync_" data-uid="HaishinKit.Streaming.StreamSession.ConnectAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_ConnectAsync_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSession.ConnectAsync(System.Threading.CancellationToken)">
+    <span dir="auto">ConnectAsync(CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Starts a connection and waits until the transport is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task ConnectAsync(CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_DeliverPlayback_" data-uid="HaishinKit.Streaming.StreamSession.DeliverPlayback*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_DeliverPlayback_System_Int64_System_Int32_" data-uid="HaishinKit.Streaming.StreamSession.DeliverPlayback(System.Int64,System.Int32)">
+    <span dir="auto">DeliverPlayback(long, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads decoded audio and video once and sends them to every registered output.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool DeliverPlayback(long firstSample, int samplesPerChannel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>firstSample</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>samplesPerChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_DeliverPlayback_System_Int64_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Call from a single playback render loop. Use the caller's audio sample timeline.
+Output callback failures are traced and do not interrupt other outputs.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_DisposeAsync_" data-uid="HaishinKit.Streaming.StreamSession.DisposeAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_DisposeAsync" data-uid="HaishinKit.Streaming.StreamSession.DisposeAsync">
+    <span dir="auto">DisposeAsync()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Performs application-defined tasks associated with freeing, releasing, or
+resetting unmanaged resources asynchronously.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ValueTask DisposeAsync()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.valuetask">ValueTask</a></dt>
+    <dd><p>A task that represents the asynchronous dispose operation.</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetActiveWhipPublishingTracks_" data-uid="HaishinKit.Streaming.StreamSession.GetActiveWhipPublishingTracks*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetActiveWhipPublishingTracks" data-uid="HaishinKit.Streaming.StreamSession.GetActiveWhipPublishingTracks">
+    <span dir="auto">GetActiveWhipPublishingTracks()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns the tracks accepted for the active WHIP publication, or None otherwise.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public WhipMediaTracks GetActiveWhipPublishingTracks()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.WebRtc.WhipMediaTracks.html">WhipMediaTracks</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetAudio_" data-uid="HaishinKit.Streaming.StreamSession.GetAudio*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetAudio_System_Int64_System_Int32_" data-uid="HaishinKit.Streaming.StreamSession.GetAudio(System.Int64,System.Int32)">
+    <span dir="auto">GetAudio(long, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads decoded audio for the caller's sample timeline, or null when no block is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenAudioFrame? GetAudio(long firstSample, int samplesPerChannel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>firstSample</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int64">long</a></dt>
+    <dd></dd>
+    <dt><code>samplesPerChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenAudioFrame.html">ScreenAudioFrame</a>?</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetLifecycleHistory_" data-uid="HaishinKit.Streaming.StreamSession.GetLifecycleHistory*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetLifecycleHistory" data-uid="HaishinKit.Streaming.StreamSession.GetLifecycleHistory">
+    <span dir="auto">GetLifecycleHistory()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Returns up to 16 lifecycle events, oldest first, including events before subscription.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;StreamSessionEvent&gt; GetLifecycleHistory()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.ireadonlylist-1">IReadOnlyList</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionEvent.html">StreamSessionEvent</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_GetLifecycleHistory_remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Subscribe first to combine the snapshot with live notifications. Deduplicate the overlap
+by attempt and event kind. The snapshot remains available after closing the session.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetStatistics_" data-uid="HaishinKit.Streaming.StreamSession.GetStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetStatistics_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSession.GetStatistics(System.Boolean)">
+    <span dir="auto">GetStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the active connection's statistics, or returns null when unavailable.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ConnectionStatistics? GetStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>Advances the baseline for the next sample on this connection.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.ConnectionStatistics.html">ConnectionStatistics</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetStatisticsSnapshot_" data-uid="HaishinKit.Streaming.StreamSession.GetStatisticsSnapshot*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetStatisticsSnapshot_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSession.GetStatisticsSnapshot(System.Boolean)">
+    <span dir="auto">GetStatisticsSnapshot(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the active connection and its optional capture and encoder statistics.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamSessionStatisticsSnapshot? GetStatisticsSnapshot(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSessionStatisticsSnapshot.html">StreamSessionStatisticsSnapshot</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_GetStatisticsSnapshot_System_Boolean__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Returns null when connection statistics are unavailable. Reset advances the shared sampling
+interval of each available source. Combined reads are serialized. Transport-only reads can independently
+reset the transport interval. For publishing, non-empty encoded samples submitted to the transport
+are counted even when the transport does not forward them. A supplied encoding snapshot takes precedence.
+A failing upstream callback is traced; automatic counters remain available.
+The callback executes outside the lifecycle lock and may finish while the connection closes.
+Snapshots from a closed or superseded attempt are discarded.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetStatisticsSnapshot_" data-uid="HaishinKit.Streaming.StreamSession.GetStatisticsSnapshot*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetStatisticsSnapshot_System_Boolean_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSession.GetStatisticsSnapshot(System.Boolean,System.Boolean)">
+    <span dir="auto">GetStatisticsSnapshot(bool, bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the active session, optionally retaining media statistics during SRT counter gaps.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamSessionStatisticsSnapshot? GetStatisticsSnapshot(bool resetInterval, bool includeUnavailableSrt)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>includeUnavailableSrt</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamSessionStatisticsSnapshot.html">StreamSessionStatisticsSnapshot</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_GetStatisticsSnapshot_System_Boolean_System_Boolean__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>With <code class="paramref">includeUnavailableSrt</code> enabled, an open SRT attempt with missing
+native counters returns a snapshot with Connection.IsSrt set and Connection.Srt null. An interval
+reset still advances the available media counters. Returns null for a closed or superseded attempt
+or a transport without a statistics source.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetTrackStatistics_" data-uid="HaishinKit.Streaming.StreamSession.GetTrackStatistics*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetTrackStatistics_System_Boolean_" data-uid="HaishinKit.Streaming.StreamSession.GetTrackStatistics(System.Boolean)">
+    <span dir="auto">GetTrackStatistics(bool)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Samples the current publication. An interval reset is shared with its mixer output.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StreamTrackStatistics[] GetTrackStatistics(bool resetInterval = false)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>resetInterval</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Streaming.StreamTrackStatistics.html">StreamTrackStatistics</a>[]</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_GetVideo_" data-uid="HaishinKit.Streaming.StreamSession.GetVideo*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_GetVideo" data-uid="HaishinKit.Streaming.StreamSession.GetVideo">
+    <span dir="auto">GetVideo()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reads the current video frame, or null when no frame is ready.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ScreenFrame? GetVideo()</code></pre>
+  </div>
+
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Screens.ScreenFrame.html">ScreenFrame</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_RegisterPlaybackOutput_" data-uid="HaishinKit.Streaming.StreamSession.RegisterPlaybackOutput*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_RegisterPlaybackOutput_HaishinKit_Streaming_IStreamPlaybackOutput_" data-uid="HaishinKit.Streaming.StreamSession.RegisterPlaybackOutput(HaishinKit.Streaming.IStreamPlaybackOutput)">
+    <span dir="auto">RegisterPlaybackOutput(IStreamPlaybackOutput)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Registers an output for the caller's playback render loop.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void RegisterPlaybackOutput(IStreamPlaybackOutput output)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>output</code> <a class="xref" href="HaishinKit.Streaming.IStreamPlaybackOutput.html">IStreamPlaybackOutput</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_RegisterPlaybackOutput_HaishinKit_Streaming_IStreamPlaybackOutput__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>A registration survives reconnect and is released on disposal.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_RunPlaybackAsync_" data-uid="HaishinKit.Streaming.StreamSession.RunPlaybackAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_RunPlaybackAsync_System_Int32_System_Int32_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSession.RunPlaybackAsync(System.Int32,System.Int32,System.Threading.CancellationToken)">
+    <span dir="auto">RunPlaybackAsync(int, int, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Delivers registered outputs at the decoded audio cadence until the open attempt ends.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task RunPlaybackAsync(int sampleRate = 48000, int samplesPerChannel = 1024, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sampleRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>samplesPerChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_RunPlaybackAsync_System_Int32_System_Int32_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>This opt-in loop starts at sample zero and skips overdue blocks. Do not call manual playback delivery or audio pulls
+concurrently. Use the actual decoded sample rate for custom transports. Cancellation stops the loop.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_SendAudioAsync_" data-uid="HaishinKit.Streaming.StreamSession.SendAudioAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_SendAudioAsync_HaishinKit_Streaming_StreamSample_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSession.SendAudioAsync(HaishinKit.Streaming.StreamSample,System.Threading.CancellationToken)">
+    <span dir="auto">SendAudioAsync(StreamSample, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task SendAudioAsync(StreamSample sample, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sample</code> <a class="xref" href="HaishinKit.Streaming.StreamSample.html">StreamSample</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_SendVideoAsync_" data-uid="HaishinKit.Streaming.StreamSession.SendVideoAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_SendVideoAsync_HaishinKit_Streaming_StreamSample_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSession.SendVideoAsync(HaishinKit.Streaming.StreamSample,System.Threading.CancellationToken)">
+    <span dir="auto">SendVideoAsync(StreamSample, CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;bool&gt; SendVideoAsync(StreamSample sample, CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>sample</code> <a class="xref" href="HaishinKit.Streaming.StreamSample.html">StreamSample</a></dt>
+    <dd></dd>
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_SetAutomaticPlayback_" data-uid="HaishinKit.Streaming.StreamSession.SetAutomaticPlayback*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_SetAutomaticPlayback_System_Boolean_System_Int32_System_Int32_" data-uid="HaishinKit.Streaming.StreamSession.SetAutomaticPlayback(System.Boolean,System.Int32,System.Int32)">
+    <span dir="auto">SetAutomaticPlayback(bool, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Enables or disables automatic delivery on future connection attempts.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetAutomaticPlayback(bool enabled = true, int sampleRate = 48000, int samplesPerChannel = 1024)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>enabled</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+    <dt><code>sampleRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>samplesPerChannel</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_SetAutomaticPlayback_System_Boolean_System_Int32_System_Int32__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Configure while closed. With automatic delivery enabled, register outputs and connect;
+each successful connection drives output delivery until it closes. Closing waits for in-flight
+output callbacks. Return promptly from callbacks and avoid synchronous waits on session operations.
+Do not mix manual and automatic pulls.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_SetMediaStatisticsSource_" data-uid="HaishinKit.Streaming.StreamSession.SetMediaStatisticsSource*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_SetMediaStatisticsSource_System_Func_System_Boolean_HaishinKit_Streaming_StreamSessionMediaStatistics__" data-uid="HaishinKit.Streaming.StreamSession.SetMediaStatisticsSource(System.Func{System.Boolean,HaishinKit.Streaming.StreamSessionMediaStatistics})">
+    <span dir="auto">SetMediaStatisticsSource(Func&lt;bool, StreamSessionMediaStatistics?&gt;?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Sets the optional upstream statistics source for future connection attempts.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetMediaStatisticsSource(Func&lt;bool, StreamSessionMediaStatistics?&gt;? source)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>source</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.func-2">Func</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>, <a class="xref" href="HaishinKit.Streaming.StreamSessionMediaStatistics.html">StreamSessionMediaStatistics</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_SetMediaStatisticsSource_System_Func_System_Boolean_HaishinKit_Streaming_StreamSessionMediaStatistics___remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Set while closed. The callback receives the requested interval reset and may be called from
+a background recorder thread. It must be safe to invoke concurrently with capture, encoding and close,
+and should return snapshots of the media feeding this session. Return null for unavailable media.
+Avoid recursively requesting combined statistics from this session. The session does not own
+the source or its resources.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_UnregisterPlaybackOutput_" data-uid="HaishinKit.Streaming.StreamSession.UnregisterPlaybackOutput*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_UnregisterPlaybackOutput_HaishinKit_Streaming_IStreamPlaybackOutput_" data-uid="HaishinKit.Streaming.StreamSession.UnregisterPlaybackOutput(HaishinKit.Streaming.IStreamPlaybackOutput)">
+    <span dir="auto">UnregisterPlaybackOutput(IStreamPlaybackOutput)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Unregisters an output. Delivery already in progress may finish.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void UnregisterPlaybackOutput(IStreamPlaybackOutput output)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>output</code> <a class="xref" href="HaishinKit.Streaming.IStreamPlaybackOutput.html">IStreamPlaybackOutput</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_WaitForLocalEndpointAsync_" data-uid="HaishinKit.Streaming.StreamSession.WaitForLocalEndpointAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_WaitForLocalEndpointAsync_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSession.WaitForLocalEndpointAsync(System.Threading.CancellationToken)">
+    <span dir="auto">WaitForLocalEndpointAsync(CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Waits for the current connection attempt to report its local endpoint.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Task&lt;IPEndPoint?&gt; WaitForLocalEndpointAsync(CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.ipendpoint">IPEndPoint</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_WaitForLocalEndpointAsync_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Call after starting ConnectAsync, without awaiting ConnectAsync first when
+coordinating an SRT listener. Returns null if no attempt is active or it opens or
+closes without reporting an endpoint. Cancellation stops only this wait.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_StreamSession_WatchLifecycleAsync_" data-uid="HaishinKit.Streaming.StreamSession.WatchLifecycleAsync*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_StreamSession_WatchLifecycleAsync_System_Threading_CancellationToken_" data-uid="HaishinKit.Streaming.StreamSession.WatchLifecycleAsync(System.Threading.CancellationToken)">
+    <span dir="auto">WatchLifecycleAsync(CancellationToken)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Replays the last 16 lifecycle events and then observes live events.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IAsyncEnumerable&lt;StreamSessionEvent&gt; WatchLifecycleAsync(CancellationToken cancellation = default)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>cancellation</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">CancellationToken</a></dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.iasyncenumerable-1">IAsyncEnumerable</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionEvent.html">StreamSessionEvent</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_StreamSession_WatchLifecycleAsync_System_Threading_CancellationToken__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>Each reader has room for 80 events. A slow reader drops the oldest unread events.
+The stream ends once the session is disposed, after its final closure notification.</p>
+</div>
+
+
+
+
+  <h2 class="section" id="events">Events
+</h2>
+
+
+
+  <h3 id="HaishinKit_Streaming_StreamSession_LifecycleChanged" data-uid="HaishinKit.Streaming.StreamSession.LifecycleChanged">
+    <span dir="auto">LifecycleChanged</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Raised once per transition. Subscribe before connecting to observe the entire attempt.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event EventHandler&lt;StreamSessionEvent&gt;? LifecycleChanged</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.eventhandler-1">EventHandler</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionEvent.html">StreamSessionEvent</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h3 id="HaishinKit_Streaming_StreamSession_ReadyStateChanged" data-uid="HaishinKit.Streaming.StreamSession.ReadyStateChanged">
+    <span dir="auto">ReadyStateChanged</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Raised as the attempt enters each ready state, including Closing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event EventHandler&lt;StreamSessionReadyState&gt;? ReadyStateChanged</code></pre>
+  </div>
+
+
+
+
+
+
+  <h4 class="section">Event Type</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.eventhandler-1">EventHandler</a>&lt;<a class="xref" href="HaishinKit.Streaming.StreamSessionReadyState.html">StreamSessionReadyState</a>&gt;</dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

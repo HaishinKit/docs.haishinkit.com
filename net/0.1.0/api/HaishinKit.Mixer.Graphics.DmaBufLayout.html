@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Struct DmaBufLayout | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Struct DmaBufLayout | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="DRM PRIME layout with object-relative plane offsets. Surface dimensions include driver padding. Size and Modifier describe the first object, including both planes when shared.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout">
+
+
+
+  <h1 id="HaishinKit_Mixer_Graphics_DmaBufLayout" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout" class="text-break">
+    <span dir="auto">Struct DmaBufLayout</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Mixer.html">Mixer</a>.<a class="xref" href="HaishinKit.Mixer.Graphics.html">Graphics</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>DRM PRIME layout with object-relative plane offsets. Surface dimensions include
+driver padding. Size and Modifier describe the first object, including both planes when shared.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public readonly record struct DmaBufLayout : IEquatable&lt;DmaBufLayout&gt;</code></pre>
+  </div>
+
+
+
+
+
+  <dl class="typelist implements">
+    <dt>Implements</dt>
+    <dd>
+      <div><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.iequatable-1">IEquatable</a>&lt;<a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufLayout.html">DmaBufLayout</a>&gt;</div>
+    </dd>
+  </dl>
+
+
+  <dl class="typelist inheritedMembers">
+    <dt>Inherited Members</dt>
+    <dd>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.equals">ValueType.Equals(object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.gethashcode">ValueType.GetHashCode()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.valuetype.tostring">ValueType.ToString()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object-system-object)">object.Equals(object, object)</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.gettype">object.GetType()</a>
+    </div>
+    <div>
+      <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.object.referenceequals">object.ReferenceEquals(object, object)</a>
+    </div>
+  </dd></dl>
+
+
+
+
+
+
+  <h2 class="section" id="constructors">Constructors
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout__ctor_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.#ctor*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout__ctor_System_Int32_System_Int32_HaishinKit_Mixer_Video_VideoLayerFormat_System_UInt32_System_UInt64_System_UInt32_System_UInt32_System_UInt32_System_UInt32_System_Int32_System_Int32_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.#ctor(System.Int32,System.Int32,HaishinKit.Mixer.Video.VideoLayerFormat,System.UInt32,System.UInt64,System.UInt32,System.UInt32,System.UInt32,System.UInt32,System.Int32,System.Int32)">
+    <span dir="auto">DmaBufLayout(int, int, VideoLayerFormat, uint, ulong, uint, uint, uint, uint, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>DRM PRIME layout with object-relative plane offsets. Surface dimensions include
+driver padding. Size and Modifier describe the first object, including both planes when shared.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public DmaBufLayout(int Width, int Height, VideoLayerFormat Format, uint Size, ulong Modifier, uint YOffset, uint YStride, uint UVOffset, uint UVStride, int SurfaceWidth, int SurfaceHeight)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>Width</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>Height</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>Format</code> <a class="xref" href="HaishinKit.Mixer.Video.VideoLayerFormat.html">VideoLayerFormat</a></dt>
+    <dd></dd>
+    <dt><code>Size</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+    <dt><code>Modifier</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint64">ulong</a></dt>
+    <dd></dd>
+    <dt><code>YOffset</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+    <dt><code>YStride</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+    <dt><code>UVOffset</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+    <dt><code>UVStride</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+    <dt><code>SurfaceWidth</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>SurfaceHeight</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_Format_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Format*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_Format" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Format">
+    <span dir="auto">Format</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VideoLayerFormat Format { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="HaishinKit.Mixer.Video.VideoLayerFormat.html">VideoLayerFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_Height_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Height*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_Height" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Height">
+    <span dir="auto">Height</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Height { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_IsValid_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.IsValid*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_IsValid" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.IsValid">
+    <span dir="auto">IsValid</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks both planes as a single-object layout.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsValid { get; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_Modifier_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Modifier*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_Modifier" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Modifier">
+    <span dir="auto">Modifier</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public ulong Modifier { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint64">ulong</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_Size_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Size*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_Size" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Size">
+    <span dir="auto">Size</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public uint Size { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_SurfaceHeight_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.SurfaceHeight*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_SurfaceHeight" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.SurfaceHeight">
+    <span dir="auto">SurfaceHeight</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SurfaceHeight { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_SurfaceWidth_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.SurfaceWidth*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_SurfaceWidth" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.SurfaceWidth">
+    <span dir="auto">SurfaceWidth</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int SurfaceWidth { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_UVOffset_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.UVOffset*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_UVOffset" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.UVOffset">
+    <span dir="auto">UVOffset</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public uint UVOffset { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_UVStride_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.UVStride*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_UVStride" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.UVStride">
+    <span dir="auto">UVStride</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public uint UVStride { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_Width_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Width*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_Width" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.Width">
+    <span dir="auto">Width</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Width { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_YOffset_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.YOffset*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_YOffset" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.YOffset">
+    <span dir="auto">YOffset</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public uint YOffset { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_YStride_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.YStride*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_YStride" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.YStride">
+    <span dir="auto">YStride</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public uint YStride { get; init; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.uint32">uint</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Mixer_Graphics_DmaBufLayout_IsValidFor_" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.IsValidFor*" data-overload></a>
+
+  <h3 id="HaishinKit_Mixer_Graphics_DmaBufLayout_IsValidFor_System_Nullable_HaishinKit_Mixer_Graphics_DmaBufObject__" data-uid="HaishinKit.Mixer.Graphics.DmaBufLayout.IsValidFor(System.Nullable{HaishinKit.Mixer.Graphics.DmaBufObject})">
+    <span dir="auto">IsValidFor(DmaBufObject?)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Checks plane bounds and alignment for a shared object or separate UV object.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool IsValidFor(DmaBufObject? uvObject)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>uvObject</code> <a class="xref" href="HaishinKit.Mixer.Graphics.DmaBufObject.html">DmaBufObject</a>?</dt>
+    <dd></dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

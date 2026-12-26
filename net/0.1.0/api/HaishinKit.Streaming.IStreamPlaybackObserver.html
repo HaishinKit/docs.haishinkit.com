@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+      <title>Interface IStreamPlaybackObserver | HaishinKit for .NET API Reference </title>
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="title" content="Interface IStreamPlaybackObserver | HaishinKit for .NET API Reference ">
+      
+      <meta name="description" content="Observes decoder output before the playback clock schedules delivery.">
+      <link rel="icon" href="../favicon.ico">
+      <link rel="stylesheet" href="../public/docfx.min.css">
+      <link rel="stylesheet" href="../public/main.css">
+      <meta name="docfx:navrel" content="../toc.html">
+      <meta name="docfx:tocrel" content="toc.html">
+      
+      
+      
+      
+      
+      <meta name="loc:inThisArticle" content="In this article">
+      <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+      <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+      <meta name="loc:tocFilter" content="Filter by title">
+      <meta name="loc:nextArticle" content="Next">
+      <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
+      <meta name="loc:themeLight" content="Light">
+      <meta name="loc:themeDark" content="Dark">
+      <meta name="loc:themeAuto" content="Auto">
+      <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
+      <meta name="loc:copy" content="Copy">
+      <meta name="loc:downloadPdf" content="Download PDF">
+
+      <script type="module" src="./../public/docfx.min.js"></script>
+
+      <script>
+        const theme = localStorage.getItem('theme') || 'auto'
+        document.documentElement.setAttribute('data-bs-theme', theme === 'auto' ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : theme)
+      </script>
+
+  </head>
+
+  <body class="tex2jax_ignore" data-layout="" data-yaml-mime="ManagedReference">
+    <header class="bg-body border-bottom">
+      <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+        <div class="container-xxl flex-nowrap">
+          <a class="navbar-brand" href="../index.html">
+            <img id="logo" class="svg" src="../logo.svg" alt="">
+            
+          </a>
+          <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="bi bi-three-dots"></i>
+          </button>
+          <div class="collapse navbar-collapse" id="navpanel">
+            <div id="navbar">
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container-xxl">
+      <div class="toc-offcanvas">
+        <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <nav class="toc" id="toc"></nav>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="actionbar">
+          <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+            <i class="bi bi-list"></i>
+          </button>
+
+          <nav id="breadcrumb"></nav>
+        </div>
+
+        <article data-uid="HaishinKit.Streaming.IStreamPlaybackObserver">
+
+
+
+  <h1 id="HaishinKit_Streaming_IStreamPlaybackObserver" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver" class="text-break">
+    <span dir="auto">Interface IStreamPlaybackObserver</span>
+  
+  </h1>
+
+  <div class="facts text-secondary">
+    <dl><dt>Namespace</dt><dd><span class="xref">HaishinKit</span>.<a class="xref" href="HaishinKit.Streaming.html">Streaming</a></dd></dl>
+  <dl><dt>Assembly</dt><dd>HaishinKit.csharp.dll</dd></dl>
+  </div>
+
+  <div class="markdown summary"><p>Observes decoder output before the playback clock schedules delivery.</p>
+</div>
+  <div class="markdown conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public interface IStreamPlaybackObserver</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+  <h2 id="HaishinKit_Streaming_IStreamPlaybackObserver_remarks">Remarks</h2>
+  <div class="markdown level0 remarks"><p>Callbacks are synchronous on a decoding worker. Keep them short and do not
+synchronously wait for playback to close. An in-flight callback may complete after detaching.</p>
+</div>
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="HaishinKit_Streaming_IStreamPlaybackObserver_OnAudioBuffer_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnAudioBuffer*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_IStreamPlaybackObserver_OnAudioBuffer_System_TimeSpan_System_ReadOnlySpan_System_Int16__HaishinKit_Streaming_PlaybackPcmFormat_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnAudioBuffer(System.TimeSpan,System.ReadOnlySpan{System.Int16},HaishinKit.Streaming.PlaybackPcmFormat)">
+    <span dir="auto">OnAudioBuffer(TimeSpan, ReadOnlySpan&lt;short&gt;, PlaybackPcmFormat)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reports the format of the PCM delivered to the observer. The default forwards to the existing callback.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void OnAudioBuffer(TimeSpan presentationTime, ReadOnlySpan&lt;short&gt; samples, PlaybackPcmFormat format)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>samples</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>format</code> <a class="xref" href="HaishinKit.Streaming.PlaybackPcmFormat.html">PlaybackPcmFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_IStreamPlaybackObserver_OnAudioBuffer_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnAudioBuffer*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_IStreamPlaybackObserver_OnAudioBuffer_System_TimeSpan_System_ReadOnlySpan_System_Int16__System_Int32_System_Int32_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnAudioBuffer(System.TimeSpan,System.ReadOnlySpan{System.Int16},System.Int32,System.Int32)">
+    <span dir="auto">OnAudioBuffer(TimeSpan, ReadOnlySpan&lt;short&gt;, int, int)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reports decoded interleaved PCM16. Copy the samples before returning to retain them.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void OnAudioBuffer(TimeSpan presentationTime, ReadOnlySpan&lt;short&gt; samples, int sampleRate, int channels)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>samples</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>sampleRate</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+    <dt><code>channels</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_IStreamPlaybackObserver_OnDecoderAudioBuffer_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnDecoderAudioBuffer*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_IStreamPlaybackObserver_OnDecoderAudioBuffer_System_TimeSpan_System_ReadOnlySpan_System_Int16__HaishinKit_Streaming_PlaybackPcmFormat_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnDecoderAudioBuffer(System.TimeSpan,System.ReadOnlySpan{System.Int16},HaishinKit.Streaming.PlaybackPcmFormat)">
+    <span dir="auto">OnDecoderAudioBuffer(TimeSpan, ReadOnlySpan&lt;short&gt;, PlaybackPcmFormat)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reports PCM directly from the in-process decoder before playback conversion, trimming or gain.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void OnDecoderAudioBuffer(TimeSpan presentationTime, ReadOnlySpan&lt;short&gt; samples, PlaybackPcmFormat format)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+    <dt><code>samples</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.readonlyspan-1">ReadOnlySpan</a>&lt;<a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int16">short</a>&gt;</dt>
+    <dd></dd>
+    <dt><code>format</code> <a class="xref" href="HaishinKit.Streaming.PlaybackPcmFormat.html">PlaybackPcmFormat</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <h4 class="section" id="HaishinKit_Streaming_IStreamPlaybackObserver_OnDecoderAudioBuffer_System_TimeSpan_System_ReadOnlySpan_System_Int16__HaishinKit_Streaming_PlaybackPcmFormat__remarks">Remarks</h4>
+  <div class="markdown level1 remarks"><p>The supplied format describes the decoder PCM, which can differ from playback PCM.
+Copy samples synchronously if needed later. External decoders that produce only converted PCM do not report this callback.</p>
+</div>
+
+
+
+
+  <a id="HaishinKit_Streaming_IStreamPlaybackObserver_OnInputStreamStarted_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnInputStreamStarted*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_IStreamPlaybackObserver_OnInputStreamStarted" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnInputStreamStarted">
+    <span dir="auto">OnInputStreamStarted()</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Signals a new RTMP or SRT input stream before its media callbacks. An external decoder may start before media arrives.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void OnInputStreamStarted()</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="HaishinKit_Streaming_IStreamPlaybackObserver_OnVideoFrame_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnVideoFrame*" data-overload></a>
+
+  <h3 id="HaishinKit_Streaming_IStreamPlaybackObserver_OnVideoFrame_System_TimeSpan_" data-uid="HaishinKit.Streaming.IStreamPlaybackObserver.OnVideoFrame(System.TimeSpan)">
+    <span dir="auto">OnVideoFrame(TimeSpan)</span>
+  
+  </h3>
+
+  <div class="markdown level1 summary"><p>Reports the decoded video presentation timestamp before local playback alignment.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">void OnVideoFrame(TimeSpan presentationTime)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>presentationTime</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.timespan">TimeSpan</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
+
+</article>
+
+        <div class="contribution d-print-none">
+        </div>
+
+
+      </div>
+
+      <div class="affix">
+        <nav id="affix"></nav>
+      </div>
+    </main>
+
+
+    <footer class="border-top text-secondary">
+      <div class="container-xxl">
+        <div class="flex-fill">
+          <span>Made with <a href="https://dotnet.github.io/docfx">docfx</a></span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
